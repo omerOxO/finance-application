@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/transactions/details/utils/transaction_details.utils.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/transactions/details/utils/transaction_details.utils.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 void showPayModal(BuildContext pageContext, MoneyTransaction transaction) {
   final t = Translations.of(pageContext);

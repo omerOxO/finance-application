@@ -1,7 +1,7 @@
 import 'package:drift/drift.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/shared/key_value_pair.dart';
-import 'package:monekin/main.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/shared/key_value_pair.dart';
+import 'package:finapp/main.dart';
 
 /// Base service to handle key-value pairs for any table
 abstract class KeyValueService<

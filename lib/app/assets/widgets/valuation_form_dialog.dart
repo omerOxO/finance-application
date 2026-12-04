@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/presentation/widgets/bottomSheetFooter.dart';
-import 'package:monekin/core/presentation/widgets/form_fields/date_field.dart';
-import 'package:monekin/core/presentation/widgets/form_fields/date_form_field.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/text_field_utils.dart';
-import 'package:monekin/core/utils/uuid.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/presentation/widgets/bottomSheetFooter.dart';
+import 'package:finapp/core/presentation/widgets/form_fields/date_field.dart';
+import 'package:finapp/core/presentation/widgets/form_fields/date_form_field.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/text_field_utils.dart';
+import 'package:finapp/core/utils/uuid.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 Future<AssetValuationInDB?> showValuationFormDialog(
   BuildContext context,

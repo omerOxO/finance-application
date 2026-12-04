@@ -3,10 +3,10 @@ import 'dart:convert';
 import 'package:collection/collection.dart';
 import 'package:drift/drift.dart';
 import 'package:flutter/services.dart' show rootBundle;
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/models/category/category.dart';
-import 'package:monekin/core/utils/uuid.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/models/category/category.dart';
+import 'package:finapp/core/utils/uuid.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 class CategoryService {
   final AppDB db;

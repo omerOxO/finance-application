@@ -3,30 +3,30 @@
 import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:monekin/app/home/widgets/new_transaction_fl_button.dart';
-import 'package:monekin/app/layout/page_context.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/settings/pages/backup/export_page.dart';
-import 'package:monekin/app/transactions/list/widgets/bulk_edit_transaction_modal.dart';
-import 'package:monekin/app/transactions/list/widgets/transaction_list.dart';
-import 'package:monekin/app/transactions/list/widgets/transaction_list_tile.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/extensions/padding.extension.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/animations/animated_expanded.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/widgets/confirm_dialog.dart';
-import 'package:monekin/core/presentation/widgets/filter_row_indicator.dart';
-import 'package:monekin/core/presentation/widgets/no_results.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/filter_side_pane.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_sheet_modal.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/app_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/home/widgets/new_transaction_fl_button.dart';
+import 'package:finapp/app/layout/page_context.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/settings/pages/backup/export_page.dart';
+import 'package:finapp/app/transactions/list/widgets/bulk_edit_transaction_modal.dart';
+import 'package:finapp/app/transactions/list/widgets/transaction_list.dart';
+import 'package:finapp/app/transactions/list/widgets/transaction_list_tile.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/extensions/padding.extension.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/animations/animated_expanded.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/widgets/confirm_dialog.dart';
+import 'package:finapp/core/presentation/widgets/filter_row_indicator.dart';
+import 'package:finapp/core/presentation/widgets/no_results.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/filter_side_pane.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_sheet_modal.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/app_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:rxdart/rxdart.dart';
 import 'package:skeletonizer/skeletonizer.dart';
 
@@ -806,7 +806,7 @@ class TransactionsPageState extends State<TransactionsPage> {
 
       Future.wait(futures)
           .then((value) {
-            MonekinSnackbar.success(
+            FinAppSnackbar.success(
               SnackbarParams(
                 selectedTransactions.length <= 1
                     ? t.transaction.delete_success
@@ -819,7 +819,7 @@ class TransactionsPageState extends State<TransactionsPage> {
             cleanSelectedTransactions();
           })
           .catchError((err) {
-            MonekinSnackbar.error(SnackbarParams.fromError(err));
+            FinAppSnackbar.error(SnackbarParams.fromError(err));
           });
     });
   }

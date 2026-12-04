@@ -1,20 +1,20 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
-import 'package:monekin/app/home/widgets/new_transaction_fl_button.dart';
-import 'package:monekin/app/layout/widgets/app_navigation_drawer.dart';
-import 'package:monekin/app/layout/window_bar.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/responsive/breakpoint_container.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/widgets/user_avatar.dart';
-import 'package:monekin/core/presentation/widgets/user_profile_builder.dart';
-import 'package:monekin/core/routes/content_modal_observer.dart';
-import 'package:monekin/core/routes/destinations.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/app_utils.dart';
-import 'package:monekin/core/utils/unique_app_widgets_keys.dart';
+import 'package:finapp/app/home/widgets/new_transaction_fl_button.dart';
+import 'package:finapp/app/layout/widgets/app_navigation_drawer.dart';
+import 'package:finapp/app/layout/window_bar.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/responsive/breakpoint_container.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/widgets/user_avatar.dart';
+import 'package:finapp/core/presentation/widgets/user_profile_builder.dart';
+import 'package:finapp/core/routes/content_modal_observer.dart';
+import 'package:finapp/core/routes/destinations.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/app_utils.dart';
+import 'package:finapp/core/utils/unique_app_widgets_keys.dart';
 
 /// Returns the appropriate width for the app navigation sidebar based on screen size
 double getNavigationSidebarWidth(BuildContext context) {

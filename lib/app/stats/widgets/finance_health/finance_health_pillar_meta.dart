@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/services/finance_health_service.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/services/finance_health_service.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// One financial-health pillar with its copy and scores already resolved for
 /// the UI, so the widgets do not have to know which indicator they display.

@@ -1,6 +1,6 @@
 import 'package:dotted_border/dotted_border.dart';
 import 'package:flutter/material.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// A dashed "drop zone"-styled button used to prompt the user to pick a
 /// file. Tapping it triggers [onTap] (typically a file picker call).

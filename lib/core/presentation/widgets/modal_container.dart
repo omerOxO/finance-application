@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/extensions/padding.extension.dart';
-import 'package:monekin/core/routes/route_utils.dart';
+import 'package:finapp/core/extensions/padding.extension.dart';
+import 'package:finapp/core/routes/route_utils.dart';
 
 /// Useful class if you want to differentiate the dismissal of the modal from a return of a result with a null value
 class ModalResult<T> {

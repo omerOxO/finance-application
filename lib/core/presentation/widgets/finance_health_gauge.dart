@@ -1,7 +1,7 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
 
 /// A ~270° circular gauge that displays a 0-100 score with a rounded value arc
 /// and a centered "value / 100" label.

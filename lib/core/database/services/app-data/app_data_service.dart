@@ -1,6 +1,6 @@
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/shared/key_value_pair.dart';
-import 'package:monekin/core/database/services/shared/key_value_service.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/shared/key_value_pair.dart';
+import 'package:finapp/core/database/services/shared/key_value_service.dart';
 
 /// The keys of the avalaible settings of the app
 enum AppDataKey {

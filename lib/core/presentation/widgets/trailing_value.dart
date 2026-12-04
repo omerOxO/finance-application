@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
 
 /// A right-aligned trailing value for [ListTile]s whose primary figure is a
 /// monetary amount, with an optional secondary line below it (e.g. a

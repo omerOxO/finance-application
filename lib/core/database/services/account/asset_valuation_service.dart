@@ -1,15 +1,15 @@
 import 'package:collection/collection.dart';
 import 'package:drift/drift.dart';
 import 'package:flutter/material.dart' show DateUtils;
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/account/asset_service.dart';
-import 'package:monekin/core/database/services/exchange-rate/exchange_rate_service.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/models/asset/asset.dart';
-import 'package:monekin/core/models/transaction/transaction_status.enum.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
-import 'package:monekin/core/utils/uuid.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/account/asset_service.dart';
+import 'package:finapp/core/database/services/exchange-rate/exchange_rate_service.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/models/asset/asset.dart';
+import 'package:finapp/core/models/transaction/transaction_status.enum.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/core/utils/uuid.dart';
 import 'package:rxdart/rxdart.dart';
 
 /// Service for valuation rows, derived asset values, and valuation sync from transactions.

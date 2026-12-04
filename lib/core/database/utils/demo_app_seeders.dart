@@ -1,20 +1,20 @@
 import 'dart:math';
 
 import 'package:drift/drift.dart' show TableInfo, Value;
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/account/holding_service.dart';
-import 'package:monekin/core/database/services/category/category_service.dart';
-import 'package:monekin/core/database/services/user-setting/user_setting_service.dart';
-import 'package:monekin/core/extensions/lists.extensions.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/asset/asset_type.enum.dart';
-import 'package:monekin/core/models/asset/security_type.enum.dart';
-import 'package:monekin/core/models/date-utils/periodicity.dart';
-import 'package:monekin/core/models/goal/goal_type.enum.dart';
-import 'package:monekin/core/models/transaction/transaction_status.enum.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/utils/logger.dart';
-import 'package:monekin/core/utils/uuid.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/account/holding_service.dart';
+import 'package:finapp/core/database/services/category/category_service.dart';
+import 'package:finapp/core/database/services/user-setting/user_setting_service.dart';
+import 'package:finapp/core/extensions/lists.extensions.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/asset/asset_type.enum.dart';
+import 'package:finapp/core/models/asset/security_type.enum.dart';
+import 'package:finapp/core/models/date-utils/periodicity.dart';
+import 'package:finapp/core/models/goal/goal_type.enum.dart';
+import 'package:finapp/core/models/transaction/transaction_status.enum.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/utils/logger.dart';
+import 'package:finapp/core/utils/uuid.dart';
 
 const _cashAccountID = 'acc1';
 const _bankAccountID = 'acc2';

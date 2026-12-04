@@ -1,43 +1,43 @@
 import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:monekin/app/assets/asset_details_page.dart';
-import 'package:monekin/app/debts/debt_details_page.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/securities/security_details_page.dart';
-import 'package:monekin/app/securities/widgets/security_avatar.dart';
-import 'package:monekin/app/transactions/details/utils/show_pay_modal.dart';
-import 'package:monekin/app/transactions/details/widgets/translucent_transaction_status_card.dart';
-import 'package:monekin/core/database/services/account/asset_service.dart';
-import 'package:monekin/core/database/services/account/security_service.dart';
-import 'package:monekin/core/database/services/currency/currency_service.dart';
-import 'package:monekin/core/database/services/debts/debt_service.dart';
-import 'package:monekin/core/database/services/exchange-rate/exchange_rate_service.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/extensions/padding.extension.dart';
-import 'package:monekin/core/extensions/string.extension.dart';
-import 'package:monekin/core/models/debt/debt.dart';
-import 'package:monekin/core/models/supported-icon/icon_displayer.dart';
-import 'package:monekin/core/models/supported-icon/supported_icon.dart';
-import 'package:monekin/core/models/tags/tag.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/models/transaction/transaction_status.enum.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/responsive/page_content.dart';
-import 'package:monekin/core/presentation/theme.dart';
-import 'package:monekin/core/presentation/widgets/card_with_header.dart';
-import 'package:monekin/core/presentation/widgets/confirm_dialog.dart';
-import 'package:monekin/core/presentation/widgets/label_value_info_table.dart';
-import 'package:monekin/core/presentation/widgets/monekin_popup_menu_button.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/services/supported_icon/supported_icon_service.dart';
-import 'package:monekin/core/services/view-actions/transaction_view_actions_service.dart';
-import 'package:monekin/core/utils/constants.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/assets/asset_details_page.dart';
+import 'package:finapp/app/debts/debt_details_page.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/securities/security_details_page.dart';
+import 'package:finapp/app/securities/widgets/security_avatar.dart';
+import 'package:finapp/app/transactions/details/utils/show_pay_modal.dart';
+import 'package:finapp/app/transactions/details/widgets/translucent_transaction_status_card.dart';
+import 'package:finapp/core/database/services/account/asset_service.dart';
+import 'package:finapp/core/database/services/account/security_service.dart';
+import 'package:finapp/core/database/services/currency/currency_service.dart';
+import 'package:finapp/core/database/services/debts/debt_service.dart';
+import 'package:finapp/core/database/services/exchange-rate/exchange_rate_service.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/extensions/padding.extension.dart';
+import 'package:finapp/core/extensions/string.extension.dart';
+import 'package:finapp/core/models/debt/debt.dart';
+import 'package:finapp/core/models/supported-icon/icon_displayer.dart';
+import 'package:finapp/core/models/supported-icon/supported_icon.dart';
+import 'package:finapp/core/models/tags/tag.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/models/transaction/transaction_status.enum.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/responsive/page_content.dart';
+import 'package:finapp/core/presentation/theme.dart';
+import 'package:finapp/core/presentation/widgets/card_with_header.dart';
+import 'package:finapp/core/presentation/widgets/confirm_dialog.dart';
+import 'package:finapp/core/presentation/widgets/label_value_info_table.dart';
+import 'package:finapp/core/presentation/widgets/finapp_popup_menu_button.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/services/supported_icon/supported_icon_service.dart';
+import 'package:finapp/core/services/view-actions/transaction_view_actions_service.dart';
+import 'package:finapp/core/utils/constants.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 import '../../../core/models/transaction/transaction_type.enum.dart';
 import '../../../core/presentation/app_colors.dart';
@@ -97,7 +97,7 @@ class _TransactionDetailsPageState extends State<TransactionDetailsPage> {
         TransactionService.instance.deleteTransaction(transaction.id).then((
           value,
         ) {
-          MonekinSnackbar.success(
+          FinAppSnackbar.success(
             SnackbarParams(
               '${t.transaction.next_payments.skip_success}. ${t.transaction.next_payments.recurrent_rule_finished}',
             ),
@@ -115,7 +115,7 @@ class _TransactionDetailsPageState extends State<TransactionDetailsPage> {
       ) {
         if (inserted == 0) return;
 
-        MonekinSnackbar.success(
+        FinAppSnackbar.success(
           SnackbarParams(t.transaction.next_payments.skip_success),
         );
       });
@@ -313,7 +313,7 @@ class _TransactionDetailsPageState extends State<TransactionDetailsPage> {
 
         return PageFramework(
           appBarActions: [
-            MonekinPopupMenuButton(
+            FinAppPopupMenuButton(
               actionItems: transactionDetailsActions
                   .where((a) => a.role != null)
                   .toList(),

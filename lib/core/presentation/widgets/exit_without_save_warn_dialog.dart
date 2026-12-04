@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/presentation/widgets/confirm_dialog.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/presentation/widgets/confirm_dialog.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 Future<Null> showExitWithoutSaveWarnDialog(BuildContext context) {
   final t = Translations.of(context);

@@ -3,19 +3,19 @@
 import 'package:collection/collection.dart';
 import 'package:drift/drift.dart' show OrderBy, OrderingMode, OrderingTerm;
 import 'package:flutter/material.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/transactions/list/widgets/transaction_list.dart';
-import 'package:monekin/app/transactions/list/widgets/transaction_list_tile.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/extensions/padding.extension.dart';
-import 'package:monekin/core/models/date-utils/periodicity.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/widgets/expanding_segmented_tabs.dart';
-import 'package:monekin/core/presentation/widgets/no_results.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/transactions/list/widgets/transaction_list.dart';
+import 'package:finapp/app/transactions/list/widgets/transaction_list_tile.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/extensions/padding.extension.dart';
+import 'package:finapp/core/models/date-utils/periodicity.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/widgets/expanding_segmented_tabs.dart';
+import 'package:finapp/core/presentation/widgets/no_results.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 class RecurrentTransactionPage extends StatefulWidget {
   const RecurrentTransactionPage({super.key});

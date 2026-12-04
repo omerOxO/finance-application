@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/accounts/account_form.dart';
-import 'package:monekin/app/accounts/all_accounts_page.dart';
-import 'package:monekin/app/accounts/details/account_details.dart';
-import 'package:monekin/app/accounts/widgets/account_group.dart';
-import 'package:monekin/core/database/services/account/account_service.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/date-utils/date_period_state.dart';
-import 'package:monekin/core/presentation/widgets/card_with_header.dart';
-import 'package:monekin/core/presentation/widgets/no_results.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
-import 'package:monekin/core/presentation/widgets/trending_value.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/accounts/account_form.dart';
+import 'package:finapp/app/accounts/all_accounts_page.dart';
+import 'package:finapp/app/accounts/details/account_details.dart';
+import 'package:finapp/app/accounts/widgets/account_group.dart';
+import 'package:finapp/core/database/services/account/account_service.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/date-utils/date_period_state.dart';
+import 'package:finapp/core/presentation/widgets/card_with_header.dart';
+import 'package:finapp/core/presentation/widgets/no_results.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/presentation/widgets/trending_value.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:skeletonizer/skeletonizer.dart';
 
 /// A vertical list of the user's active accounts, where the accounts sharing a

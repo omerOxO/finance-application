@@ -1,14 +1,14 @@
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:monekin/app/transactions/details/utils/transaction_details.utils.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/category/category.dart';
-import 'package:monekin/core/models/date-utils/periodicity.dart';
-import 'package:monekin/core/models/transaction/transaction_status.enum.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/app/transactions/details/utils/transaction_details.utils.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/category/category.dart';
+import 'package:finapp/core/models/date-utils/periodicity.dart';
+import 'package:finapp/core/models/transaction/transaction_status.enum.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
 
 /// The transactions list shows the payments the user still has to settle in
 /// their own section, above the rest of the ledger. What lands there is decided

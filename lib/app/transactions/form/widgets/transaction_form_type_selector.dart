@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/transactions/form/state/transaction_form_controller.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/widgets/expanding_segmented_tabs.dart';
+import 'package:finapp/app/transactions/form/state/transaction_form_controller.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/widgets/expanding_segmented_tabs.dart';
 import 'package:provider/provider.dart';
 
 /// Segmented control for income / expense / transfer.

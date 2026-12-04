@@ -1,14 +1,14 @@
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/account/holding_service.dart';
-import 'package:monekin/core/database/services/exchange-rate/exchange_rate_service.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/asset/holding.dart';
-import 'package:monekin/core/models/asset/security_type.enum.dart';
-import 'package:monekin/core/models/date-utils/periodicity.dart';
-import 'package:monekin/core/models/transaction/transaction_status.enum.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/account/holding_service.dart';
+import 'package:finapp/core/database/services/exchange-rate/exchange_rate_service.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/asset/holding.dart';
+import 'package:finapp/core/models/asset/security_type.enum.dart';
+import 'package:finapp/core/models/date-utils/periodicity.dart';
+import 'package:finapp/core/models/transaction/transaction_status.enum.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
 
 void main() {
   late AppDB db;

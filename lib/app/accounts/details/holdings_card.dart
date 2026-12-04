@@ -1,26 +1,26 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/securities/security_details_page.dart';
-import 'package:monekin/app/securities/widgets/security_avatar.dart';
-import 'package:monekin/app/securities/widgets/security_form_sheet.dart';
-import 'package:monekin/app/securities/widgets/security_price_form_dialog.dart';
-import 'package:monekin/app/transactions/form/transaction_form.page.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/account/holding_service.dart';
-import 'package:monekin/core/database/services/account/security_service.dart';
-import 'package:monekin/core/database/services/currency/currency_service.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/asset/holding.dart';
-import 'package:monekin/core/models/currency/currency.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/animations/animated_expanded.dart';
-import 'package:monekin/core/presentation/widgets/card_with_header.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/core/presentation/widgets/monekin_popup_menu_button.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
-import 'package:monekin/core/presentation/widgets/trailing_value.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/list_tile_action_item.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/securities/security_details_page.dart';
+import 'package:finapp/app/securities/widgets/security_avatar.dart';
+import 'package:finapp/app/securities/widgets/security_form_sheet.dart';
+import 'package:finapp/app/securities/widgets/security_price_form_dialog.dart';
+import 'package:finapp/app/transactions/form/transaction_form.page.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/account/holding_service.dart';
+import 'package:finapp/core/database/services/account/security_service.dart';
+import 'package:finapp/core/database/services/currency/currency_service.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/asset/holding.dart';
+import 'package:finapp/core/models/currency/currency.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/animations/animated_expanded.dart';
+import 'package:finapp/core/presentation/widgets/card_with_header.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/core/presentation/widgets/finapp_popup_menu_button.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
+import 'package:finapp/core/presentation/widgets/trailing_value.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/list_tile_action_item.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// A card that lists the holdings of an investment account and lets the user
 /// buy/sell, update prices and manage securities.
@@ -128,7 +128,7 @@ class _HoldingTile extends StatelessWidget {
                   ).textTheme.bodySmall!.copyWith(color: pnlColor),
                 ),
               ),
-              MonekinPopupMenuButton(
+              FinAppPopupMenuButton(
                 actionItems: [
                   ListTileActionItem(
                     label: t.assets.holdings.buy,

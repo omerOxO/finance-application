@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/date-utils/periodicity.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/date-utils/periodicity.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
 
 /// The recurrent transactions page sums every recurrency into a single
 /// per-period figure. It does so through the *balance* each one causes, since a

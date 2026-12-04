@@ -2,12 +2,12 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/styles/borders.dart';
-import 'package:monekin/core/utils/app_utils.dart';
-import 'package:monekin/core/utils/unique_app_widgets_keys.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/styles/borders.dart';
+import 'package:finapp/core/utils/app_utils.dart';
+import 'package:finapp/core/utils/unique_app_widgets_keys.dart';
 
 abstract class RouteUtils {
   static Future<T?> pushRoute<T extends Object>(

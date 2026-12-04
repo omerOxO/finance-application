@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:monekin/app/stats/widgets/finance_health/finance_health_pillar_meta.dart';
-import 'package:monekin/app/stats/widgets/finance_health/finance_health_score_sheet.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/services/finance_health_service.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/stats/widgets/finance_health/finance_health_pillar_meta.dart';
+import 'package:finapp/app/stats/widgets/finance_health/finance_health_score_sheet.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/services/finance_health_service.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 void main() {
   Widget buildSheet({

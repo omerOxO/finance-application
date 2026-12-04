@@ -43,7 +43,7 @@ class MarketHistoricalPrice {
 
 /// Abstraction over an online market-data source (stock/fund/crypto).
 ///
-/// Monekin is offline-first, so implementations only ever hit the network as a
+/// FinApp is offline-first, so implementations only ever hit the network as a
 /// direct result of a user action and must degrade gracefully (empty/null,
 /// never throw) when offline.
 abstract class MarketDataProvider {

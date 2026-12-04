@@ -2,9 +2,9 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/unique_app_widgets_keys.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/unique_app_widgets_keys.dart';
 
 void main() {
   void setSurfaceSize(WidgetTester tester, Size size) {
@@ -57,7 +57,7 @@ void main() {
 
     // A long message: squeezed into a fraction of the panel it grows tall
     // enough to be pushed off screen by the footer buttons.
-    MonekinSnackbar.info(
+    FinAppSnackbar.info(
       SnackbarParams(
         'This account can no longer change its type, since it already has '
         'holdings, trades or snapshots.',
@@ -70,7 +70,7 @@ void main() {
     expect(find.byType(SnackBar), findsOneWidget);
 
     final drawer = tester.getRect(find.byType(SideDrawerScope));
-    final content = tester.getRect(find.byType(MonekinSnackbarContent));
+    final content = tester.getRect(find.byType(FinAppSnackbarContent));
 
     // Window-sized margins would squeeze the content out of the panel.
     expect(content.left, greaterThanOrEqualTo(drawer.left));
@@ -86,12 +86,12 @@ void main() {
     setSurfaceSize(tester, const Size(1400, 900));
     await tester.pumpWidget(buildApp());
 
-    MonekinSnackbar.info(SnackbarParams('Account saved'));
+    FinAppSnackbar.info(SnackbarParams('Account saved'));
     await tester.pumpAndSettle();
 
     expect(find.byType(SnackBar), findsOneWidget);
 
-    final content = tester.getRect(find.byType(MonekinSnackbarContent));
+    final content = tester.getRect(find.byType(FinAppSnackbarContent));
     expect(content.right, lessThanOrEqualTo(1400 - 16));
     expect(content.left, greaterThan(1400 / 2));
 

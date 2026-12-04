@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/models/supported-icon/icon_displayer.dart';
-import 'package:monekin/core/models/supported-icon/supported_icon.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/widgets/bottomSheetFooter.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/core/presentation/widgets/scrollable_with_bottom_gradient.dart';
-import 'package:monekin/core/presentation/widgets/sheet_or_fixed.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/services/supported_icon/supported_icon_service.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/models/supported-icon/icon_displayer.dart';
+import 'package:finapp/core/models/supported-icon/supported_icon.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/widgets/bottomSheetFooter.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/core/presentation/widgets/scrollable_with_bottom_gradient.dart';
+import 'package:finapp/core/presentation/widgets/sheet_or_fixed.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/services/supported_icon/supported_icon_service.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 Future<void> showIconSelectorModal(
   BuildContext context,

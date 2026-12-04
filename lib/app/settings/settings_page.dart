@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/accounts/all_accounts_page.dart';
-import 'package:monekin/app/categories/categories_list_page.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/settings/pages/appareance_settings.page.dart';
-import 'package:monekin/app/settings/pages/backup/backup_settings.page.dart';
-import 'package:monekin/app/settings/pages/general_settings.page.dart';
-import 'package:monekin/app/settings/pages/transactions_settings.page.dart';
-import 'package:monekin/app/tags/tag_list.page.dart';
-import 'package:monekin/core/extensions/padding.extension.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/saved_filters_list_page.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/accounts/all_accounts_page.dart';
+import 'package:finapp/app/categories/categories_list_page.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/settings/pages/appareance_settings.page.dart';
+import 'package:finapp/app/settings/pages/backup/backup_settings.page.dart';
+import 'package:finapp/app/settings/pages/general_settings.page.dart';
+import 'package:finapp/app/settings/pages/transactions_settings.page.dart';
+import 'package:finapp/app/tags/tag_list.page.dart';
+import 'package:finapp/core/extensions/padding.extension.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/saved_filters_list_page.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 class SettingsPage extends StatefulWidget {
   const SettingsPage({super.key});

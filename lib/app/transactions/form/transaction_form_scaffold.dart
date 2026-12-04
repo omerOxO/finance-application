@@ -1,19 +1,19 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/transactions/form/state/transaction_form_controller.dart';
-import 'package:monekin/app/transactions/form/widgets/debt_link_banner.dart';
-import 'package:monekin/app/transactions/form/widgets/transaction_account_category_selector.dart';
-import 'package:monekin/app/transactions/form/widgets/transaction_form_amount_block.dart';
-import 'package:monekin/app/transactions/form/widgets/transaction_form_details_sections.dart';
-import 'package:monekin/app/transactions/form/widgets/transaction_form_dual_leg_amount_section.dart';
-import 'package:monekin/app/transactions/form/widgets/transaction_form_security_trade_section.dart';
-import 'package:monekin/app/transactions/form/widgets/transaction_form_type_selector.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/presentation/responsive/breakpoint_container.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/styles/button_styles.dart';
-import 'package:monekin/core/presentation/widgets/persistent_footer_button.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/transactions/form/state/transaction_form_controller.dart';
+import 'package:finapp/app/transactions/form/widgets/debt_link_banner.dart';
+import 'package:finapp/app/transactions/form/widgets/transaction_account_category_selector.dart';
+import 'package:finapp/app/transactions/form/widgets/transaction_form_amount_block.dart';
+import 'package:finapp/app/transactions/form/widgets/transaction_form_details_sections.dart';
+import 'package:finapp/app/transactions/form/widgets/transaction_form_dual_leg_amount_section.dart';
+import 'package:finapp/app/transactions/form/widgets/transaction_form_security_trade_section.dart';
+import 'package:finapp/app/transactions/form/widgets/transaction_form_type_selector.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/presentation/responsive/breakpoint_container.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/styles/button_styles.dart';
+import 'package:finapp/core/presentation/widgets/persistent_footer_button.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:provider/provider.dart';
 
 class TransactionFormScaffold extends StatelessWidget {

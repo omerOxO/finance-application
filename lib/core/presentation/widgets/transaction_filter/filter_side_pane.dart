@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_form.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_form.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// A persistent, non-modal filter panel meant to live beside the page content
 /// on wide layouts (a split pane). Unlike a drawer/bottom sheet, the content

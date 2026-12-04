@@ -1,7 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:monekin/app/stats/widgets/portfolio/portfolio_treemap_layout.dart';
+import 'package:finapp/app/stats/widgets/portfolio/portfolio_treemap_layout.dart';
 
 void main() {
   group('squarifyTreemap', () {

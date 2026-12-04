@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/stats/widgets/finance_health/finance_health_pillar_meta.dart';
-import 'package:monekin/app/stats/widgets/finance_health/finance_health_pillar_sheet.dart';
-import 'package:monekin/app/stats/widgets/finance_health/finance_health_reliability_banner.dart';
-import 'package:monekin/app/stats/widgets/finance_health/finance_health_score_sheet.dart';
-import 'package:monekin/app/stats/widgets/finance_health/finance_health_summary.dart';
-import 'package:monekin/app/stats/widgets/stats_cards_layout.dart';
-import 'package:monekin/core/models/date-utils/date_period_state.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/widgets/animated_progress_bar.dart';
-import 'package:monekin/core/presentation/widgets/card_with_header.dart';
-import 'package:monekin/core/presentation/widgets/tappable.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
-import 'package:monekin/core/services/finance_health_service.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/stats/widgets/finance_health/finance_health_pillar_meta.dart';
+import 'package:finapp/app/stats/widgets/finance_health/finance_health_pillar_sheet.dart';
+import 'package:finapp/app/stats/widgets/finance_health/finance_health_reliability_banner.dart';
+import 'package:finapp/app/stats/widgets/finance_health/finance_health_score_sheet.dart';
+import 'package:finapp/app/stats/widgets/finance_health/finance_health_summary.dart';
+import 'package:finapp/app/stats/widgets/stats_cards_layout.dart';
+import 'package:finapp/core/models/date-utils/date_period_state.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/widgets/animated_progress_bar.dart';
+import 'package:finapp/core/presentation/widgets/card_with_header.dart';
+import 'package:finapp/core/presentation/widgets/tappable.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/core/services/finance_health_service.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:rxdart/rxdart.dart';
 
 class FinanceHealthDetails extends StatefulWidget {

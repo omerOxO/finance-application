@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/stats/widgets/net_worth/net_worth_composition_card.dart';
-import 'package:monekin/app/stats/widgets/net_worth/net_worth_evolution_card.dart';
-import 'package:monekin/app/stats/widgets/stats_cards_layout.dart';
-import 'package:monekin/core/models/date-utils/date_period_state.dart';
-import 'package:monekin/core/presentation/widgets/card_with_header.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/stats/widgets/net_worth/net_worth_composition_card.dart';
+import 'package:finapp/app/stats/widgets/net_worth/net_worth_evolution_card.dart';
+import 'package:finapp/app/stats/widgets/stats_cards_layout.dart';
+import 'package:finapp/core/models/date-utils/date_period_state.dart';
+import 'package:finapp/core/presentation/widgets/card_with_header.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 class NetWorthTab extends StatelessWidget {
   const NetWorthTab({

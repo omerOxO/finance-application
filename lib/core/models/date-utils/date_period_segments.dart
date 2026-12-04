@@ -1,10 +1,10 @@
 import 'dart:math';
 
 import 'package:intl/intl.dart';
-import 'package:monekin/core/models/date-utils/date_period.dart';
-import 'package:monekin/core/models/date-utils/date_period_state.dart';
-import 'package:monekin/core/models/date-utils/period_type.dart';
-import 'package:monekin/core/models/date-utils/periodicity.dart';
+import 'package:finapp/core/models/date-utils/date_period.dart';
+import 'package:finapp/core/models/date-utils/date_period_state.dart';
+import 'package:finapp/core/models/date-utils/period_type.dart';
+import 'package:finapp/core/models/date-utils/periodicity.dart';
 
 /// One slice of a [DatePeriodState], as drawn by the "by periods" bar chart.
 class DatePeriodSegment {

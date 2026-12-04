@@ -2,13 +2,13 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:monekin/core/models/date-utils/date_period.dart';
-import 'package:monekin/core/models/date-utils/date_period_state.dart';
-import 'package:monekin/core/models/date-utils/period_type.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/widgets/dates/date_period_modal.dart';
-import 'package:monekin/core/utils/app_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/models/date-utils/date_period.dart';
+import 'package:finapp/core/models/date-utils/date_period_state.dart';
+import 'package:finapp/core/models/date-utils/period_type.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/widgets/dates/date_period_modal.dart';
+import 'package:finapp/core/utils/app_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// A quick date-range preset that maps a short label to a [DatePeriod].
 ///

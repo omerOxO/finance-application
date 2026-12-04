@@ -1,4 +1,4 @@
-import 'package:monekin/core/database/app_db.dart';
+import 'package:finapp/core/database/app_db.dart';
 
 class SavedFilter extends SavedFilterInDB {
   final TransactionFilterSetInDB filterSet;

@@ -1,37 +1,35 @@
-import 'dart:io';
-
 import 'package:drift/drift.dart';
-import 'package:drift/native.dart';
 import 'package:flutter/foundation.dart' show visibleForTesting;
 import 'package:flutter/services.dart' show rootBundle;
-import 'package:monekin/core/database/services/app-data/app_data_service.dart';
-import 'package:monekin/core/database/services/category/category_service.dart';
-import 'package:monekin/core/database/services/currency/currency_service.dart';
-import 'package:monekin/core/database/services/taxonomy/taxonomy_service.dart';
-import 'package:monekin/core/database/services/user-setting/user_setting_service.dart';
-import 'package:monekin/core/database/sql/initial/seed.dart';
-import 'package:monekin/core/database/utils/converters/custom_enum_converter.dart';
-import 'package:monekin/core/database/utils/converters/date_converters.dart';
-import 'package:monekin/core/database/utils/converters/list_converters.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/asset/asset.dart';
-import 'package:monekin/core/models/asset/asset_type.enum.dart';
-import 'package:monekin/core/models/asset/security_type.enum.dart';
-import 'package:monekin/core/models/budget/budget.dart';
-import 'package:monekin/core/models/category/category.dart';
-import 'package:monekin/core/models/date-utils/periodicity.dart';
-import 'package:monekin/core/models/debt/debt.dart';
-import 'package:monekin/core/models/debt/debt_direction.enum.dart';
-import 'package:monekin/core/models/exchange-rate/exchange_rate.dart';
-import 'package:monekin/core/models/filters/saved_filter.dart';
-import 'package:monekin/core/models/goal/goal.dart';
-import 'package:monekin/core/models/goal/goal_type.enum.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/models/transaction/transaction_status.enum.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/utils/logger.dart';
-import 'package:path/path.dart';
-import 'package:path_provider/path_provider.dart';
+import 'package:finapp/core/database/connection/connection.dart'
+    as db_connection;
+import 'package:finapp/core/database/connection/db_storage.dart' as db_storage;
+import 'package:finapp/core/database/services/app-data/app_data_service.dart';
+import 'package:finapp/core/database/services/category/category_service.dart';
+import 'package:finapp/core/database/services/currency/currency_service.dart';
+import 'package:finapp/core/database/services/taxonomy/taxonomy_service.dart';
+import 'package:finapp/core/database/services/user-setting/user_setting_service.dart';
+import 'package:finapp/core/database/sql/initial/seed.dart';
+import 'package:finapp/core/database/utils/converters/custom_enum_converter.dart';
+import 'package:finapp/core/database/utils/converters/date_converters.dart';
+import 'package:finapp/core/database/utils/converters/list_converters.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/asset/asset.dart';
+import 'package:finapp/core/models/asset/asset_type.enum.dart';
+import 'package:finapp/core/models/asset/security_type.enum.dart';
+import 'package:finapp/core/models/budget/budget.dart';
+import 'package:finapp/core/models/category/category.dart';
+import 'package:finapp/core/models/date-utils/periodicity.dart';
+import 'package:finapp/core/models/debt/debt.dart';
+import 'package:finapp/core/models/debt/debt_direction.enum.dart';
+import 'package:finapp/core/models/exchange-rate/exchange_rate.dart';
+import 'package:finapp/core/models/filters/saved_filter.dart';
+import 'package:finapp/core/models/goal/goal.dart';
+import 'package:finapp/core/models/goal/goal_type.enum.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/models/transaction/transaction_status.enum.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/utils/logger.dart';
 
 part 'app_db.g.dart';
 
@@ -43,13 +41,19 @@ class AppDB extends _$AppDB {
     required this.dbName,
     required this.inMemory,
     required this.logStatements,
-  }) : super(openConnection(dbName, logStatements: logStatements));
+  }) : super(
+         db_connection.connect(
+           dbName,
+           logStatements: logStatements,
+           inMemory: inMemory,
+         ),
+       );
 
-  /// Overridable with `--dart-define=MONEKIN_DB_NAME=...` so tools (e.g. the
+  /// Overridable with `--dart-define=FINAPP_DB_NAME=...` so tools (e.g. the
   /// store screenshots script) never touch the user's real database.
   static final AppDB instance = AppDB._(
     dbName: const String.fromEnvironment(
-      'MONEKIN_DB_NAME',
+      'FINAPP_DB_NAME',
       defaultValue: 'database.db',
     ),
     inMemory: false,
@@ -72,12 +76,14 @@ class AppDB extends _$AppDB {
 
   /// Get the path to the app user DB
   Future<String> get databasePath async =>
-      join((await getApplicationDocumentsDirectory()).path, dbName);
+      db_storage.getAppDatabasePath(dbName);
 
-  /// Returns the database file instance
-  Future<File> getDatabaseFile() async {
-    return File(await databasePath);
-  }
+  /// Returns the database size in bytes
+  Future<int?> getDatabaseSize() async => db_storage.getDatabaseSize(dbName);
+
+  /// Returns the last modified date of the database
+  Future<DateTime?> getDatabaseLastModified() async =>
+      db_storage.getDatabaseLastModified(dbName);
 
   Future<void> migrateDB(int from, int to) async {
     Logger.printDebug('Executing migrations from previous version [$from]...');
@@ -85,29 +91,8 @@ class AppDB extends _$AppDB {
     await UserSettingService.instance.initializeGlobalStateMap();
     await AppDataService.instance.initializeGlobalStateMap();
 
-    // Get current database file and create a backup file
-    final dbFile = await getDatabaseFile();
-
-    if (!(await dbFile.exists())) {
-      throw Exception('Database file not found');
-    }
-
-    final backupFile = File(
-      join(
-        dirname(dbFile.path),
-        '${basenameWithoutExtension(dbFile.path)}.pre_migration_v$from.db',
-      ),
-    );
-
-    // A backup from a previous (failed) attempt may still be on disk. On
-    // Windows `File.copy` throws if the destination already exists, so
-    // remove any stale copy first.
-    if (await backupFile.exists()) {
-      await backupFile.delete();
-    }
-
-    await dbFile.copy(backupFile.path);
-    Logger.printDebug('Pre-migration backup created at ${backupFile.path}');
+    // Create a pre-migration backup if on a file-backed platform
+    final backupPath = await db_storage.backupDatabaseFile(dbName, from);
 
     for (var i = from + 1; i <= to; i++) {
       Logger.printDebug('Migrating database to v$i...');
@@ -175,7 +160,7 @@ class AppDB extends _$AppDB {
           targetVersion: i,
           cause: e,
           stackTrace: stackTrace,
-          backupPath: await backupFile.exists() ? backupFile.path : null,
+          backupPath: backupPath,
         );
       } finally {
         // Re-enable FK enforcement after the transaction, whatever happened.
@@ -184,9 +169,7 @@ class AppDB extends _$AppDB {
     }
 
     // Clean up the backup file if the migration was successful
-    if (await backupFile.exists()) {
-      await backupFile.delete();
-    }
+    await db_storage.deleteBackupFileIfExists(backupPath);
 
     Logger.printDebug('Migration completed!');
   }
@@ -298,18 +281,8 @@ class MigrationFailedException implements Exception {
       'Cause: $cause';
 }
 
-LazyDatabase openConnection(String dbName, {bool logStatements = false}) {
-  return LazyDatabase(() async {
-    // Should be in the same route as the indicated in the databasePath getter of the AppDB class
-    final file = File(
-      join((await getApplicationDocumentsDirectory()).path, dbName),
-    );
-
-    return NativeDatabase.createBackgroundConnection(
-      file,
-      logStatements: logStatements,
-    );
-  });
+DatabaseConnection openConnection(String dbName, {bool logStatements = false}) {
+  return db_connection.connect(dbName, logStatements: logStatements);
 }
 
 /// Splits a string containing multiple SQL statements into a list of individual statements.

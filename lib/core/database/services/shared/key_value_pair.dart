@@ -1,6 +1,6 @@
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/app-data/app_data_service.dart';
-import 'package:monekin/core/database/services/user-setting/user_setting_service.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/app-data/app_data_service.dart';
+import 'package:finapp/core/database/services/user-setting/user_setting_service.dart';
 
 class KeyValuePairInDB<T extends Enum> {
   final T key;

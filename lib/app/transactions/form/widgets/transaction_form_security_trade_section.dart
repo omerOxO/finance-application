@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:monekin/app/transactions/form/state/transaction_form_controller.dart';
-import 'package:monekin/app/transactions/form/widgets/transaction_form_trade_conversion_card.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/widgets/expanding_segmented_tabs.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/transactions/form/state/transaction_form_controller.dart';
+import 'package:finapp/app/transactions/form/widgets/transaction_form_trade_conversion_card.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/widgets/expanding_segmented_tabs.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:provider/provider.dart';
 
 /// Buy/sell editor for a security trade (type N with a securityID): a buy/sell

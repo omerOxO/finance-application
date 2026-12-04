@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/transactions/form/state/transaction_form_controller.dart';
-import 'package:monekin/app/transactions/form/widgets/transaction_form_amount_block.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/account/account_service.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/supported-icon/icon_displayer.dart';
-import 'package:monekin/core/presentation/animations/animated_expanded.dart';
-import 'package:monekin/core/presentation/animations/shake_widget.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/styles/borders.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
-import 'package:monekin/core/utils/focus.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/transactions/form/state/transaction_form_controller.dart';
+import 'package:finapp/app/transactions/form/widgets/transaction_form_amount_block.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/account/account_service.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/supported-icon/icon_displayer.dart';
+import 'package:finapp/core/presentation/animations/animated_expanded.dart';
+import 'package:finapp/core/presentation/animations/shake_widget.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/styles/borders.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
+import 'package:finapp/core/utils/focus.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:provider/provider.dart';
 
 String _formatMoney(double amount, CurrencyInDB? currency) {

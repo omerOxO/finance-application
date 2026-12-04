@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/supported-icon/icon_displayer.dart';
-import 'package:monekin/core/models/supported-icon/supported_icon.dart';
-import 'package:monekin/core/presentation/theme.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/supported-icon/icon_displayer.dart';
+import 'package:finapp/core/models/supported-icon/supported_icon.dart';
+import 'package:finapp/core/presentation/theme.dart';
 
 /// A list row on the dashboard or the stats: either a single account or several
 /// accounts that share the same [Account.groupName].

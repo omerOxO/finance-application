@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/extensions/lists.extensions.dart';
-import 'package:monekin/core/presentation/widgets/color_picker/custom_color_picker_modal.dart';
-import 'package:monekin/core/presentation/widgets/gradient-box.borders.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/core/presentation/widgets/sheet_or_fixed.dart';
-import 'package:monekin/core/presentation/widgets/tappable.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/extensions/lists.extensions.dart';
+import 'package:finapp/core/presentation/widgets/color_picker/custom_color_picker_modal.dart';
+import 'package:finapp/core/presentation/widgets/gradient-box.borders.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/core/presentation/widgets/sheet_or_fixed.dart';
+import 'package:finapp/core/presentation/widgets/tappable.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 Future<void> showColorPickerModal(
   BuildContext context,

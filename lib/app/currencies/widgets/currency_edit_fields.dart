@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/models/currency/currency.dart';
-import 'package:monekin/core/models/currency/currency_type.enum.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/widgets/bottomSheetFooter.dart';
-import 'package:monekin/core/presentation/widgets/dynamic_selector_modal.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/core/presentation/widgets/tappable-text-entry.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/models/currency/currency.dart';
+import 'package:finapp/core/models/currency/currency_type.enum.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/widgets/bottomSheetFooter.dart';
+import 'package:finapp/core/presentation/widgets/dynamic_selector_modal.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/core/presentation/widgets/tappable-text-entry.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 class CurrencyEditFields extends StatefulWidget {
   const CurrencyEditFields({

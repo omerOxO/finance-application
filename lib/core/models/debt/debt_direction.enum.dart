@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart' show Colors, Icons;
 import 'package:flutter/widgets.dart';
-import 'package:monekin/core/database/utils/database_enum.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/database/utils/database_enum.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 enum DebtDirection implements DatabaseEnum<int> {
   /// The user lent money to someone else

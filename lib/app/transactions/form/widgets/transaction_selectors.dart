@@ -1,19 +1,19 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/tags/tags_selector.modal.dart';
-import 'package:monekin/app/transactions/form/dialogs/transaction_status_selector.dart';
-import 'package:monekin/app/transactions/form/state/transaction_form_controller.dart';
-import 'package:monekin/app/transactions/form/widgets/custom_interval_selector.dart';
-import 'package:monekin/app/transactions/form/widgets/tr_form_interval_selector.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/models/tags/tag.dart';
-import 'package:monekin/core/models/transaction/recurrency_data.dart';
-import 'package:monekin/core/models/transaction/transaction_status.enum.dart';
-import 'package:monekin/core/presentation/animations/scaled_animated_switcher.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/widgets/dynamic_selector_modal.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/focus.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/tags/tags_selector.modal.dart';
+import 'package:finapp/app/transactions/form/dialogs/transaction_status_selector.dart';
+import 'package:finapp/app/transactions/form/state/transaction_form_controller.dart';
+import 'package:finapp/app/transactions/form/widgets/custom_interval_selector.dart';
+import 'package:finapp/app/transactions/form/widgets/tr_form_interval_selector.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/models/tags/tag.dart';
+import 'package:finapp/core/models/transaction/recurrency_data.dart';
+import 'package:finapp/core/models/transaction/transaction_status.enum.dart';
+import 'package:finapp/core/presentation/animations/scaled_animated_switcher.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/widgets/dynamic_selector_modal.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/focus.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:provider/provider.dart';
 
 class TransactionStatusSelector extends StatelessWidget {

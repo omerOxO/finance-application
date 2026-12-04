@@ -2,16 +2,16 @@ import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:monekin/app/stats/widgets/portfolio/portfolio_treemap_layout.dart';
-import 'package:monekin/core/database/services/account/holding_service.dart';
-import 'package:monekin/core/database/services/account/security_service.dart';
-import 'package:monekin/core/database/services/exchange-rate/exchange_rate_service.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/widgets/expanding_segmented_tabs.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
-import 'package:monekin/core/presentation/widgets/trending_value.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/stats/widgets/portfolio/portfolio_treemap_layout.dart';
+import 'package:finapp/core/database/services/account/holding_service.dart';
+import 'package:finapp/core/database/services/account/security_service.dart';
+import 'package:finapp/core/database/services/exchange-rate/exchange_rate_service.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/widgets/expanding_segmented_tabs.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/core/presentation/widgets/trending_value.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 enum _PerformanceMode { daily, pnl, returnRate }
 

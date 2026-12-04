@@ -1,8 +1,8 @@
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/account/security_service.dart';
-import 'package:monekin/core/models/asset/security_type.enum.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/account/security_service.dart';
+import 'package:finapp/core/models/asset/security_type.enum.dart';
 
 void main() {
   late AppDB db;

@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
 
 abstract class AppUtils {
   /// The platform the UI should adapt to. Mirrors [defaultTargetPlatform], so
@@ -10,15 +10,17 @@ abstract class AppUtils {
   static TargetPlatform get platform => defaultTargetPlatform;
 
   static bool get isDesktop {
-    return platform == TargetPlatform.macOS ||
-        platform == TargetPlatform.windows ||
-        platform == TargetPlatform.linux;
+    return !kIsWeb &&
+        (platform == TargetPlatform.macOS ||
+            platform == TargetPlatform.windows ||
+            platform == TargetPlatform.linux);
   }
 
   /// Apple platforms (macOS/iOS), which follow their own conventions (e.g. the
   /// window traffic-light controls live on the left, larger corner radii...).
   static bool get isApple {
-    return platform == TargetPlatform.macOS || platform == TargetPlatform.iOS;
+    return !kIsWeb &&
+        (platform == TargetPlatform.macOS || platform == TargetPlatform.iOS);
   }
 
   /// Whether the primary input is a pointer (mouse/trackpad). Used to decide

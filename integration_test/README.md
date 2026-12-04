@@ -9,7 +9,7 @@ flutter test integration_test/tests/<file>.dart     # a single test
 
 - `tests/navigation/` — navigation smoke tests.
 - `tests/screenshots/` — store screenshot generation (see below).
-- `tests/helpers.dart` — shared setup (`setupMonekin`, `startMonekin`, `takeScreenshot`...).
+- `tests/helpers.dart` — shared setup (`setupFinApp`, `startFinApp`, `takeScreenshot`...).
 
 ## Generating store screenshots
 

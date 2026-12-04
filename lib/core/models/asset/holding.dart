@@ -1,5 +1,5 @@
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/models/asset/security_type.enum.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/models/asset/security_type.enum.dart';
 
 /// A holding valued **as of a specific date** (time-aware): quantity, market
 /// value and cost basis are reconstructed for that date. Monetary values are in

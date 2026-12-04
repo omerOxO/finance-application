@@ -1,14 +1,14 @@
 import 'package:drift/drift.dart';
 import 'package:flutter/foundation.dart' show visibleForTesting;
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/exchange-rate/exchange_rate_service.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/asset/holding.dart';
-import 'package:monekin/core/models/asset/security_type.enum.dart';
-import 'package:monekin/core/models/transaction/transaction_status.enum.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/utils/uuid.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/exchange-rate/exchange_rate_service.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/asset/holding.dart';
+import 'package:finapp/core/models/asset/security_type.enum.dart';
+import 'package:finapp/core/models/transaction/transaction_status.enum.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/utils/uuid.dart';
 import 'package:rxdart/rxdart.dart';
 
 /// Manages [holdings] (positions of a [security] inside an account) using a

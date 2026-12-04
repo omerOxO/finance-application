@@ -1,11 +1,11 @@
 import 'package:dynamic_color/dynamic_color.dart';
 import 'package:flutter/material.dart';
-import 'package:monekin/core/database/services/user-setting/enum/app-fonts.enum.dart';
-import 'package:monekin/core/database/services/user-setting/user_setting_service.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/presentation/styles/borders.dart';
-import 'package:monekin/core/presentation/styles/button_styles.dart';
-import 'package:monekin/core/utils/app_utils.dart';
+import 'package:finapp/core/database/services/user-setting/enum/app-fonts.enum.dart';
+import 'package:finapp/core/database/services/user-setting/user_setting_service.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/presentation/styles/borders.dart';
+import 'package:finapp/core/presentation/styles/button_styles.dart';
+import 'package:finapp/core/utils/app_utils.dart';
 
 import 'app_colors.dart';
 

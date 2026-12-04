@@ -1,11 +1,11 @@
 import 'dart:ui' show lerpDouble;
 
 import 'package:flutter/material.dart';
-import 'package:monekin/core/presentation/animations/animate_fab.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/helpers/empty_app_bar.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/app_utils.dart';
+import 'package:finapp/core/presentation/animations/animate_fab.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/helpers/empty_app_bar.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/app_utils.dart';
 
 part 'page_framework_mobile.dart';
 

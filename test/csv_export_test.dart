@@ -1,10 +1,10 @@
 import 'package:csv/csv.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/backup/backup_database_service.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/backup/backup_database_service.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
 
 const _eur = CurrencyInDB(
   code: 'EUR',

@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/transactions/list/widgets/transaction_list_date_separator.dart';
-import 'package:monekin/app/transactions/list/widgets/transaction_list_tile.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/transactions/list/widgets/transaction_list_date_separator.dart';
+import 'package:finapp/app/transactions/list/widgets/transaction_list_tile.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:rxdart/rxdart.dart';
 
 class TransactionListComponent extends StatefulWidget {

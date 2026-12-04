@@ -1,7 +1,7 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/services/market_data/market_data_service.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/services/market_data/market_data_service.dart';
 import 'package:skeletonizer/skeletonizer.dart';
 
 /// A circular badge for a security: the company logo (by ticker) when

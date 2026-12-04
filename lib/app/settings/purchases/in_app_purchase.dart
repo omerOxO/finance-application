@@ -1,6 +1,5 @@
 // Gives the option to override in tests.
-import 'dart:io';
-
+import 'package:flutter/foundation.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
 
 class IAPConnection {
@@ -9,11 +8,13 @@ class IAPConnection {
   /// Overwrite the deafult method to check if the platform is supported
   static Future<bool> isAvailable() async {
     try {
+      if (kIsWeb) return false;
       final instanceAv = await _instance?.isAvailable();
 
       return instanceAv != null &&
           instanceAv == true &&
-          (Platform.isIOS || Platform.isAndroid);
+          (defaultTargetPlatform == TargetPlatform.iOS ||
+              defaultTargetPlatform == TargetPlatform.android);
     } catch (e) {
       return Future.value(false);
     }

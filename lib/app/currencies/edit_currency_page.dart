@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/currencies/widgets/currency_edit_fields.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/core/database/services/currency/currency_service.dart';
-import 'package:monekin/core/models/currency/currency.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/widgets/exit_without_save_warn_dialog.dart';
-import 'package:monekin/core/presentation/styles/button_styles.dart';
-import 'package:monekin/core/presentation/widgets/persistent_footer_button.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/currencies/widgets/currency_edit_fields.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/core/database/services/currency/currency_service.dart';
+import 'package:finapp/core/models/currency/currency.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/widgets/exit_without_save_warn_dialog.dart';
+import 'package:finapp/core/presentation/styles/button_styles.dart';
+import 'package:finapp/core/presentation/widgets/persistent_footer_button.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 class EditCurrencyPage extends StatefulWidget {
   const EditCurrencyPage({super.key, required this.currency});
@@ -40,13 +40,13 @@ class _EditCurrencyPageState extends State<EditCurrencyPage> {
     CurrencyService.instance
         .updateCurrency(widget.currency.code, updatedCurrency)
         .then((value) {
-          MonekinSnackbar.success(
+          FinAppSnackbar.success(
             SnackbarParams(t.currencies.currency_form.edit_success),
           );
           RouteUtils.popRoute(updatedCurrency);
         })
         .catchError((err) {
-          MonekinSnackbar.error(SnackbarParams.fromError(err));
+          FinAppSnackbar.error(SnackbarParams.fromError(err));
         });
   }
 

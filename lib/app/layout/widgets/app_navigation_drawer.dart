@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/home/widgets/new_transaction_fl_button.dart';
-import 'package:monekin/app/layout/window_bar.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/widgets/user_avatar.dart';
-import 'package:monekin/core/presentation/widgets/user_profile_builder.dart';
-import 'package:monekin/core/routes/destinations.dart';
-import 'package:monekin/core/utils/app_utils.dart';
+import 'package:finapp/app/home/widgets/new_transaction_fl_button.dart';
+import 'package:finapp/app/layout/window_bar.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/widgets/user_avatar.dart';
+import 'package:finapp/core/presentation/widgets/user_profile_builder.dart';
+import 'package:finapp/core/routes/destinations.dart';
+import 'package:finapp/core/utils/app_utils.dart';
 
 /// Sidebar navigation drawer used in desktop layouts only
 class SideNavigationDrawer extends StatelessWidget {

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/utils/app_utils.dart';
+import 'package:finapp/core/utils/app_utils.dart';
 
 /// Default corner radius for buttons across the app.
 final defaultButtonBorderRadius = AppUtils.isDesktop ? 10.0 : 12.0;

@@ -1,5 +1,5 @@
-import 'package:monekin/core/database/services/user-setting/enum/writing_system.enum.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/database/services/user-setting/enum/writing_system.enum.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 class SupportedLocale {
   final AppLocale locale;

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:monekin/core/utils/constants.dart';
+import 'package:finapp/core/utils/constants.dart';
 
 /// Given a datetime to check and a valid daterange, calculate the percent of the
 /// date to check inside this range.

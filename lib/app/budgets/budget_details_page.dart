@@ -1,26 +1,26 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:monekin/app/budgets/budget_form_page.dart';
-import 'package:monekin/app/budgets/budgets_page.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/stats/widgets/movements_distribution/pie_chart_by_categories.dart';
-import 'package:monekin/app/transactions/list/widgets/transaction_list.dart';
-import 'package:monekin/app/transactions/list/widgets/transaction_list_tile.dart';
-import 'package:monekin/core/database/services/budget/budget_service.dart';
-import 'package:monekin/core/models/budget/budget.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/responsive/responsive_row_column.dart';
-import 'package:monekin/core/presentation/widgets/card_with_header.dart';
-import 'package:monekin/core/presentation/widgets/confirm_dialog.dart';
-import 'package:monekin/core/presentation/widgets/expanding_segmented_tabs.dart';
-import 'package:monekin/core/presentation/widgets/monekin_popup_menu_button.dart';
-import 'package:monekin/core/presentation/widgets/targets/target_evolution_chart.dart';
-import 'package:monekin/core/presentation/widgets/targets/target_status_card.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/list_tile_action_item.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/budgets/budget_form_page.dart';
+import 'package:finapp/app/budgets/budgets_page.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/stats/widgets/movements_distribution/pie_chart_by_categories.dart';
+import 'package:finapp/app/transactions/list/widgets/transaction_list.dart';
+import 'package:finapp/app/transactions/list/widgets/transaction_list_tile.dart';
+import 'package:finapp/core/database/services/budget/budget_service.dart';
+import 'package:finapp/core/models/budget/budget.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/responsive/responsive_row_column.dart';
+import 'package:finapp/core/presentation/widgets/card_with_header.dart';
+import 'package:finapp/core/presentation/widgets/confirm_dialog.dart';
+import 'package:finapp/core/presentation/widgets/expanding_segmented_tabs.dart';
+import 'package:finapp/core/presentation/widgets/finapp_popup_menu_button.dart';
+import 'package:finapp/core/presentation/widgets/targets/target_evolution_chart.dart';
+import 'package:finapp/core/presentation/widgets/targets/target_status_card.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/list_tile_action_item.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 import '../../core/presentation/widgets/no_results.dart';
 
@@ -131,7 +131,7 @@ class _BudgetDetailsPageState extends State<BudgetDetailsPage>
                 )
               : null,
           appBarActions: [
-            MonekinPopupMenuButton(
+            FinAppPopupMenuButton(
               actionItems: [
                 ListTileActionItem(
                   label: t.budgets.form.edit,
@@ -164,12 +164,12 @@ class _BudgetDetailsPageState extends State<BudgetDetailsPage>
                           .then((value) {
                             RouteUtils.popRoute();
 
-                            MonekinSnackbar.success(
+                            FinAppSnackbar.success(
                               SnackbarParams(t.general.delete_success),
                             );
                           })
                           .catchError((err) {
-                            MonekinSnackbar.error(
+                            FinAppSnackbar.error(
                               SnackbarParams.fromError(err),
                             );
                           });

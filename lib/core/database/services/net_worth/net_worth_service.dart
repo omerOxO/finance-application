@@ -1,12 +1,12 @@
-import 'package:monekin/core/database/services/account/account_service.dart';
-import 'package:monekin/core/database/services/account/asset_valuation_service.dart';
-import 'package:monekin/core/database/services/currency/currency_service.dart';
-import 'package:monekin/core/database/services/debts/debt_service.dart';
-import 'package:monekin/core/database/services/exchange-rate/exchange_rate_service.dart';
-import 'package:monekin/core/models/currency/currency.dart';
-import 'package:monekin/core/models/debt/debt.dart';
-import 'package:monekin/core/models/debt/debt_direction.enum.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/core/database/services/account/account_service.dart';
+import 'package:finapp/core/database/services/account/asset_valuation_service.dart';
+import 'package:finapp/core/database/services/currency/currency_service.dart';
+import 'package:finapp/core/database/services/debts/debt_service.dart';
+import 'package:finapp/core/database/services/exchange-rate/exchange_rate_service.dart';
+import 'package:finapp/core/models/currency/currency.dart';
+import 'package:finapp/core/models/debt/debt.dart';
+import 'package:finapp/core/models/debt/debt_direction.enum.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
 import 'package:rxdart/rxdart.dart';
 
 /// Gross assets and net worth in the user’s preferred currency.

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/presentation/widgets/finance_health_gauge.dart';
-import 'package:monekin/core/presentation/widgets/trending_value.dart';
-import 'package:monekin/core/services/finance_health_service.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/presentation/widgets/finance_health_gauge.dart';
+import 'package:finapp/core/presentation/widgets/trending_value.dart';
+import 'package:finapp/core/services/finance_health_service.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// Score, review and trend against the previous period, as shown on top of the
 /// financial-health tab.

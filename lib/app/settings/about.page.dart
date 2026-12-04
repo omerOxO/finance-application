@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/settings/widgets/display_app_icon.dart';
-import 'package:monekin/core/extensions/padding.extension.dart';
-import 'package:monekin/core/extensions/string.extension.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/utils/open_external_url.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/settings/widgets/display_app_icon.dart';
+import 'package:finapp/core/extensions/padding.extension.dart';
+import 'package:finapp/core/extensions/string.extension.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/utils/open_external_url.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:skeletonizer/skeletonizer.dart';
 
@@ -70,7 +70,8 @@ class _AboutPageState extends State<AboutPage> {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text(
-                              snapshot.data?.appName.capitalize() ?? 'Monekin',
+                              snapshot.data?.appName.capitalize() ??
+                                  'Finance App',
                               style: Theme.of(context).textTheme.headlineMedium,
                             ),
                             Text(
@@ -102,7 +103,7 @@ class _AboutPageState extends State<AboutPage> {
               onTap: () {
                 openExternalURL(
                   context,
-                  'https://github.com/enrique-lozano/Monekin/graphs/contributors',
+                  'https://github.com/omerOxO/finance-application/graphs/contributors',
                 );
               },
             ),
@@ -111,7 +112,7 @@ class _AboutPageState extends State<AboutPage> {
               onTap: () {
                 openExternalURL(
                   context,
-                  'https://github.com/enrique-lozano/Monekin/issues/new/choose',
+                  'https://github.com/omerOxO/finance-application/issues/new/choose',
                 );
               },
             ),
@@ -127,7 +128,7 @@ class _AboutPageState extends State<AboutPage> {
               onTap: () {
                 openExternalURL(
                   context,
-                  'https://github.com/enrique-lozano/Monekin/blob/main/docs/TERMS_OF_USE.md',
+                  'https://github.com/omerOxO/finance-application/blob/main/LICENSE',
                 );
               },
             ),
@@ -136,7 +137,7 @@ class _AboutPageState extends State<AboutPage> {
               onTap: () {
                 openExternalURL(
                   context,
-                  'https://github.com/enrique-lozano/Monekin/blob/main/docs/PRIVACY_POLICY.md',
+                  'https://github.com/omerOxO/finance-application',
                 );
               },
             ),

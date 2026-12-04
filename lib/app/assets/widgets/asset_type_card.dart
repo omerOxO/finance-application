@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/models/asset/asset_type.enum.dart';
-import 'package:monekin/core/presentation/widgets/tappable.dart';
+import 'package:finapp/core/models/asset/asset_type.enum.dart';
+import 'package:finapp/core/presentation/widgets/tappable.dart';
 
 /// A selectable card representing an [AssetType], with its icon, color, name and
 /// description. Used in the first step of the asset creation flow.

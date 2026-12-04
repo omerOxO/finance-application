@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/models/transaction/transaction_status.enum.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/core/presentation/widgets/outlined_button_stacked.dart';
-import 'package:monekin/core/presentation/widgets/sheet_or_fixed.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/models/transaction/transaction_status.enum.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/core/presentation/widgets/outlined_button_stacked.dart';
+import 'package:finapp/core/presentation/widgets/sheet_or_fixed.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 Future<ModalResult<TransactionStatus>?> showTransactionStatusModal(
   BuildContext context, {

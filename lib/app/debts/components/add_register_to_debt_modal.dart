@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/debts/components/transaction_selector.dart';
-import 'package:monekin/app/transactions/form/transaction_form.page.dart';
-import 'package:monekin/core/database/services/debts/debt_service.dart';
-import 'package:monekin/core/models/debt/debt.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/core/presentation/widgets/outlined_button_stacked.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/debts/components/transaction_selector.dart';
+import 'package:finapp/app/transactions/form/transaction_form.page.dart';
+import 'package:finapp/core/database/services/debts/debt_service.dart';
+import 'package:finapp/core/models/debt/debt.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/core/presentation/widgets/outlined_button_stacked.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 class AddMoneyTransactionToDebtModal extends StatelessWidget {
   const AddMoneyTransactionToDebtModal({required this.debt});
@@ -52,14 +52,14 @@ class AddMoneyTransactionToDebtModal extends StatelessWidget {
                         transactionId: transaction.id,
                         debtId: debt.id,
                       );
-                      MonekinSnackbar.success(
+                      FinAppSnackbar.success(
                         SnackbarParams(
                           t.debts.actions.link_transaction.success,
                           showAtTop: true,
                         ),
                       );
                     } catch (e) {
-                      MonekinSnackbar.error(
+                      FinAppSnackbar.error(
                         SnackbarParams.fromError(e, showAtTop: true),
                       );
                     }

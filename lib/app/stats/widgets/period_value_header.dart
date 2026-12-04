@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
-import 'package:monekin/core/presentation/widgets/trending_value.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/presentation/widgets/trending_value.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:skeletonizer/skeletonizer.dart';
 
 /// The amount reached at the end of the selected range next to how it evolved

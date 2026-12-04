@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/securities/widgets/security_avatar.dart';
-import 'package:monekin/app/transactions/form/state/transaction_form_controller.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/category/category.dart';
-import 'package:monekin/core/models/supported-icon/icon_displayer.dart';
-import 'package:monekin/core/presentation/animations/shake_widget.dart';
-import 'package:monekin/core/presentation/styles/borders.dart';
-import 'package:monekin/core/presentation/widgets/tappable.dart';
-import 'package:monekin/core/utils/focus.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/securities/widgets/security_avatar.dart';
+import 'package:finapp/app/transactions/form/state/transaction_form_controller.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/category/category.dart';
+import 'package:finapp/core/models/supported-icon/icon_displayer.dart';
+import 'package:finapp/core/presentation/animations/shake_widget.dart';
+import 'package:finapp/core/presentation/styles/borders.dart';
+import 'package:finapp/core/presentation/widgets/tappable.dart';
+import 'package:finapp/core/utils/focus.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:provider/provider.dart';
 
 enum _CardPosition { single, left, right }

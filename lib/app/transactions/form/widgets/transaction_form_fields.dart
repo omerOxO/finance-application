@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/models/transaction/transaction_form_field.enum.dart';
-import 'package:monekin/core/utils/constants.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/models/transaction/transaction_form_field.enum.dart';
+import 'package:finapp/core/utils/constants.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 class TransactionTitleField extends StatelessWidget {
   const TransactionTitleField({

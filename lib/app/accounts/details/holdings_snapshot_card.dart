@@ -1,19 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:monekin/app/accounts/details/account_snapshots.dart';
-import 'package:monekin/app/securities/security_details_page.dart';
-import 'package:monekin/app/securities/widgets/security_avatar.dart';
-import 'package:monekin/core/database/services/account/holding_service.dart';
-import 'package:monekin/core/database/services/currency/currency_service.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/asset/holding.dart';
-import 'package:monekin/core/models/currency/currency.dart';
-import 'package:monekin/core/presentation/widgets/card_with_header.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
-import 'package:monekin/core/presentation/widgets/trailing_value.dart';
-import 'package:monekin/core/presentation/widgets/trending_value.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/accounts/details/account_snapshots.dart';
+import 'package:finapp/app/securities/security_details_page.dart';
+import 'package:finapp/app/securities/widgets/security_avatar.dart';
+import 'package:finapp/core/database/services/account/holding_service.dart';
+import 'package:finapp/core/database/services/currency/currency_service.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/asset/holding.dart';
+import 'package:finapp/core/models/currency/currency.dart';
+import 'package:finapp/core/presentation/widgets/card_with_header.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
+import 'package:finapp/core/presentation/widgets/trailing_value.dart';
+import 'package:finapp/core/presentation/widgets/trending_value.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// A card that lists the positions of an investment account tracked in
 /// [AccountTrackingMode.holdings]. Positions come from the portfolio snapshot in

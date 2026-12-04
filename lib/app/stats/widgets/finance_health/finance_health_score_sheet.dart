@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/stats/widgets/finance_health/finance_health_pillar_meta.dart';
-import 'package:monekin/app/stats/widgets/finance_health/finance_health_sheet_widgets.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/styles/borders.dart';
-import 'package:monekin/core/presentation/widgets/animated_progress_bar.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/services/finance_health_service.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/stats/widgets/finance_health/finance_health_pillar_meta.dart';
+import 'package:finapp/app/stats/widgets/finance_health/finance_health_sheet_widgets.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/styles/borders.dart';
+import 'package:finapp/core/presentation/widgets/animated_progress_bar.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/services/finance_health_service.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// Opens a sheet (or a right-side drawer on wide layouts) that explains how
 /// the overall financial-health score is calculated.

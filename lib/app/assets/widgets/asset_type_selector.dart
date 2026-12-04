@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/assets/widgets/asset_type_card.dart';
-import 'package:monekin/core/models/asset/asset_type.enum.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/assets/widgets/asset_type_card.dart';
+import 'package:finapp/core/models/asset/asset_type.enum.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// A grid of [AssetTypeCard]s for choosing an [AssetType].
 ///

@@ -1,19 +1,19 @@
 import 'package:drift/drift.dart' show Value;
 import 'package:flutter/material.dart';
-import 'package:monekin/app/categories/selectors/category_picker.dart';
-import 'package:monekin/app/tags/tags_selector.modal.dart';
-import 'package:monekin/app/transactions/form/dialogs/transaction_status_selector.dart';
-import 'package:monekin/core/database/services/tags/tags_service.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/models/category/category.dart';
-import 'package:monekin/core/models/tags/tag.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/core/presentation/widgets/outlined_button_stacked.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/date_time_picker.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/categories/selectors/category_picker.dart';
+import 'package:finapp/app/tags/tags_selector.modal.dart';
+import 'package:finapp/app/transactions/form/dialogs/transaction_status_selector.dart';
+import 'package:finapp/core/database/services/tags/tags_service.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/models/category/category.dart';
+import 'package:finapp/core/models/tags/tag.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/core/presentation/widgets/outlined_button_stacked.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/date_time_picker.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 class BulkEditTransactionModal extends StatelessWidget {
   const BulkEditTransactionModal({
@@ -197,7 +197,7 @@ class BulkEditTransactionModal extends StatelessWidget {
 
     Future.wait(futures)
         .then((_) {
-          MonekinSnackbar.success(
+          FinAppSnackbar.success(
             transactionsToEdit.length <= 1
                 ? SnackbarParams(t.transaction.edit_success)
                 : SnackbarParams(
@@ -209,7 +209,7 @@ class BulkEditTransactionModal extends StatelessWidget {
           onSuccess();
         })
         .catchError((err) {
-          MonekinSnackbar.error(SnackbarParams.fromError(err));
+          FinAppSnackbar.error(SnackbarParams.fromError(err));
         });
   }
 }

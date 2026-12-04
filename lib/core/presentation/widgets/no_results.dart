@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:monekin/core/presentation/animations/fade_in.dart';
-import 'package:monekin/core/presentation/animations/scaled_animated_switcher.dart';
-import 'package:monekin/core/presentation/theme.dart';
+import 'package:finapp/core/presentation/animations/fade_in.dart';
+import 'package:finapp/core/presentation/animations/scaled_animated_switcher.dart';
+import 'package:finapp/core/presentation/theme.dart';
 
 class NoResults extends StatelessWidget {
   const NoResults({

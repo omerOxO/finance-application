@@ -6,11 +6,11 @@
     "save": "Guardar",
     "save_changes": "Guardar cambios",
     "close_and_save": "Guardar y cerrar",
-    "add": "Añadir",
+    "add": "A�adir",
     "edit": "Editar",
     "delete": "Eliminar",
-    "see-more": "Ver más",
-    "see-more-count": "Ver más ({{n}})",
+    "see-more": "Ver m�s",
+    "see-more-count": "Ver m�s ({{n}})",
     "see-all": "Ver todas",
     "see-all-count": "Ver todas ({{n}})",
     "select-all": "Seleccionar todo",
@@ -19,12 +19,12 @@
     "search": "Buscar",
     "filter": "Filtrar",
     "sort": "Ordenar",
-    "display_options": "Opciones de visualización",
+    "display_options": "Opciones de visualizaci�n",
     "reset": "Restablecer",
     "submit": "Enviar",
     "next": "Siguiente",
     "previous": "Anterior",
-    "back": "Atrás",
+    "back": "Atr�s",
     "reload": "Recargar",
     "view": "Ver",
     "download": "Descargar",
@@ -48,27 +48,27 @@
     "understood": "Entendido",
     "unspecified": "Sin especificar",
     "min_one_entry_required": "Debe quedar al menos un valor",
-    "quick_actions": "Acciones rápidas",
+    "quick_actions": "Acciones r�pidas",
     "details": "Detalles",
     "balance": "Balance",
     "account": "Cuenta",
     "accounts": "Cuentas",
-    "categories": "Categorías",
-    "category": "Categoría",
+    "categories": "Categor�as",
+    "category": "Categor�a",
     "today": "Hoy",
     "yesterday": "Ayer",
     "filters": "Filtros",
     "all": "Todas",
     "empty-warn": "Ops! Esto esta muy vacio",
-    "search-no-results": "No hay elementos que coincidan con tus criterios de búsqueda",
+    "search-no-results": "No hay elementos que coincidan con tus criterios de b�squeda",
     "insufficient-data": "Datos insuficientes",
-    "show-more-fields": "Mostrar más campos",
+    "show-more-fields": "Mostrar m�s campos",
     "show-less-fields": "Mostrar menos campos",
     "tap-to-search": "Toca para buscar",
-    "delete_success": "Elemento eliminado con éxito",
+    "delete_success": "Elemento eliminado con �xito",
     "LEAVE-WITHOUT-SAVING": {
-      "title": "¿Salir sin guardar?",
-      "message": "Tienes cambios sin guardar, ¿estás seguro de que quieres continuar y salir sin guardarlos?"
+      "title": "�Salir sin guardar?",
+      "message": "Tienes cambios sin guardar, �est�s seguro de que quieres continuar y salir sin guardarlos?"
     },
     "CLIPBOARD": {
       "success": "{{x}} copiado al portapapeles",
@@ -91,8 +91,8 @@
         "forever": "Para siempre",
         "TYPES": {
           "cycle": "Ciclos",
-          "last_days": "Últimos días",
-          "last_days_form": "{{x}} días anteriores",
+          "last_days": "�ltimos d�as",
+          "last_days_form": "{{x}} d�as anteriores",
           "all": "Siempre",
           "date_range": "Rango personalizado"
         },
@@ -117,12 +117,12 @@
           "other": "Meses"
         },
         "year": {
-          "one": "Año",
-          "other": "Años"
+          "one": "A�o",
+          "other": "A�os"
         },
         "day": {
-          "one": "Día",
-          "other": "Días"
+          "one": "D�a",
+          "other": "D�as"
         },
         "week": {
           "one": "Semana",
@@ -131,12 +131,12 @@
       },
       "PERIODICITY": {
         "display": "Periodicidad",
-        "no-repeat": "Sin repetición",
+        "no-repeat": "Sin repetici�n",
         "repeat": {
-          "one": "Repetición",
+          "one": "Repetici�n",
           "other": "Repeticiones"
         },
-        "diary": "Diaría",
+        "diary": "Diar�a",
         "monthly": "Mensual",
         "annually": "Anual",
         "quaterly": "Trimestral",
@@ -146,24 +146,24 @@
       },
       "CURRENT": {
         "Monthly": "Este mes",
-        "Annually": "Este año",
+        "Annually": "Este a�o",
         "Quaterly": "Este trimestre",
         "Weekly": "Esta semana",
         "Infinite": "Desde siempre",
         "Custom": "Rango personalizado",
-        "diary": "Este día"
+        "diary": "Este d�a"
       },
       "ALL": {
-        "diary": "Todos los días",
+        "diary": "Todos los d�as",
         "Monthly": "Todos los meses",
-        "Annually": "Todos los años",
+        "Annually": "Todos los a�os",
         "Quaterly": "Todos los trimestres",
         "Weekly": "Todas las semanas"
       }
     },
     "TRANSACTION-ORDER": {
       "display": "Ordenar transacciones",
-      "Category": "Por categoría",
+      "Category": "Por categor�a",
       "Quantity": "Por cantidad",
       "Date": "Por fecha"
     },
@@ -182,34 +182,34 @@
     "select-your-currency": "Selecciona tu divisa",
     "welcome.subtitle": "Tu gestor de finanzas personales",
     "welcome.subtitle2": "100% libre, 100% privado",
-    "welcome.footer": "Al iniciar sesión aceptas la <a href='https://github.com/enrique-lozano/Monekin/blob/main/docs/PRIVACY_POLICY.md'>Política de Privacidad</a> y los <a href='https://github.com/enrique-lozano/Monekin/blob/main/docs/TERMS_OF_USE.md'>Términos de uso</a> de la aplicación",
-    "offline.descr.title": "CUENTA SIN CONEXIÓN:",
-    "offline.descr": "Tus datos serán guardados unicamente en tu dispositivo, y estarán seguros mientras no desinstales la app o cambies de telefono. Para prevenir la perdida de datos se recomienda realizar una copia de seguridad regularmente desde los ajustes de la app.",
-    "offline.start": "Iniciar sesión offline",
+    "welcome.footer": "Al iniciar sesi�n aceptas la <a href='https://github.com/enrique-lozano/Finance App/blob/main/docs/PRIVACY_POLICY.md'>Pol�tica de Privacidad</a> y los <a href='https://github.com/enrique-lozano/Finance App/blob/main/docs/TERMS_OF_USE.md'>T�rminos de uso</a> de la aplicaci�n",
+    "offline.descr.title": "CUENTA SIN CONEXI�N:",
+    "offline.descr": "Tus datos ser�n guardados unicamente en tu dispositivo, y estar�n seguros mientras no desinstales la app o cambies de telefono. Para prevenir la perdida de datos se recomienda realizar una copia de seguridad regularmente desde los ajustes de la app.",
+    "offline.start": "Iniciar sesi�n offline",
     "sl1Title": "Selecciona tu divisa",
-    "sl1Descr": "Para empezar, selecciona tu moneda. Podrás cambiar de divisa y de idioma mas adelante en todo momento en los ajustes de la aplicación",
+    "sl1Descr": "Para empezar, selecciona tu moneda. Podr�s cambiar de divisa y de idioma mas adelante en todo momento en los ajustes de la aplicaci�n",
     "sl2Title": "Seguro, privado y confiable",
-    "sl2Descr": "Tus datos son solo tuyos. Almacenamos la información directamente en tu dispositivo, sin pasar por servidores externos. Esto hace que puedas usar la aplicación incluso sin Internet",
-    "sl2Descr2": "Además, el código fuente de la aplicación es público, cualquiera puede colaborar en el y ver como funciona",
+    "sl2Descr": "Tus datos son solo tuyos. Almacenamos la informaci�n directamente en tu dispositivo, sin pasar por servidores externos. Esto hace que puedas usar la aplicaci�n incluso sin Internet",
+    "sl2Descr2": "Adem�s, el c�digo fuente de la aplicaci�n es p�blico, cualquiera puede colaborar en el y ver como funciona",
     "lastSlideTitle": "Todo listo!",
-    "lastSlideDescr": "Con Monekin, podrás al fin lograr la independencia financiaria que tanto deseas. Podrás ver gráficas, presupuestos, consejos, estadisticas y mucho más sobre tu dinero.",
+    "lastSlideDescr": "Con Finance App, podr�s al fin lograr la independencia financiaria que tanto deseas. Podr�s ver gr�ficas, presupuestos, consejos, estadisticas y mucho m�s sobre tu dinero.",
     "lastSlideDescr2": "Esperemos que disfrutes de tu experiencia! No dudes en contactar con nosotros en caso de dudas, sugerencias..."
   },
   "HOME": {
     "title": "Inicio",
     "filter-transactions": "Filtrar transacciones",
-    "hello-day": "Buenos días,",
+    "hello-day": "Buenos d�as,",
     "hello-night": "Buenas noches,",
-    "welcome-back-1": "¡Bienvenido!",
-    "welcome-back-2": "De nuevo por aquí",
-    "welcome-back-3": "¡Cuánto tiempo!",
-    "welcome-back-4": "¡Cha-ching!",
-    "welcome-back-5": "¡A cuadrar!",
+    "welcome-back-1": "�Bienvenido!",
+    "welcome-back-2": "De nuevo por aqu�",
+    "welcome-back-3": "�Cu�nto tiempo!",
+    "welcome-back-4": "�Cha-ching!",
+    "welcome-back-5": "�A cuadrar!",
     "welcome-back-6": "Vaya, vaya...",
-    "welcome-back-morning": "¡Buenos días!",
-    "welcome-back-afternoon": "¡Buenas tardes!",
-    "welcome-back-evening": "¡Buenas, jefe!",
-    "welcome-back-night": "¿Trasnochando?",
+    "welcome-back-morning": "�Buenos d�as!",
+    "welcome-back-afternoon": "�Buenas tardes!",
+    "welcome-back-evening": "�Buenas, jefe!",
+    "welcome-back-night": "�Trasnochando?",
     "total-balance": "Saldo total",
     "no-income-this-period": "Sin ingresos en este periodo",
     "no-expenses-this-period": "Sin gastos en este periodo",
@@ -226,8 +226,8 @@
     "my-accounts": "Mis cuentas",
     "active-accounts": "Cuentas activas",
     "no-accounts": "Aun no hay cuentas creadas",
-    "no-accounts.descr": "Empieza a usar toda la magia de Monekin. Crea al menos una cuenta para empezar a añadir tranacciones",
-    "last-transactions": "Últimas transacciones",
+    "no-accounts.descr": "Empieza a usar toda la magia de Finance App. Crea al menos una cuenta para empezar a a�adir tranacciones",
+    "last-transactions": "�ltimas transacciones",
     "should-create-account.header": "Ops!",
     "should-create-account.message": "Debes tener al menos una cuenta no archivada que no sea de ahorros antes de empezar a crear transacciones"
   },
@@ -255,25 +255,25 @@
         "male,female": "Datos insuficientes"
       },
       "descr": {
-        "insufficient_data": "Parece que no tenemos gastos suficientes para calcular tu salud financiera. Añade unos pocos gastos e ingresos para que podamos ayudarte mas!",
-        "very_good": "Enhorabuena! Tu salud financiera es formidable. Esperamos que sigas con tu buena racha y que continues aprendiendo con Monekin",
-        "good": "Genial! Tu salud financiera es buena. Visita la pestaña de análisis para ver como ahorrar aun mas!",
-        "normal": "Tu salud financiera se encuentra mas o menos en la media del resto de la población para este periodo",
-        "bad": "Parece que tu situación financiera no es la mejor aun. Explora el resto de pestañas de análisis para conocer mas sobre tus finanzas",
-        "very_bad": "Mmm, tu salud financera esta muy por debajo de lo que debería. Trata de ver donde esta el problema gracias a los distintos gráficos y estadisticas que te proporcionamos"
+        "insufficient_data": "Parece que no tenemos gastos suficientes para calcular tu salud financiera. A�ade unos pocos gastos e ingresos para que podamos ayudarte mas!",
+        "very_good": "Enhorabuena! Tu salud financiera es formidable. Esperamos que sigas con tu buena racha y que continues aprendiendo con Finance App",
+        "good": "Genial! Tu salud financiera es buena. Visita la pesta�a de an�lisis para ver como ahorrar aun mas!",
+        "normal": "Tu salud financiera se encuentra mas o menos en la media del resto de la poblaci�n para este periodo",
+        "bad": "Parece que tu situaci�n financiera no es la mejor aun. Explora el resto de pesta�as de an�lisis para conocer mas sobre tus finanzas",
+        "very_bad": "Mmm, tu salud financera esta muy por debajo de lo que deber�a. Trata de ver donde esta el problema gracias a los distintos gr�ficos y estadisticas que te proporcionamos"
       }
     },
     "monthsWithoutIncome": {
       "title": "Ratio de supervivencia",
-      "subtitle": "Dado tu saldo, cantidad de tiempo que podrías pasar sin ingresos",
-      "text.zero": "¡No podrías sobrevivir un mes sin ingresos con este ritmo de gastos!",
-      "text.one": "¡Apenas podrías sobrevivir aproximadamente un mes sin ingresos con este ritmo de gastos!",
-      "text.other": "Podrías sobrevivir aproximadamente <b>{{ n }} meses</b> sin ingresos a este ritmo de gasto.",
-      "text.infinite": "Podrías sobrevivir aproximadamente <b>casi toda tu vida</b> sin ingresos a este ritmo de gasto.",
-      "suggestion": "Recuerda que es recomendable mantener este ratio siempre por encima de 5 meses como mínimo. Si ves que no tienes un colchon de ahorro suficiente, reduce los gastos no necesarios.",
-      "insufficient_data": "Parece que no tenemos gastos suficientes para calcular cuantos meses podrías sobrevivir sin ingresos. Introduce unas pocas transacciones y regresa aquí para consultar tu salud financiera",
+      "subtitle": "Dado tu saldo, cantidad de tiempo que podr�as pasar sin ingresos",
+      "text.zero": "�No podr�as sobrevivir un mes sin ingresos con este ritmo de gastos!",
+      "text.one": "�Apenas podr�as sobrevivir aproximadamente un mes sin ingresos con este ritmo de gastos!",
+      "text.other": "Podr�as sobrevivir aproximadamente <b>{{ n }} meses</b> sin ingresos a este ritmo de gasto.",
+      "text.infinite": "Podr�as sobrevivir aproximadamente <b>casi toda tu vida</b> sin ingresos a este ritmo de gasto.",
+      "suggestion": "Recuerda que es recomendable mantener este ratio siempre por encima de 5 meses como m�nimo. Si ves que no tienes un colchon de ahorro suficiente, reduce los gastos no necesarios.",
+      "insufficient_data": "Parece que no tenemos gastos suficientes para calcular cuantos meses podr�as sobrevivir sin ingresos. Introduce unas pocas transacciones y regresa aqu� para consultar tu salud financiera",
       "valueShort": "{{n}} meses",
-      "formula": "Dinero disponible en tus cuentas ÷ tu gasto medio mensual en este periodo.",
+      "formula": "Dinero disponible en tus cuentas � tu gasto medio mensual en este periodo.",
       "unlock": "Registra al menos 4 transacciones en este periodo, algunas de ellas gastos."
     },
     "savingsPercentage": {
@@ -286,67 +286,67 @@
         "very_bad": "Vaya, no has conseguido ahorrar nada durante este periodo."
       },
       "suggestion": "Recuerda que es recomendable ahorrar al menos un 15-20% de lo que ingresas.",
-      "formula": "(Ingresos − gastos) ÷ ingresos, todo dentro del rango seleccionado.",
-      "insufficient_data": "No hay suficiente actividad en este periodo para valorar qué parte de tu dinero conservas.",
+      "formula": "(Ingresos - gastos) � ingresos, todo dentro del rango seleccionado.",
+      "insufficient_data": "No hay suficiente actividad en este periodo para valorar qu� parte de tu dinero conservas.",
       "unlock": "Registra un ingreso dentro de este periodo, o al menos 10 transacciones de cualquier tipo."
     },
     "debtToAssetRatio": {
       "title": "Ratio deuda-activos",
-      "subtitle": "Cuánta parte de lo que tienes está compensada por deuda pendiente",
+      "subtitle": "Cu�nta parte de lo que tienes est� compensada por deuda pendiente",
       "text": {
         "value": "Tu deuda pendiente es el <b>{{value}}%</b> de tus activos brutos.",
         "no_assets": "Tienes deuda pendiente pero no hay activos registrados que la respalden."
       },
-      "suggestion": "Un ratio más bajo generalmente significa que puedes cubrir mejor tus deudas con lo que posees.",
-      "insufficient_data": "Todavía no llevas el seguimiento de ninguna deuda ni activo, así que no hay balance que valorar.",
-      "formula": "Deuda pendiente ÷ activos brutos, ambos a fecha de fin del rango seleccionado.",
-      "unlock": "Añade una de tus deudas o uno de tus activos (una casa, un coche...)."
+      "suggestion": "Un ratio m�s bajo generalmente significa que puedes cubrir mejor tus deudas con lo que posees.",
+      "insufficient_data": "Todav�a no llevas el seguimiento de ninguna deuda ni activo, as� que no hay balance que valorar.",
+      "formula": "Deuda pendiente � activos brutos, ambos a fecha de fin del rango seleccionado.",
+      "unlock": "A�ade una de tus deudas o uno de tus activos (una casa, un coche...)."
     },
     "cashFlowConsistency": {
       "title": "Consistencia del flujo",
-      "subtitle": "Qué parte de este periodo mantuviste el gasto dentro de tus ingresos",
+      "subtitle": "Qu� parte de este periodo mantuviste el gasto dentro de tus ingresos",
       "text": {
         "good": "Gastaste dentro de tus posibilidades durante el <b>{{value}}%</b> de este periodo. Tu flujo de caja es estable.",
         "normal": "Gastaste dentro de tus posibilidades durante el <b>{{value}}%</b> de este periodo.",
-        "bad": "Solo gastaste dentro de tus posibilidades durante el <b>{{value}}%</b> de este periodo, así que tu flujo de caja da muchos bandazos."
+        "bad": "Solo gastaste dentro de tus posibilidades durante el <b>{{value}}%</b> de este periodo, as� que tu flujo de caja da muchos bandazos."
       },
-      "suggestion": "Repartir los pagos grandes y mantener un ritmo parecido a lo largo del tiempo hace que tus finanzas sean mucho más predecibles.",
+      "suggestion": "Repartir los pagos grandes y mantener un ritmo parecido a lo largo del tiempo hace que tus finanzas sean mucho m�s predecibles.",
       "insufficient_data": "No hay suficiente actividad repartida a lo largo de este rango como para saber si tu flujo de caja es estable.",
       "formula": "Dividimos el rango en varios tramos y repartimos tus ingresos entre ellos. En cada tramo, gastar como mucho lo que te toca lo suma entero; gastar el doble no suma nada, y entre medias suma de forma proporcional.",
       "unlock": "Elige un rango con actividad en al menos 3 de sus tramos."
     },
     "investmentRatio": {
-      "title": "Ratio de inversión",
-      "subtitle": "Qué parte de tus ingresos destinaste a inversiones en este periodo",
+      "title": "Ratio de inversi�n",
+      "subtitle": "Qu� parte de tus ingresos destinaste a inversiones en este periodo",
       "text": {
         "value": "Destinaste el <b>{{value}}%</b> de tus ingresos a inversiones durante este periodo.",
         "none": "No has destinado dinero a inversiones durante este periodo."
       },
-      "suggestion": "Invertir una parte de tus ingresos de forma regular ayuda a que tu dinero crezca más rápido que la inflación.",
-      "build_emergency_fund": "Prioriza primero tu fondo de emergencia. Cada mes de colchón, hasta cinco, desbloquea progresivamente los puntos obtenidos por tu ratio de inversión.",
-      "runway_insufficient_data": "No podemos puntuar este ratio hasta que podamos calcular tu colchón de emergencia.",
-      "formula": "Compras brutas de valores y aumentos positivos del coste base registrados mediante snapshots ÷ ingresos, todo dentro del rango seleccionado.",
-      "insufficient_data": "No tenías ninguna cuenta de inversión abierta durante este periodo, así que no podemos medir esta parte de tus finanzas.",
-      "unlock": "Abre una cuenta de inversión, o elige un rango en el que ya tuvieras alguna abierta.",
-      "runway_unlock": "Elige un rango con al menos 4 transacciones y algún gasto registrado para poder calcular tu colchón de emergencia."
+      "suggestion": "Invertir una parte de tus ingresos de forma regular ayuda a que tu dinero crezca m�s r�pido que la inflaci�n.",
+      "build_emergency_fund": "Prioriza primero tu fondo de emergencia. Cada mes de colch�n, hasta cinco, desbloquea progresivamente los puntos obtenidos por tu ratio de inversi�n.",
+      "runway_insufficient_data": "No podemos puntuar este ratio hasta que podamos calcular tu colch�n de emergencia.",
+      "formula": "Compras brutas de valores y aumentos positivos del coste base registrados mediante snapshots � ingresos, todo dentro del rango seleccionado.",
+      "insufficient_data": "No ten�as ninguna cuenta de inversi�n abierta durante este periodo, as� que no podemos medir esta parte de tus finanzas.",
+      "unlock": "Abre una cuenta de inversi�n, o elige un rango en el que ya tuvieras alguna abierta.",
+      "runway_unlock": "Elige un rango con al menos 4 transacciones y alg�n gasto registrado para poder calcular tu colch�n de emergencia."
     },
     "howCalculated": {
-      "action": "Cómo se calcula tu nota",
-      "intro": "Tu nota combina estos 5 indicadores, cada uno con su propio peso. Cuando no hay datos suficientes para alguno todavía, su peso se reparte proporcionalmente entre el resto, para que tu nota pueda seguir llegando a 100.",
-      "notAvailable": "Aún no se cuenta"
+      "action": "C�mo se calcula tu nota",
+      "intro": "Tu nota combina estos 5 indicadores, cada uno con su propio peso. Cuando no hay datos suficientes para alguno todav�a, su peso se reparte proporcionalmente entre el resto, para que tu nota pueda seguir llegando a 100.",
+      "notAvailable": "A�n no se cuenta"
     },
     "composition": {
       "earned": "Conseguidos",
       "earnedDescr": "Puntos que ya has ganado con los datos de este rango.",
       "pending": "Por conseguir",
-      "pendingDescr": "Lo que te falta en los indicadores que sí se pueden medir hoy.",
+      "pendingDescr": "Lo que te falta en los indicadores que s� se pueden medir hoy.",
       "paused": "Sin medir",
-      "pausedDescr": "{{indicators}}: no los usas todavía, así que no podemos medir sus puntos.",
-      "scoreExplanation": "Tu nota ({{score}}) solo tiene en cuenta los {{measurable}} puntos que hoy podemos medir, así que los que no podemos medir no te penalizan.",
+      "pausedDescr": "{{indicators}}: no los usas todav�a, as� que no podemos medir sus puntos.",
+      "scoreExplanation": "Tu nota ({{score}}) solo tiene en cuenta los {{measurable}} puntos que hoy podemos medir, as� que los que no podemos medir no te penalizan.",
       "total": "Total"
     },
-    "lowReliability": "Esta nota se apoya solo en <b>{{measurable}} de los {{total}} indicadores</b>, así que tómatela como un primer boceto: cuantos más uses, más se ajustará a tu realidad.",
-    "shortRange": "Un rango <b>menor de un mes</b> deja fuera nóminas y recibos, lo que distorsiona indicadores como tu tasa de ahorro. Amplíalo para ver una nota más estable.",
+    "lowReliability": "Esta nota se apoya solo en <b>{{measurable}} de los {{total}} indicadores</b>, as� que t�matela como un primer boceto: cuantos m�s uses, m�s se ajustar� a tu realidad.",
+    "shortRange": "Un rango <b>menor de un mes</b> deja fuera n�minas y recibos, lo que distorsiona indicadores como tu tasa de ahorro. Ampl�alo para ver una nota m�s estable.",
     "unreliableShort": "Poco fiable",
     "pointsContribution": "Aporta {{earned}} de {{total}} pts",
     "pointsOfTotal": "{{earned}} de {{total}} pts",
@@ -354,8 +354,8 @@
     "pausedPoints": "{{total}} pts sin medir",
     "pausedShort": "Sin medir",
     "aboutIndicator": "Sobre este indicador",
-    "formulaLabel": "Cómo se calcula",
-    "howToUnlock": "Cómo desbloquearlo",
+    "formulaLabel": "C�mo se calcula",
+    "howToUnlock": "C�mo desbloquearlo",
     "indicatorsLabel": "Indicadores",
     "yourOwnPast": "Tu propio pasado",
     "noComparisonNote": "La app es tuya y solo tuya: no te comparamos con otros usuarios, te comparamos contigo.",
@@ -363,35 +363,35 @@
     "nowLabel": "Ahora"
   },
   "STATS": {
-    "title": "Estadísticas",
+    "title": "Estad�sticas",
     "balance": "Saldo",
     "final-balance": "Saldo final",
     "final-net-worth": "Patrimonio final",
     "balance-by-account": "Saldo por cuentas",
-    "balance-by-account-subtitle": "¿Donde tengo la mayor parte de mi dinero?",
+    "balance-by-account-subtitle": "�Donde tengo la mayor parte de mi dinero?",
     "balance-by-currency": "Saldo por divisas",
-    "balance-by-currency-subtitle": "¿Cuanto dinero tengo en moneda extranjera?",
+    "balance-by-currency-subtitle": "�Cuanto dinero tengo en moneda extranjera?",
     "balance-evolution": "Tendencia de saldo",
-    "balance-evolution-subtitle": "¿Tengo más dinero que antes?",
+    "balance-evolution-subtitle": "�Tengo m�s dinero que antes?",
     "net-worth": "Patrimonio",
     "net-worth-subtitle": "La diferencia entre lo que tienes y lo que debes.",
     "net-worth-gross": "Patrimonio bruto",
     "net-worth-net": "Patrimonio neto",
-    "net-worth-composition": "Composición del patrimonio",
+    "net-worth-composition": "Composici�n del patrimonio",
     "net-worth-composition-subtitle": "Reparto entre cuentas, inversiones y deudas.",
     "portfolio": "Cartera",
-    "portfolio-composition": "Composición de la cartera",
-    "portfolio-composition-subtitle": "Cómo se reparten tus inversiones entre todas tus cuentas.",
+    "portfolio-composition": "Composici�n de la cartera",
+    "portfolio-composition-subtitle": "C�mo se reparten tus inversiones entre todas tus cuentas.",
     "portfolio-heat-map": "Mapa de calor",
-    "portfolio-heat-map-subtitle": "Cuanto más grande el bloque, mayor es la posición. Cuanto más verde, mejor le va.",
+    "portfolio-heat-map-subtitle": "Cuanto m�s grande el bloque, mayor es la posici�n. Cuanto m�s verde, mejor le va.",
     "daily-performance": "Diario",
     "compared-to-previous-period": "vs periodo anterior",
     "cash-flow": "Flujo de caja",
-    "cash-flow-subtitle": "¿Estoy gastando menos de lo que gano?",
+    "cash-flow-subtitle": "�Estoy gastando menos de lo que gano?",
     "by-periods": "Por periodos",
-    "by-categories": "Por categorías",
+    "by-categories": "Por categor�as",
     "by-tags": "Por etiquetas",
-    "distribution": "Distribución",
+    "distribution": "Distribuci�n",
     "finance-health-resume": "Resumen",
     "finance-health-breakdown": "Desglose"
   },
@@ -402,77 +402,77 @@
     "select-icon": "Selecciona un icono",
     "select-color": "Selecciona un color",
     "custom-color": "Color personalizado",
-    "current-color-selection": "Selección actual",
+    "current-color-selection": "Selecci�n actual",
     "select-account-icon": "Identifica tu cuenta",
-    "select-category-icon": "Identifica tu categoría",
+    "select-category-icon": "Identifica tu categor�a",
     "SCOPES": {
       "transport": "Transporte",
       "money": "Dinero",
       "food": "Comida",
       "medical": "Salud",
       "entertainment": "Entretenimiento",
-      "technology": "Technología",
+      "technology": "Technolog�a",
       "other": "Otros",
       "logos/financial_institutions": "Instituciones financieras"
     }
   },
   "TRANSACTION": {
     "display": {
-      "one": "Transacción",
+      "one": "Transacci�n",
       "other": "Transacciones"
     },
-    "create": "Nueva transacción",
+    "create": "Nueva transacci�n",
     "new.income": "Nuevo ingreso",
     "new.expense": "Nuevo gasto",
-    "new.success": "Transacción creada correctamente",
-    "edit": "Editar transacción",
-    "edit.success": "Transacción editada correctamente",
+    "new.success": "Transacci�n creada correctamente",
+    "edit": "Editar transacci�n",
+    "edit.success": "Transacci�n editada correctamente",
     "edit.multiple": "Editar transacciones",
     "edit.multiple.success": "{{ x }} transacciones editadas correctamente",
-    "duplicate": "Clonar transacción",
+    "duplicate": "Clonar transacci�n",
     "duplicate.short": "Clonar",
-    "duplicate.warning-message": "Se creará una transacción identica a esta con su misma fecha, ¿deseas continuar?",
-    "duplicate.success": "Transacción clonada con exito",
-    "delete": "Eliminar transacción",
-    "delete.warning-message": "Esta acción es irreversible. El balance actual de tus cuentas y todas tus estadisticas serán recalculadas",
-    "delete.success": "Transacción eliminada correctamente",
+    "duplicate.warning-message": "Se crear� una transacci�n identica a esta con su misma fecha, �deseas continuar?",
+    "duplicate.success": "Transacci�n clonada con exito",
+    "delete": "Eliminar transacci�n",
+    "delete.warning-message": "Esta acci�n es irreversible. El balance actual de tus cuentas y todas tus estadisticas ser�n recalculadas",
+    "delete.success": "Transacci�n eliminada correctamente",
     "delete.multiple": "Eliminar transacciones",
-    "delete.multiple.warning-message": "Esta acción es irreversible y borrará definitivamente {{ x }} transacciones. El balance actual de tus cuentas y todas tus estadisticas serán recalculadas",
+    "delete.multiple.warning-message": "Esta acci�n es irreversible y borrar� definitivamente {{ x }} transacciones. El balance actual de tus cuentas y todas tus estadisticas ser�n recalculadas",
     "delete.multiple.success": "{{ x }} transacciones eliminadas correctamente",
     "details": "Detalles del movimiento",
-    "select": "Seleccione una transacción",
-    "operation": "Operación",
+    "select": "Seleccione una transacci�n",
+    "operation": "Operaci�n",
     "linked-security": "Valor vinculado",
     "NEXT-PAYMENTS": {
       "accept": "Aceptar",
       "skip": "Saltar",
-      "skip.success": "Transacción saltada con exito",
-      "skip-dialog.title": "Saltar transacción",
-      "skip-dialog.msg": "Esta acción es irreversible. Desplazaremos la fecha del proximo movimiento al día {{date}}",
+      "skip.success": "Transacci�n saltada con exito",
+      "skip-dialog.title": "Saltar transacci�n",
+      "skip-dialog.msg": "Esta acci�n es irreversible. Desplazaremos la fecha del proximo movimiento al d�a {{date}}",
       "accept-today": "Aceptar hoy",
       "accept-in-required-date": "Aceptar en la fecha requerida ({{date}})",
-      "accept-dialog.title": "Aceptar transacción",
-      "accept-dialog.msg-single": "El estado de la transacción pasará a ser nulo. Puedes volver a editar el estado de esta transacción cuando lo desees",
-      "accept-dialog.msg": "Esta acción creará una transacción nueva con fecha {{date}}. Podrás consultar los detalles de esta transacción en la página de transacciones",
-      "accept-dialog.trade": "{{quantity}} unidades de {{security}} a {{price}} {{currency}}, el último precio. Podrás editarla después.",
+      "accept-dialog.title": "Aceptar transacci�n",
+      "accept-dialog.msg-single": "El estado de la transacci�n pasar� a ser nulo. Puedes volver a editar el estado de esta transacci�n cuando lo desees",
+      "accept-dialog.msg": "Esta acci�n crear� una transacci�n nueva con fecha {{date}}. Podr�s consultar los detalles de esta transacci�n en la p�gina de transacciones",
+      "accept-dialog.trade": "{{quantity}} unidades de {{security}} a {{price}} {{currency}}, el �ltimo precio. Podr�s editarla despu�s.",
       "recurrent-rule-finished": "La regla recurrente se ha completado, ya no hay mas pagos a realizar!"
     },
     "LIST": {
       "all": "Todas las transacciones",
-      "empty": "No se han encontrado transacciones que mostrar aquí. Añade unas cuantas transacciones en la app y quizas tengas más suerte la proxima vez",
-      "searcher.placeholder": "Busca por categoría, descripción...",
+      "empty": "No se han encontrado transacciones que mostrar aqu�. A�ade unas cuantas transacciones en la app y quizas tengas m�s suerte la proxima vez",
+      "searcher.placeholder": "Busca por categor�a, descripci�n...",
       "searcher.no-results": "No se han encontrado transacciones que coincidan con los criterios de busqueda",
-      "loading": "Cargando más transacciones...",
+      "loading": "Cargando m�s transacciones...",
       "upcoming": {
-        "one": "{{n}} transacción próxima",
-        "other": "{{n}} transacciones próximas"
+        "one": "{{n}} transacci�n pr�xima",
+        "other": "{{n}} transacciones pr�ximas"
       },
       "selected.short": {
         "one": "{{n}} seleccionada",
         "other": "{{n}} seleccionadas"
       },
       "selected.long": {
-        "one": "{{n}} transacción seleccionada",
+        "one": "{{n}} transacci�n seleccionada",
         "other": "{{n}} transacciones seleccionadas"
       },
       "selected_of": {
@@ -482,7 +482,7 @@
       "shown": "mostrado",
       "BULK_EDIT": {
         "dates": "Editar fechas",
-        "categories": "Editar categorías",
+        "categories": "Editar categor�as",
         "status": "Editar estados",
         "tags": "Editar etiquetas"
       }
@@ -506,59 +506,59 @@
         "save_tooltip": "Guardar filtro actual",
         "load_tooltip": "Cargar filtro guardado",
         "empty_title": "No se encontraron filtros guardados",
-        "empty_description": "Guarda filtros aquí para acceder a ellos rápidamente más tarde.",
+        "empty_description": "Guarda filtros aqu� para acceder a ellos r�pidamente m�s tarde.",
         "save_success": "Filtro guardado correctamente",
         "delete_success": "Filtro eliminado correctamente"
       }
     },
     "FORM": {
       "VALIDATORS": {
-        "zero": "El valor de una transacción no puede ser igual a cero",
-        "date-max": "La fecha seleccionada es posterior a la actual. Se añadirá la transacción como pendiente",
-        "date-after-account-creation": "No puedes crear una transacción cuya fecha es anterior a la fecha de creación de la cuenta a la que pertenece",
+        "zero": "El valor de una transacci�n no puede ser igual a cero",
+        "date-max": "La fecha seleccionada es posterior a la actual. Se a�adir� la transacci�n como pendiente",
+        "date-after-account-creation": "No puedes crear una transacci�n cuya fecha es anterior a la fecha de creaci�n de la cuenta a la que pertenece",
         "negative-transfer": "El valor monetario de una transferencia no puede ser negativo",
         "transfer-between-same-accounts": "Las cuentas de origen y destino no pueden coincidir"
       },
-      "title": "Título de la transacción",
-      "title.short": "Título",
-      "value": "Valor de la transacción",
-      "tap-to-see-more": "Toca para ver más detalles",
+      "title": "T�tulo de la transacci�n",
+      "title.short": "T�tulo",
+      "value": "Valor de la transacci�n",
+      "tap-to-see-more": "Toca para ver m�s detalles",
       "no-tags": "-- Sin etiquetas --",
-      "description": "Descripción",
-      "description-info": "Toca aquí para escribir una descripción mas detallada sobre esta transacción",
+      "description": "Descripci�n",
+      "description-info": "Toca aqu� para escribir una descripci�n mas detallada sobre esta transacci�n",
       "exchange-to-preferred-title": "Cambio a {{ currency }}",
-      "exchange-to-preferred-in-date": "El día de la transacción",
-      "extra-info-section": "Información adicional",
-      "negative-balance-warning": "Este importe es superior al saldo actual de la cuenta seleccionada. Al guardar, el saldo quedará negativo y las estadísticas pueden verse afectadas."
+      "exchange-to-preferred-in-date": "El d�a de la transacci�n",
+      "extra-info-section": "Informaci�n adicional",
+      "negative-balance-warning": "Este importe es superior al saldo actual de la cuenta seleccionada. Al guardar, el saldo quedar� negativo y las estad�sticas pueden verse afectadas."
     },
     "REVERSED": {
-      "title": "Transacción invertida",
+      "title": "Transacci�n invertida",
       "title.short": "Tr. invertida",
-      "description-for-expenses": "A pesar de ser una transacción de tipo gasto, esta transacción tiene un monto positivo. Este tipo de transacciones pueden usarse para representar la devolución de un gasto previamente registrado, como un reembolso o que te realicen el pago de una deuda.",
-      "description-for-incomes": "A pesar de ser una transacción de tipo ingreso, esta transacción tiene un monto negativo. Este tipo de transacciones pueden usarse para anular o corregir un ingreso que fue registrado incorrectamente, para reflejar una devolución o reembolso de dinero o para registrar el pago de deudas."
+      "description-for-expenses": "A pesar de ser una transacci�n de tipo gasto, esta transacci�n tiene un monto positivo. Este tipo de transacciones pueden usarse para representar la devoluci�n de un gasto previamente registrado, como un reembolso o que te realicen el pago de una deuda.",
+      "description-for-incomes": "A pesar de ser una transacci�n de tipo ingreso, esta transacci�n tiene un monto negativo. Este tipo de transacciones pueden usarse para anular o corregir un ingreso que fue registrado incorrectamente, para reflejar una devoluci�n o reembolso de dinero o para registrar el pago de deudas."
     },
     "STATUS": {
       "display": {
         "one": "Estado",
         "other": "Estados"
       },
-      "display_long": "Estado de la transacción",
-      "tr_status": "Transacción {{ status }}",
+      "display_long": "Estado de la transacci�n",
+      "tr_status": "Transacci�n {{ status }}",
       "none": "Sin estado",
-      "none.descr": "Transacción sin un estado concreto",
+      "none.descr": "Transacci�n sin un estado concreto",
       "reconciled": "Reconciliada",
-      "reconciled.descr": "Esta transacción ha sido validada ya y se corresponde con una transacción real de su banco",
+      "reconciled.descr": "Esta transacci�n ha sido validada ya y se corresponde con una transacci�n real de su banco",
       "unreconciled": "No reconciliada",
-      "unreconciled.descr": "Esta transacción aun no ha sido validada y por tanto aun no figura en sus cuentas bancarias reales. Sin embargo, es tenida en cuenta para el calculo de balances y estadisticas en Monekin",
+      "unreconciled.descr": "Esta transacci�n aun no ha sido validada y por tanto aun no figura en sus cuentas bancarias reales. Sin embargo, es tenida en cuenta para el calculo de balances y estadisticas en Finance App",
       "pending": "Pendiente",
-      "pending.descr": "Esta transacción esta pendiente y por tanto no será tenida en cuenta a la hora de calcular balances y estadísticas",
+      "pending.descr": "Esta transacci�n esta pendiente y por tanto no ser� tenida en cuenta a la hora de calcular balances y estad�sticas",
       "voided": "Nula",
-      "voided.descr": "Transacción nula/cancelada debido a un error en el pago o cualquier otro motivo. No será tenida en cuenta a la hora de calcular balances y estadísticas"
+      "voided.descr": "Transacci�n nula/cancelada debido a un error en el pago o cualquier otro motivo. No ser� tenida en cuenta a la hora de calcular balances y estad�sticas"
     },
     "TYPES": {
       "display": {
-        "one": "Tipo de transacción",
-        "other": "Tipos de transacción"
+        "one": "Tipo de transacci�n",
+        "other": "Tipos de transacci�n"
       },
       "income": {
         "one": "Ingreso",
@@ -573,7 +573,7 @@
         "other": "Transferencias"
       },
       "investment": {
-        "one": "Inversión",
+        "one": "Inversi�n",
         "other": "Inversiones"
       }
     }
@@ -584,7 +584,7 @@
     "transfer-to": "Transferencia hacia {{ account }}",
     "create": "Nueva transferencia",
     "need-two-accounts.warning.header": "Ops!",
-    "need-two-accounts.warning.message": "Se necesitan al menos dos cuentas para realizar esta acción. Si lo que necesitas es ajustar o editar el balance actual de esta cuenta pulsa el botón de editar",
+    "need-two-accounts.warning.message": "Se necesitan al menos dos cuentas para realizar esta acci�n. Si lo que necesitas es ajustar o editar el balance actual de esta cuenta pulsa el bot�n de editar",
     "FORM": {
       "from": "Cuenta origen",
       "to": "Cuenta destino",
@@ -601,23 +601,23 @@
   "RECURRENT-TRANSACTIONS": {
     "title": "Movimientos recurrentes",
     "title.short": "Mov. recurrentes",
-    "empty": "Parece que no posees ninguna transacción recurrente. Crea una transacción que se repita mensual, anual o semanalmente y aparecerá aquí",
-    "empty-for-type": "No tienes ninguna transacción recurrente de este tipo. Cambia el filtro de arriba para ver el resto de tus recurrencias",
+    "empty": "Parece que no posees ninguna transacci�n recurrente. Crea una transacci�n que se repita mensual, anual o semanalmente y aparecer� aqu�",
+    "empty-for-type": "No tienes ninguna transacci�n recurrente de este tipo. Cambia el filtro de arriba para ver el resto de tus recurrencias",
     "total-expense.title": "Gasto total por periodo",
     "total-income.title": "Ingreso total por periodo",
     "total-all.title": "Total por periodo",
     "total-expense.descr": "* Sin considerar la fecha de inicio y fin de cada recurrencia",
     "DETAILS": {
       "title": "Transaccion recurrente",
-      "descr": "A continuación se muestran próximos movimientos de esta transacción. Podrás aceptar el primero de ellos o saltar este movimiento",
+      "descr": "A continuaci�n se muestran pr�ximos movimientos de esta transacci�n. Podr�s aceptar el primero de ellos o saltar este movimiento",
       "generated-transaction-status": "Estado al aceptar: {{status}}",
-      "last-payment-info": "Este movimiento es el último de la regla recurrente, por lo que se eliminará esta regla de forma automática al confirmar esta acción",
-      "delete-header": "Eliminar transacción recurrente",
-      "delete-message": "Esta acción es irreversible y no afectará a transacciones que ya hayas confirmado/pagado"
+      "last-payment-info": "Este movimiento es el �ltimo de la regla recurrente, por lo que se eliminar� esta regla de forma autom�tica al confirmar esta acci�n",
+      "delete-header": "Eliminar transacci�n recurrente",
+      "delete-message": "Esta acci�n es irreversible y no afectar� a transacciones que ya hayas confirmado/pagado"
     },
     "STATUS": {
       "delayed_by": "Atrasado por {{x}}d",
-      "coming_in": "En {{x}} días"
+      "coming_in": "En {{x}} d�as"
     }
   },
   "ACCOUNT": {
@@ -626,20 +626,20 @@
     "close_date": "Fecha de cierre",
     "reopen": "Reabrir cuenta",
     "reopen.short": "Reabrir",
-    "reopen.descr": "¿Seguro que quieres volver a abrir esta cuenta?",
+    "reopen.descr": "�Seguro que quieres volver a abrir esta cuenta?",
     "balance": "Saldo de la cuenta",
-    "n_transactions": "Número de transacciones",
-    "add_money": "Añadir dinero",
+    "n_transactions": "N�mero de transacciones",
+    "add_money": "A�adir dinero",
     "withdraw_money": "Retirar dinero",
     "correct_balance": "Corregir saldo",
-    "no-accounts": "No se han encontrado cuentas que mostrar aquí. Añade una cuenta pulsando el botón '+' de la parte inferior",
+    "no-accounts": "No se han encontrado cuentas que mostrar aqu�. A�ade una cuenta pulsando el bot�n '+' de la parte inferior",
     "current_balance": "Saldo actual",
     "total_value": "Valor total",
     "investments": "Inversiones",
     "cash": "Efectivo",
     "total_cost": "Coste total",
     "total_cost_help": "Lo que pagaste por los valores que tienes actualmente (su coste medio ponderado de compra), no su valor de mercado actual.",
-    "unrealized_pnl_help": "Ganancia o pérdida latente de los valores que aún conservas: su valor de mercado actual menos su coste total. Solo se realiza cuando vendes.",
+    "unrealized_pnl_help": "Ganancia o p�rdida latente de los valores que a�n conservas: su valor de mercado actual menos su coste total. Solo se realiza cuando vendes.",
     "range_income": "Ingresos",
     "range_expense": "Gastos",
     "no_income_range": "Sin ingresos este periodo",
@@ -653,26 +653,26 @@
     },
     "TABS": {
       "movements": "Movimientos",
-      "info": "Información"
+      "info": "Informaci�n"
     },
     "TYPES": {
       "title": "Tipo de cuenta",
-      "warning": "Una vez elegido el tipo de cuenta este no podrá cambiarse en un futuro",
+      "warning": "Una vez elegido el tipo de cuenta este no podr� cambiarse en un futuro",
       "money": "Cuenta corriente",
-      "money.descr": "Guarda dinero en efectivo para tus finanzas del día a día. Añade gastos, ingresos y transferencias.",
+      "money.descr": "Guarda dinero en efectivo para tus finanzas del d�a a d�a. A�ade gastos, ingresos y transferencias.",
       "saving": "Cuenta de ahorros",
-      "saving.descr": "Solo podrás añadir y retirar dinero de ella desde otras cuentas. Perfecta para empezar a ahorrar",
-      "investment": "Cuenta de inversión",
-      "investment.descr": "Una cuenta de broker, exchange de criptomonedas o cartera de inversión que puede incluir activos. Registra tu capital invertido y actualiza el valor de cada activo manualmente mediante valoraciones",
-      "locked_warn": "Esta cuenta ya no puede cambiar de tipo, porque ya tiene posiciones, operaciones o instantáneas."
+      "saving.descr": "Solo podr�s a�adir y retirar dinero de ella desde otras cuentas. Perfecta para empezar a ahorrar",
+      "investment": "Cuenta de inversi�n",
+      "investment.descr": "Una cuenta de broker, exchange de criptomonedas o cartera de inversi�n que puede incluir activos. Registra tu capital invertido y actualiza el valor de cada activo manualmente mediante valoraciones",
+      "locked_warn": "Esta cuenta ya no puede cambiar de tipo, porque ya tiene posiciones, operaciones o instant�neas."
     },
     "TRACKING_MODES": {
       "title": "Modo de seguimiento",
       "transactions": "Transacciones",
-      "transactions_descr": "Las posiciones se calculan automáticamente a partir de tus operaciones de compra y venta. Ideal si tienes (o quieres mantener) un historial completo de operaciones y buscas un coste base preciso.",
+      "transactions_descr": "Las posiciones se calculan autom�ticamente a partir de tus operaciones de compra y venta. Ideal si tienes (o quieres mantener) un historial completo de operaciones y buscas un coste base preciso.",
       "holdings": "Posiciones",
-      "holdings_descr": "Introduce tus posiciones manualmente como snapshots con fecha (cantidad y coste medio). Ideal si solo conoces tu posición actual y no quieres registrar cada operación. Tus ingresos, gastos y transferencias en esta cuenta se siguen registrando con normalidad en ambos modos.",
-      "switch_warn": "Cada modo calcula tus posiciones a partir de una fuente distinta. Al guardar, tus posiciones actuales se convertirán al nuevo modo. Las fechas anteriores se valorarán con el historial que ya tenga ese modo."
+      "holdings_descr": "Introduce tus posiciones manualmente como snapshots con fecha (cantidad y coste medio). Ideal si solo conoces tu posici�n actual y no quieres registrar cada operaci�n. Tus ingresos, gastos y transferencias en esta cuenta se siguen registrando con normalidad en ambos modos.",
+      "switch_warn": "Cada modo calcula tus posiciones a partir de una fuente distinta. Al guardar, tus posiciones actuales se convertir�n al nuevo modo. Las fechas anteriores se valorar�n con el historial que ya tenga ese modo."
     },
     "FORM": {
       "name": "Nombre de la cuenta",
@@ -686,25 +686,25 @@
       "current-balance": "Balance actual",
       "create": "Crear cuenta",
       "edit": "Editar cuenta",
-      "currency-not-found-warn": "No posees información sobre tipos de cambio para esta divisa. Se usará 1.0 como tipo de cambio por defecto. Puedes modificar esto en los ajustes",
+      "currency-not-found-warn": "No posees informaci�n sobre tipos de cambio para esta divisa. Se usar� 1.0 como tipo de cambio por defecto. Puedes modificar esto en los ajustes",
       "already-exists": "Ya existe otra cuenta con el mismo nombre. Por favor, escriba otro",
       "tr-before-opening-date": "Existen transacciones en esta cuenta con fecha anterior a la fecha de apertura",
       "iban": "IBAN",
       "swift": "SWIFT",
       "include-in-net-worth": "Incluir en el patrimonio neto",
-      "include-in-net-worth.descr": "Añadir esta cuenta al cálculo del patrimonio neto total",
-      "correct_balance_description": "Ajustar el saldo modifica el valor inicial de la cuenta. Esta corrección no se reflejará en tus estadísticas.",
-      "valuation_before_creation_date": "Hay valoraciones en esta cuenta con fecha anterior a la fecha de creación"
+      "include-in-net-worth.descr": "A�adir esta cuenta al c�lculo del patrimonio neto total",
+      "correct_balance_description": "Ajustar el saldo modifica el valor inicial de la cuenta. Esta correcci�n no se reflejar� en tus estad�sticas.",
+      "valuation_before_creation_date": "Hay valoraciones en esta cuenta con fecha anterior a la fecha de creaci�n"
     },
     "DELETE": {
-      "warning-header": "¿Eliminar cuenta?",
-      "warning-text": "Esta acción borrara esta cuenta y todas sus transacciones. No podrás volver a recuperar esta información tras el borrado.",
+      "warning-header": "�Eliminar cuenta?",
+      "warning-text": "Esta acci�n borrara esta cuenta y todas sus transacciones. No podr�s volver a recuperar esta informaci�n tras el borrado.",
       "success": "Cuenta eliminada correctamente"
     },
     "CLOSE": {
       "title": "Cerrar cuenta",
       "title.short": "Cerrar",
-      "warn": "Esta cuenta ya no aparecerá en ciertos listados y no podrá crear transacciones en ella con fecha posterior a la especificada debajo. Esta acción no afecta a ninguna transacción ni balance, y además, podrás volver a abrir esta cuenta cuando quieras",
+      "warn": "Esta cuenta ya no aparecer� en ciertos listados y no podr� crear transacciones en ella con fecha posterior a la especificada debajo. Esta acci�n no afecta a ninguna transacci�n ni balance, y adem�s, podr�s volver a abrir esta cuenta cuando quieras",
       "should-have-zero-balance": "Debes tener un saldo actual en la cuenta de 0 para poder cerrarla. Edita esta cuenta antes de continuar",
       "should-have-no-transactions": "Esta cuenta posee transacciones posteriores a la fecha de cierre especificada. Borralas o edita la fecha de cierre de la cuenta antes de continuar",
       "success": "Cuenta cerrada exitosamente",
@@ -719,18 +719,18 @@
   "CURRENCIES": {
     "currency-converter": "Conversor de divisas",
     "currency": "Divisa",
-    "currency-settings": "Configuración de la divisa",
+    "currency-settings": "Configuraci�n de la divisa",
     "DETAILS": {
       "equals-to": "1 {{code}} equivale a",
-      "min": "Mínimo",
-      "max": "Máximo",
+      "min": "M�nimo",
+      "max": "M�ximo",
       "updated": "Actualizado",
       "decimals": "{{n}} decimales",
       "used-in": "Usado en",
-      "total-exposure": "Exposición total",
-      "no-usage": "Esta divisa aún no se usa en ninguna cuenta o inversión",
+      "total-exposure": "Exposici�n total",
+      "no-usage": "Esta divisa a�n no se usa en ninguna cuenta o inversi�n",
       "code-locked-hint": "No se puede cambiar: identifica la divisa en toda la app.",
-      "type-locked-hint": "Se establece al crear la divisa. Cambiarlo alteraría cómo se obtienen sus tipos de cambio.",
+      "type-locked-hint": "Se establece al crear la divisa. Cambiarlo alterar�a c�mo se obtienen sus tipos de cambio.",
       "TABS": {
         "rates": "Tipos de cambio",
         "used-in": "En uso",
@@ -742,47 +742,47 @@
     "preferred-currency": "Divisa predeterminada/base",
     "tap-to-change-preferred-currency": "Toca para cambiar",
     "change-preferred-currency-title": "Cambiar divisa predeterminada",
-    "change-preferred-currency-msg": "Todas las estadisticas y presupuestos serán mostradas en esta divisa a partir de ahora. Las cuentas y transacciones mantendrán la divisa que tenían. Todos los tipos de cambios guardados serán eliminados si ejecutas esta acción, ¿Desea continuar?",
+    "change-preferred-currency-msg": "Todas las estadisticas y presupuestos ser�n mostradas en esta divisa a partir de ahora. Las cuentas y transacciones mantendr�n la divisa que ten�an. Todos los tipos de cambios guardados ser�n eliminados si ejecutas esta acci�n, �Desea continuar?",
     "EXCHANGE-RATE-FORM": {
       "equal-to-preferred-warn": "La divisa seleccionada no puede ser la misma que la divisa predeterminada",
-      "override-existing-warn": "Ya existe un tipo de cambio para esta moneda en esta fecha. Si continúas se sobrescribirá el anterior.",
+      "override-existing-warn": "Ya existe un tipo de cambio para esta moneda en esta fecha. Si contin�as se sobrescribir� el anterior.",
       "specify-a-currency": "Por favor, especifica una divisa",
-      "add": "Añadir tipo de cambio",
-      "add-success": "Tipo de cambio añadido correctamente",
+      "add": "A�adir tipo de cambio",
+      "add-success": "Tipo de cambio a�adido correctamente",
       "edit": "Editar tipo de cambio",
       "edit-success": "Tipo de cambio editado correctamente",
       "remove-all": "Eliminar todos los tipos de cambio",
-      "remove-all-warning": "Esta acción es irreversible y eliminará todos los tipos de cambio de esta moneda."
+      "remove-all-warning": "Esta acci�n es irreversible y eliminar� todos los tipos de cambio de esta moneda."
     },
     "TYPES": {
       "display": "Tipo de moneda",
-      "fiat": "FÍAT",
+      "fiat": "F�AT",
       "crypto": "Criptomoneda",
       "other": "Otro"
     },
     "CURRENCY-FORM": {
       "name": "Nombre a mostrar",
-      "code": "Código de la divisa",
-      "symbol": "Símbolo",
-      "decimal-digits": "Dígitos decimales",
+      "code": "C�digo de la divisa",
+      "symbol": "S�mbolo",
+      "decimal-digits": "D�gitos decimales",
       "create": "Crear divisa",
       "create-success": "Divisa creada exitosamente",
       "edit": "Editar divisa",
       "edit-success": "Divisa editada correctamente",
       "delete": "Eliminar moneda",
       "delete-success": "Moneda eliminada exitosamente",
-      "already-exists": "Ya existe una divisa con este código. Quizás quieras editarlo"
+      "already-exists": "Ya existe una divisa con este c�digo. Quiz�s quieras editarlo"
     },
     "delete-all-success": "Tipos de cambio borrados con exito",
-    "historical": "Histórico de tasas",
-    "historical-empty": "No se encontraron tipos de cambio históricos para esta divisa",
+    "historical": "Hist�rico de tasas",
+    "historical-empty": "No se encontraron tipos de cambio hist�ricos para esta divisa",
     "exchange-rate": "Tipo de cambio",
     "exchange-rates": "Tipos de cambio",
-    "min-exchange-rate": "Tipo de cambio mínimo",
-    "max-exchange-rate": "Tipo de cambio máximo",
-    "empty": "Añade tipos de cambio aqui para que en caso de tener cuentas en otras divisas distintas a tu divisa base nuestros gráficos sean mas exactos",
+    "min-exchange-rate": "Tipo de cambio m�nimo",
+    "max-exchange-rate": "Tipo de cambio m�ximo",
+    "empty": "A�ade tipos de cambio aqui para que en caso de tener cuentas en otras divisas distintas a tu divisa base nuestros gr�ficos sean mas exactos",
     "select-a-currency": "Selecciona una divisa",
-    "search": "Busca por nombre o por código de la divisa"
+    "search": "Busca por nombre o por c�digo de la divisa"
   },
   "TAGS": {
     "display": {
@@ -793,88 +793,88 @@
       "name": "Nombre de la etiqueta",
       "name-hint": "Ej.: Comida",
       "forbidden-char-error": "El nombre no puede contener ';'",
-      "description": "Descripción"
+      "description": "Descripci�n"
     },
     "SELECT": {
       "title": "Selecciona etiquetas",
       "all": "Todas las etiquetas"
     },
-    "empty-list": "No has creado ninguna etiqueta aun. Las etiquetas y las categorías son una gran forma de categorizar tus movimientos",
-    "no-tags": "Aún no has creado ninguna etiqueta. Ve a la configuración para crear una etiqueta.",
+    "empty-list": "No has creado ninguna etiqueta aun. Las etiquetas y las categor�as son una gran forma de categorizar tus movimientos",
+    "no-tags": "A�n no has creado ninguna etiqueta. Ve a la configuraci�n para crear una etiqueta.",
     "without-tags": "Sin etiquetas",
-    "add": "Añadir etiqueta",
+    "add": "A�adir etiqueta",
     "create": "Crear etiqueta",
     "create.success": "Etiqueta creada correctamente",
     "already-exists": "El nombre de esta etiqueta ya existe. Puede que quieras editarla",
     "edit": "Editar etiqueta",
     "edit.success": "Etiqueta editada correctamente",
-    "delete.success": "Categoría eliminada correctamente",
-    "delete-warning-header": "¿Eliminar etiqueta?",
-    "delete-warning-message": "Esta acción no borrará las transacciones que poseen esta etiqueta."
+    "delete.success": "Categor�a eliminada correctamente",
+    "delete-warning-header": "�Eliminar etiqueta?",
+    "delete-warning-message": "Esta acci�n no borrar� las transacciones que poseen esta etiqueta."
   },
   "CATEGORIES": {
-    "unknown": "Categoría desconocida",
-    "create": "Crear categoría",
-    "create.success": "Categoría creada correctamente",
-    "new-category": "Nueva categoría",
-    "already-exists": "El nombre de esta categoría ya existe. Puede que quieras editarla",
-    "edit": "Editar categoría",
-    "edit.success": "Categoría editada correctamente",
-    "name": "Nombre de la categoría",
-    "type": "Tipo de categoría",
+    "unknown": "Categor�a desconocida",
+    "create": "Crear categor�a",
+    "create.success": "Categor�a creada correctamente",
+    "new-category": "Nueva categor�a",
+    "already-exists": "El nombre de esta categor�a ya existe. Puede que quieras editarla",
+    "edit": "Editar categor�a",
+    "edit.success": "Categor�a editada correctamente",
+    "name": "Nombre de la categor�a",
+    "type": "Tipo de categor�a",
     "both-types": "Ambos tipos",
-    "subcategories": "Subcategorías",
-    "subcategories.add": "Añadir subcategoría",
-    "make-parent": "Convertir en categoría",
-    "make-child": "Convertir en subcategoría",
-    "make-child.warning1": "Esta categoría y sus subcategorías pasarán a ser subcategorías de <b>{{destiny}}</b>.",
-    "make-child.warning2": "Sus transacciones <b>({{x}})</b> pasarán a las nuevas subcategorías creadas dentro de la categoría <b>{{destiny}}</b>.",
-    "make-child.success": "Subcategorías creadas con exito",
-    "merge": "Fusionar con otra categoría",
-    "merge.warning1": "Todas las transacciones ({{x}}) asocidadas con la categoría <b>{{from}}</b> serán movidas a la categoría <b>{{destiny}}</b>.",
-    "merge.warning2": "La categoría <b>{{from}}</b> será eliminada de forma irreversible.",
-    "merge.success": "Categoría fusionada correctamente",
-    "delete.success": "Categoría eliminada correctamente",
-    "delete-warning-header": "¿Eliminar categoría?",
-    "delete-warning-message": "Esta acción borrará de forma irreversible todas las transacciones <b>({{x}})</b> relativas a esta categoría.",
+    "subcategories": "Subcategor�as",
+    "subcategories.add": "A�adir subcategor�a",
+    "make-parent": "Convertir en categor�a",
+    "make-child": "Convertir en subcategor�a",
+    "make-child.warning1": "Esta categor�a y sus subcategor�as pasar�n a ser subcategor�as de <b>{{destiny}}</b>.",
+    "make-child.warning2": "Sus transacciones <b>({{x}})</b> pasar�n a las nuevas subcategor�as creadas dentro de la categor�a <b>{{destiny}}</b>.",
+    "make-child.success": "Subcategor�as creadas con exito",
+    "merge": "Fusionar con otra categor�a",
+    "merge.warning1": "Todas las transacciones ({{x}}) asocidadas con la categor�a <b>{{from}}</b> ser�n movidas a la categor�a <b>{{destiny}}</b>.",
+    "merge.warning2": "La categor�a <b>{{from}}</b> ser� eliminada de forma irreversible.",
+    "merge.success": "Categor�a fusionada correctamente",
+    "delete.success": "Categor�a eliminada correctamente",
+    "delete-warning-header": "�Eliminar categor�a?",
+    "delete-warning-message": "Esta acci�n borrar� de forma irreversible todas las transacciones <b>({{x}})</b> relativas a esta categor�a.",
     "SELECT": {
-      "title": "Selecciona categorías",
-      "select-one": "Selecciona una categoría",
-      "select-subcategory": "Elige una subcategoría",
-      "without-subcategory": "Sin subcategoría",
-      "all": "Todas las categorías",
+      "title": "Selecciona categor�as",
+      "select-one": "Selecciona una categor�a",
+      "select-subcategory": "Elige una subcategor�a",
+      "without-subcategory": "Sin subcategor�a",
+      "all": "Todas las categor�as",
       "all.short": "Todas"
     }
   },
   "BUDGETS": {
     "title": "Presupuestos",
     "status": "Estado del presupuesto",
-    "repeated": "Periódicos",
+    "repeated": "Peri�dicos",
     "one-time": "Una vez",
     "actives": "Activos",
     "from-budgeted": "De un total de ",
-    "days-left": "días restantes",
-    "days-to-start": "días para empezar",
-    "since-expiration": "días desde su expiración",
-    "no-budgets": "Parece que no hay presupuestos que mostrar en esta sección. Empieza creando un presupuesto pulsando el botón inferior",
+    "days-left": "d�as restantes",
+    "days-to-start": "d�as para empezar",
+    "since-expiration": "d�as desde su expiraci�n",
+    "no-budgets": "Parece que no hay presupuestos que mostrar en esta secci�n. Empieza creando un presupuesto pulsando el bot�n inferior",
     "delete": "Eliminar presupuesto",
-    "delete-warning": "Esta acción es irreversible. Categorías y transacciones referentes a este presupuesto no serán eliminados",
+    "delete-warning": "Esta acci�n es irreversible. Categor�as y transacciones referentes a este presupuesto no ser�n eliminados",
     "FORM": {
       "title": "Nuevo presupuesto",
       "name": "Nombre",
-      "value": "Límite",
+      "value": "L�mite",
       "create": "Crear presupuesto",
       "create-success": "Presupuesto creado correctamente",
       "edit": "Editar presupuesto",
       "edit-success": "Presupuesto editado correctamente",
-      "negative-warn": "El límite de un presupuesto no puede ser negativo"
+      "negative-warn": "El l�mite de un presupuesto no puede ser negativo"
     },
     "DETAILS": {
       "title": "Detalles del presupuesto",
-      "statistics": "Estadísticas",
+      "statistics": "Estad�sticas",
       "budget-value": "Presupuestado",
-      "expend-evolution": "Evolución del gasto",
-      "no-transactions": "Parece que no has realizado ningún gasto relativo a este presupuesto"
+      "expend-evolution": "Evoluci�n del gasto",
+      "no-transactions": "Parece que no has realizado ning�n gasto relativo a este presupuesto"
     },
     "TARGET_TIMELINE_STATUSES": {
       "active": "Presupuesto activo",
@@ -884,7 +884,7 @@
     "PROGRESS": {
       "LABELS": {
         "active-on-track": "Vas bien",
-        "active-overspending": "Gastando de más",
+        "active-overspending": "Gastando de m�s",
         "active-indeterminate": "Activo",
         "success": "Cumplido",
         "fail": "Excedido"
@@ -898,17 +898,17 @@
       "display": "Tipo de objetivo",
       "income": {
         "title": "Objetivo de ahorro",
-        "descr": "Ideal para ahorrar dinero. Tienes éxito cuando el saldo supera tu objetivo."
+        "descr": "Ideal para ahorrar dinero. Tienes �xito cuando el saldo supera tu objetivo."
       },
       "expense": {
         "title": "Objetivo de gasto",
-        "descr": "Sigue cuánto gastas y apunta a alcanzar una cantidad objetivo. Funciona bien para donaciones, caridad, gastos de ocio..."
+        "descr": "Sigue cu�nto gastas y apunta a alcanzar una cantidad objetivo. Funciona bien para donaciones, caridad, gastos de ocio..."
       }
     },
     "empty_title": "No se encontraron objetivos",
-    "empty_description": "¡Crea un nuevo objetivo para empezar a seguir tus ahorros!",
+    "empty_description": "�Crea un nuevo objetivo para empezar a seguir tus ahorros!",
     "delete": "Borrar objetivo",
-    "delete_warning": "Esta acción es irreversible. Categorías y transacciones referentes a este objetivo no serán eliminados",
+    "delete_warning": "Esta acci�n es irreversible. Categor�as y transacciones referentes a este objetivo no ser�n eliminados",
     "FORM": {
       "new_title": "Nuevo objetivo",
       "edit_title": "Editar objetivo",
@@ -922,9 +922,9 @@
     },
     "DETAILS": {
       "title": "Detalles del objetivo",
-      "statistics": "Estadísticas",
+      "statistics": "Estad�sticas",
       "goal_value": "Objetivo",
-      "evolution": "Evolución",
+      "evolution": "Evoluci�n",
       "no_transactions": "Parece que no has realizado movimientos relacionados con este objetivo"
     },
     "TARGET_TIMELINE_STATUSES": {
@@ -935,7 +935,7 @@
     "PROGRESS": {
       "LABELS": {
         "active-on-track": "En camino",
-        "active-behind-schedule": "Por detrás",
+        "active-behind-schedule": "Por detr�s",
         "active-indeterminate": "Activo",
         "success": "Alcanzado",
         "fail": "Fallido"
@@ -950,19 +950,19 @@
     "CHART": {
       "spent": "Gastado",
       "saved": "Ahorrado",
-      "projected": "Proyección",
+      "projected": "Proyecci�n",
       "pace": "Ritmo"
     },
     "STATS": {
       "per-day": {
-        "one": "al día, queda {{n}} día",
-        "other": "al día, quedan {{n}} días"
+        "one": "al d�a, queda {{n}} d�a",
+        "other": "al d�a, quedan {{n}} d�as"
       },
-      "per-day-short": "al día",
-      "per-day-help": "Cuánto puedes añadir cada día hasta el final del periodo para alcanzar la cantidad objetivo",
+      "per-day-short": "al d�a",
+      "per-day-help": "Cu�nto puedes a�adir cada d�a hasta el final del periodo para alcanzar la cantidad objetivo",
       "above-pace": "sobre el ritmo",
       "below-pace": "bajo el ritmo",
-      "pace-help": "Diferencia entre la cantidad actual y la esperada a día de hoy si se repartiera de forma uniforme durante todo el periodo",
+      "pace-help": "Diferencia entre la cantidad actual y la esperada a d�a de hoy si se repartiera de forma uniforme durante todo el periodo",
       "projected": "proyectado",
       "projected-help": "Cantidad estimada al final del periodo si se mantiene el ritmo actual"
     }
@@ -979,16 +979,16 @@
       "step_initial_value": "Valor inicial",
       "step_details": "Detalles",
       "from_transaction": {
-        "title": "De una transacción",
-        "tap_to_select": "Toque para seleccionar una transacción"
+        "title": "De una transacci�n",
+        "tap_to_select": "Toque para seleccionar una transacci�n"
       },
       "from_amount": {
         "title": "A partir de un importe inicial",
-        "description": "Este importe no se tendrá en cuenta a efectos estadísticos como gasto/ingreso. Se utilizará para calcular saldos y patrimonio neto."
+        "description": "Este importe no se tendr� en cuenta a efectos estad�sticos como gasto/ingreso. Se utilizar� para calcular saldos y patrimonio neto."
       }
     },
     "DIRECTION": {
-      "lent": "Presté",
+      "lent": "Prest�",
       "borrowed": "Me prestaron"
     },
     "STATUS": {
@@ -998,17 +998,17 @@
     "DETAILS": {
       "collected_amount": "Monto cobrado",
       "remaining": "Restante",
-      "no_deadline": "Sin fecha límite",
-      "in_days": "En {{x}} días",
+      "no_deadline": "Sin fecha l�mite",
+      "in_days": "En {{x}} d�as",
       "due_today": "Vencimiento hoy",
-      "days_ago": "Hace {{x}} días",
-      "overdue_by": "Vencido por {{x}} días",
-      "per_day": "/ día",
+      "days_ago": "Hace {{x}} d�as",
+      "overdue_by": "Vencido por {{x}} d�as",
+      "per_day": "/ d�a",
       "no_transactions": "No se encontraron transacciones para esta deuda"
     },
     "EMPTY": {
-      "no_debts_active": "No se encontraron deudas activas. Comience creando una nueva deuda haciendo clic en el botón de abajo",
-      "no_debts_closed": "No se encontraron deudas cerradas. Una deuda se cierra cuando has cobrado todo el dinero de ella o has pagado todo el dinero que debías."
+      "no_debts_active": "No se encontraron deudas activas. Comience creando una nueva deuda haciendo clic en el bot�n de abajo",
+      "no_debts_closed": "No se encontraron deudas cerradas. Una deuda se cierra cuando has cobrado todo el dinero de ella o has pagado todo el dinero que deb�as."
     },
     "ACTIONS": {
       "edit": {
@@ -1016,30 +1016,30 @@
         "success": "Deuda editada exitosamente"
       },
       "delete": {
-        "warning_header": "¿Eliminar esta deuda?",
-        "warning_text": "Esta acción no se puede deshacer. Las transacciones vinculadas no se eliminarán pero ya no estarán asociadas con esta deuda."
+        "warning_header": "�Eliminar esta deuda?",
+        "warning_text": "Esta acci�n no se puede deshacer. Las transacciones vinculadas no se eliminar�n pero ya no estar�n asociadas con esta deuda."
       },
       "add_register": {
         "title": "Agregar movimiento",
         "success": "Movimiento agregado exitosamente",
-        "fab_label": "Añadir registro",
-        "modal_title": "Añadir registro a esta deuda",
-        "modal_subtitle": "Elija una de las siguientes opciones para vincular una transacción a esta deuda"
+        "fab_label": "A�adir registro",
+        "modal_title": "A�adir registro a esta deuda",
+        "modal_subtitle": "Elija una de las siguientes opciones para vincular una transacci�n a esta deuda"
       },
       "link_transaction": {
-        "title": "Vincular transacción existente",
+        "title": "Vincular transacci�n existente",
         "description": "Elija un registro existente para vincularlo a esta deuda",
-        "success": "Transacción vinculada a deuda",
-        "creating": "Estás creando una transacción vinculada a la deuda <b>{{ name }}</b>"
+        "success": "Transacci�n vinculada a deuda",
+        "creating": "Est�s creando una transacci�n vinculada a la deuda <b>{{ name }}</b>"
       },
       "unlink_transaction": {
         "title": "Desvincular de la deuda",
-        "warning_text": "Esta transacción ya no estará asociada a esta deuda.",
-        "success": "Transacción desvinculada de la deuda"
+        "warning_text": "Esta transacci�n ya no estar� asociada a esta deuda.",
+        "success": "Transacci�n desvinculada de la deuda"
       },
       "new_transaction": {
-        "title": "Agregar nueva transacción",
-        "description": "Agregue o reduzca manualmente la deuda creando una nueva transacción vinculada a esta deuda"
+        "title": "Agregar nueva transacci�n",
+        "description": "Agregue o reduzca manualmente la deuda creando una nueva transacci�n vinculada a esta deuda"
       },
       "create": {
         "title": "Crear deuda",
@@ -1050,48 +1050,48 @@
   "ASSETS": {
     "title": "Activos",
     "linked_asset": "Activo vinculado",
-    "empty_description": "Aún no has creado ningún activo. Se puede realizar un seguimiento de activos como bienes raíces, vehículos o objetos de colección con sus valoraciones.",
+    "empty_description": "A�n no has creado ning�n activo. Se puede realizar un seguimiento de activos como bienes ra�ces, veh�culos o objetos de colecci�n con sus valoraciones.",
     "create": "Agregar activo",
     "ADD": {
-      "title": "Añadir nuevo activo",
-      "subtitle": "Elige el tipo de activo que quieres añadir"
+      "title": "A�adir nuevo activo",
+      "subtitle": "Elige el tipo de activo que quieres a�adir"
     },
     "create_success": "Activo creado exitosamente",
     "edit_success": "Recurso editado correctamente",
     "delete": "Eliminar activo",
     "delete_success": "Activo eliminado correctamente",
-    "delete_confirmation": "Esta acción no se puede deshacer. También se eliminarán todas las valoraciones de este activo.",
+    "delete_confirmation": "Esta acci�n no se puede deshacer. Tambi�n se eliminar�n todas las valoraciones de este activo.",
     "profit": "Ganancia",
     "profit_percent": "Devolver %",
     "total_value": "Valor total de los activos",
     "group_by_type": "Agrupar por tipo de activo",
-    "show_value_variation": "Mostrar variación porcentual",
+    "show_value_variation": "Mostrar variaci�n porcentual",
     "amount_invested": "Tienes el {{ X }} de esta cuenta invertido",
     "TYPES": {
       "stocks": "Acciones",
       "funds": "Fondos",
       "crypto": "Criptomonedas",
-      "real_estate": "Bienes raíces",
-      "vehicle": "Vehículos",
+      "real_estate": "Bienes ra�ces",
+      "vehicle": "Veh�culos",
       "precious_metal": "Metales preciosos",
-      "jewelry_art": "Joyería y arte",
+      "jewelry_art": "Joyer�a y arte",
       "other": "Otro"
     },
     "TYPE_DESCRIPTIONS": {
       "real_estate": "Inmuebles y terrenos",
-      "vehicle": "Coches, barcos y más",
+      "vehicle": "Coches, barcos y m�s",
       "precious_metal": "Oro, plata y platino",
-      "jewelry_art": "Arte, joyas y objetos de colección",
+      "jewelry_art": "Arte, joyas y objetos de colecci�n",
       "other": "Activos personalizados"
     },
     "SECURITY_TYPES": {
-      "stock": "Acción",
+      "stock": "Acci�n",
       "fund": "Fondo / ETF",
       "crypto": "Cripto"
     },
     "HOLDINGS": {
       "title": "Posiciones",
-      "empty": "Aún no tienes posiciones. Compra un valor para empezar a seguir tu cartera.",
+      "empty": "A�n no tienes posiciones. Compra un valor para empezar a seguir tu cartera.",
       "buy": "Comprar",
       "sell": "Vender",
       "buy_title": "Comprar {{security}}",
@@ -1102,19 +1102,19 @@
       "create_security": "Crear nuevo valor",
       "security_name": "Nombre del valor",
       "security": "Valor",
-      "ticker": "Ticker / símbolo (opcional)",
+      "ticker": "Ticker / s�mbolo (opcional)",
       "security_type": "Tipo de valor",
       "current_price": "Precio actual",
       "quantity": "Cantidad",
       "price_per_unit": "Precio por unidad",
       "total": "Total",
       "total_in_account_currency": "Total en {{currency}}",
-      "rate_stored": "Tipo de cambio {{from}} → {{to}}",
+      "rate_stored": "Tipo de cambio {{from}} ? {{to}}",
       "equivalent_in": "Equivalente en {{currency}}",
       "fees_and_exchange": "Comisiones y cambio",
       "custom_total_configure": "Indicar un total personalizado",
       "custom_total_reset": "Restablecer total",
-      "fees_and_exchange_info": "Comisiones y diferencial de cambio juntos. Este importe no se tiene en cuenta en el coste medio por unidad ni en otras estadísticas.",
+      "fees_and_exchange_info": "Comisiones y diferencial de cambio juntos. Este importe no se tiene en cuenta en el coste medio por unidad ni en otras estad�sticas.",
       "rate_stored_caption": "Tipo guardado {{rate}}",
       "total_mode_auto": "Auto",
       "total_mode_custom": "Personalizado",
@@ -1122,62 +1122,62 @@
       "rate_effective": "efectivo",
       "units_available": "{{quantity}} disponibles",
       "not_enough_units": "No tienes tantas unidades",
-      "opening_position": "Posición inicial",
-      "add_position": "Añadir posición",
+      "opening_position": "Posici�n inicial",
+      "add_position": "A�adir posici�n",
       "positions_history": "Historial de posiciones",
-      "edit_snapshot": "Editar instantánea",
+      "edit_snapshot": "Editar instant�nea",
       "SNAPSHOTS": {
-        "history_title": "Historial de instantáneas",
-        "history_intro": "Cada instantánea guarda el estado completo de la cuenta para una fecha determinada. Selecciona una para editarla.",
-        "count": "{{n}} instantáneas",
+        "history_title": "Historial de instant�neas",
+        "history_intro": "Cada instant�nea guarda el estado completo de la cuenta para una fecha determinada. Selecciona una para editarla.",
+        "count": "{{n}} instant�neas",
         "new_snapshot": "Nueva",
-        "no_snapshots": "Aún no hay instantáneas",
-        "empty_portfolio": "Cartera vacía",
+        "no_snapshots": "A�n no hay instant�neas",
+        "empty_portfolio": "Cartera vac�a",
         "positions_count": "{{n}} posiciones",
         "manual": "Manual",
-        "current": "Instantánea actual",
+        "current": "Instant�nea actual",
         "cost_label": "coste",
         "update": "Actualizar",
         "update_positions": "Actualizar posiciones",
         "full_portfolio": "cartera completa",
-        "how_it_works": "Cómo funcionan las instantáneas",
-        "snapshot_contents_description": "Una instantánea es un registro completo de esta cuenta el {{date}}. Introduce el efectivo no invertido y todas las posiciones que muestre tu bróker en esa fecha. Cualquier posición que omitas se considerará que ya no se mantiene.",
-        "date_label": "Fecha de la instantánea",
+        "how_it_works": "C�mo funcionan las instant�neas",
+        "snapshot_contents_description": "Una instant�nea es un registro completo de esta cuenta el {{date}}. Introduce el efectivo no invertido y todas las posiciones que muestre tu br�ker en esa fecha. Cualquier posici�n que omitas se considerar� que ya no se mantiene.",
+        "date_label": "Fecha de la instant�nea",
         "cash_label": "Efectivo",
-        "balance_effect_description": "Esta instantánea se utiliza para calcular saldos y estadísticas hasta la siguiente. El valor de las posiciones sigue los precios de mercado, mientras que las transacciones y transferencias posteriores a esta fecha modifican el efectivo. Si no se añade otra instantánea, estas reglas se aplican indefinidamente.",
-        "overwrite_warning": "Ya existe una instantánea en esta fecha. Al guardar, se sustituirá.",
-        "add_position": "Añadir otra posición",
-        "add_first_position": "Añade tu primera posición",
-        "col_symbol": "Símbolo",
+        "balance_effect_description": "Esta instant�nea se utiliza para calcular saldos y estad�sticas hasta la siguiente. El valor de las posiciones sigue los precios de mercado, mientras que las transacciones y transferencias posteriores a esta fecha modifican el efectivo. Si no se a�ade otra instant�nea, estas reglas se aplican indefinidamente.",
+        "overwrite_warning": "Ya existe una instant�nea en esta fecha. Al guardar, se sustituir�.",
+        "add_position": "A�adir otra posici�n",
+        "add_first_position": "A�ade tu primera posici�n",
+        "col_symbol": "S�mbolo",
         "total_cost": "Coste total de la cartera",
         "snapshot_total": "Total a coste",
-        "save": "Guardar instantánea",
-        "zero_qty_hint": "Una cantidad de 0 mantiene esta posición en la instantánea. Para quitarla por completo, borra la fila.",
-        "delete_title": "¿Eliminar instantánea?",
-        "delete_descr": "Esta instantánea se eliminará. Si era la más reciente, tus posiciones actuales volverán a la instantánea anterior."
+        "save": "Guardar instant�nea",
+        "zero_qty_hint": "Una cantidad de 0 mantiene esta posici�n en la instant�nea. Para quitarla por completo, borra la fila.",
+        "delete_title": "�Eliminar instant�nea?",
+        "delete_descr": "Esta instant�nea se eliminar�. Si era la m�s reciente, tus posiciones actuales volver�n a la instant�nea anterior."
       }
     },
     "SECURITIES": {
       "title": "Valores",
-      "create": "Añadir valor",
+      "create": "A�adir valor",
       "edit": "Editar",
       "view_details": "Ver detalles",
-      "empty_description": "Aún no has añadido ningún valor. Añade una acción, fondo o cripto para empezar a seguir tu cartera.",
+      "empty_description": "A�n no has a�adido ning�n valor. A�ade una acci�n, fondo o cripto para empezar a seguir tu cartera.",
       "total_value": "Valor de la cartera",
       "group_by_type": "Agrupar por tipo de valor",
       "price": "Precio",
       "market_value": "Valor de mercado",
       "units_held": "Unidades",
       "unrealized_pnl": "P&L no realizado",
-      "your_position": "Tu posición",
+      "your_position": "Tu posici�n",
       "positions": "Posiciones",
-      "no_positions": "Todavía no tienes este valor en ninguna cuenta.",
+      "no_positions": "Todav�a no tienes este valor en ninguna cuenta.",
       "by_security": "Por valor",
       "by_type": "Por tipo",
       "by_account": "Por cuenta",
-      "by_classification": "Por clasificación",
-      "no_trades": "Todavía no hay operaciones de compra o venta.",
-      "no_price_history": "Todavía no hay histórico de precios. Añade un precio para empezar a registrarlo.",
+      "by_classification": "Por clasificaci�n",
+      "no_trades": "Todav�a no hay operaciones de compra o venta.",
+      "no_price_history": "Todav�a no hay hist�rico de precios. A�ade un precio para empezar a registrarlo.",
       "TABS": {
         "about": "Detalles",
         "positions": "Posiciones",
@@ -1185,48 +1185,48 @@
         "price_history": "Precios"
       },
       "PRICE_HISTORY": {
-        "add": "Añadir precio",
+        "add": "A�adir precio",
         "edit": "Editar precio",
         "price": "Precio",
-        "overwrite_warning": "Ya existe un precio en esta fecha. Al guardar, se sustituirá."
+        "overwrite_warning": "Ya existe un precio en esta fecha. Al guardar, se sustituir�."
       },
       "IMPORT": {
         "title": "Importar precios",
-        "description": "Selecciona un fichero .csv o pega un precio por línea con el formato fecha, precio. No se usa internet.",
+        "description": "Selecciona un fichero .csv o pega un precio por l�nea con el formato fecha, precio. No se usa internet.",
         "review_description": "Revisa los precios antes de importarlos.",
         "field_label": "Datos CSV",
         "button": "Importar precios",
-        "rows_detected": "{{n}} filas válidas detectadas",
-        "overwrite_warning": "{{n}} de estas fechas ya tienen un precio registrado y se sobrescribirán.",
+        "rows_detected": "{{n}} filas v�lidas detectadas",
+        "overwrite_warning": "{{n}} de estas fechas ya tienen un precio registrado y se sobrescribir�n.",
         "success": "{{n}} precios importados"
       },
       "FORM": {
         "tab_general": "General",
-        "tab_classification": "Clasificación",
+        "tab_classification": "Clasificaci�n",
         "notes": "Notas"
       },
       "CLASSIFICATION": {
-        "title": "Clasificación",
-        "edit_title": "Editar clasificación",
-        "empty": "Todavía sin clasificar. Añade clase de activo, región, sector o riesgo para ver este valor en la composición de tu cartera.",
+        "title": "Clasificaci�n",
+        "edit_title": "Editar clasificaci�n",
+        "empty": "Todav�a sin clasificar. A�ade clase de activo, regi�n, sector o riesgo para ver este valor en la composici�n de tu cartera.",
         "none": "Ninguna",
-        "add_category": "Añadir",
-        "select_category": "Selecciona una categoría",
-        "search_categories": "Buscar categorías...",
+        "add_category": "A�adir",
+        "select_category": "Selecciona una categor�a",
+        "search_categories": "Buscar categor�as...",
         "unclassified": "Sin clasificar",
-        "weight_over_100": "Los pesos de \"{{taxonomy}}\" suman más del 100%."
+        "weight_over_100": "Los pesos de \"{{taxonomy}}\" suman m�s del 100%."
       },
       "delete": "Eliminar valor",
-      "delete_confirmation": "Se eliminará el valor. Esta acción no se puede deshacer.",
+      "delete_confirmation": "Se eliminar� el valor. Esta acci�n no se puede deshacer.",
       "delete_success": "Valor eliminado correctamente",
-      "in_use_error": "Este valor todavía tiene posiciones u operaciones vinculadas. Elimínalas antes de borrarlo."
+      "in_use_error": "Este valor todav�a tiene posiciones u operaciones vinculadas. Elim�nalas antes de borrarlo."
     },
     "ACTIONS": {
       "add_register": {
-        "button_label": "Linkear transacción"
+        "button_label": "Linkear transacci�n"
       },
       "link_transaction": {
-        "success": "Transacción vinculada correctamente"
+        "success": "Transacci�n vinculada correctamente"
       },
       "unlink_transaction": {
         "title": "Desvincular del activo"
@@ -1237,24 +1237,24 @@
       "gross_value": "Valor bruto",
       "liability": "Deuda",
       "net_worth": "Patrimonio neto",
-      "acquisition_transaction_badge": "Adquisición",
+      "acquisition_transaction_badge": "Adquisici�n",
       "select_account": "Seleccione una cuenta",
       "update_value": "Actualizar valor",
       "notes_optional": "Notas (opcional)",
       "performance_title": "Rendimiento",
       "performance_return": "Rentabilidad del periodo",
-      "performance_return_help": "Ganancia o pérdida por el mercado, no por el dinero que ingresas o retiras. Si el valor solo subió porque depositaste más, esto queda cerca de cero.",
+      "performance_return_help": "Ganancia o p�rdida por el mercado, no por el dinero que ingresas o retiras. Si el valor solo subi� porque depositaste m�s, esto queda cerca de cero.",
       "performance_invested_value": "Valor invertido",
-      "performance_invested_value_caption": "Dinero total en este activo: valor inicial más compras y ventas vinculadas.",
-      "performance_value_diff": "Cambio de valoración",
-      "performance_value_diff_caption": "Cuánto cambió el valor del activo desde el inicio del periodo seleccionado hasta hoy."
+      "performance_invested_value_caption": "Dinero total en este activo: valor inicial m�s compras y ventas vinculadas.",
+      "performance_value_diff": "Cambio de valoraci�n",
+      "performance_value_diff_caption": "Cu�nto cambi� el valor del activo desde el inicio del periodo seleccionado hasta hoy."
     },
     "FORM": {
       "asset_type": "Tipo de activo",
       "linked_account": "Cuenta vinculada (opcional)",
       "linked_liability": "Deuda vinculada",
       "link_existing_liability": "Vincular deuda existente",
-      "no_liabilities": "Todavía no tienes ninguna deuda.",
+      "no_liabilities": "Todav�a no tienes ninguna deuda.",
       "name": "Nombre del activo",
       "name_required": "Por favor ingrese un nombre de activo",
       "NAME_HINTS": {
@@ -1264,51 +1264,51 @@
         "jewelry_art": "Rolex Daytona, Grabado de Picasso...",
         "other": "Guitarra de coleccionista, Dominio web..."
       },
-      "description": "Descripción",
+      "description": "Descripci�n",
       "initial_value": "Valor inicial",
       "initial_value_required": "Por favor ingrese un valor inicial",
-      "initial_value_invalid": "Por favor ingresa un número válido",
-      "acquisition_info": "Información de la adquisición",
+      "initial_value_invalid": "Por favor ingresa un n�mero v�lido",
+      "acquisition_info": "Informaci�n de la adquisici�n",
       "purchase_value": "Valor de compra",
       "purchase_value_option": "Indicar el valor de compra",
-      "purchase_value_help": "Si se deja vacío, se usará la primera valoración como precio de compra.",
+      "purchase_value_help": "Si se deja vac�o, se usar� la primera valoraci�n como precio de compra.",
       "current_value": "Valor actual",
-      "current_value_help": "Opcional. Crea una valoración con la fecha de hoy.",
-      "link_acquisition_transaction": "Vincular una transacción de compra",
-      "link_acquisition_transaction_descr": "Elige el gasto que representa la compra de este activo. Su importe (convertido a la divisa del activo) y su fecha se usarán como valor inicial y fecha de adquisición",
-      "acquisition_transaction": "Transacción de adquisición",
-      "creation_date_before_acquisition_transaction": "La fecha de adquisición no puede ser anterior a la fecha de la transacción vinculada",
-      "acquisition_date_from_transaction": "La fecha de adquisición se toma de la transacción vinculada y no se puede editar. Desvincula la transacción para cambiarla.",
+      "current_value_help": "Opcional. Crea una valoraci�n con la fecha de hoy.",
+      "link_acquisition_transaction": "Vincular una transacci�n de compra",
+      "link_acquisition_transaction_descr": "Elige el gasto que representa la compra de este activo. Su importe (convertido a la divisa del activo) y su fecha se usar�n como valor inicial y fecha de adquisici�n",
+      "acquisition_transaction": "Transacci�n de adquisici�n",
+      "creation_date_before_acquisition_transaction": "La fecha de adquisici�n no puede ser anterior a la fecha de la transacci�n vinculada",
+      "acquisition_date_from_transaction": "La fecha de adquisici�n se toma de la transacci�n vinculada y no se puede editar. Desvincula la transacci�n para cambiarla.",
       "currency": "Divisa",
       "select_currency": "Por favor seleccione una moneda",
-      "creation_date": "Fecha de creación",
-      "acquisition_date": "Fecha de adquisición",
+      "creation_date": "Fecha de creaci�n",
+      "acquisition_date": "Fecha de adquisici�n",
       "edit": "Editar activo",
       "create": "Crear activo",
-      "already_exists": "Ya existe un activo con este nombre. Quizás quieras editarlo",
-      "valuation_before_creation_date": "Hay valoraciones en este activo con una fecha anterior a la fecha de adquisición"
+      "already_exists": "Ya existe un activo con este nombre. Quiz�s quieras editarlo",
+      "valuation_before_creation_date": "Hay valoraciones en este activo con una fecha anterior a la fecha de adquisici�n"
     },
     "VALUATION": {
       "history": "Historial de valoraciones",
-      "no_valuations": "Aún no se han registrado valoraciones. Comience agregando la primera valoración.",
-      "add_valuation": "Añadir valoración",
-      "edit_valuation": "Editar valoración",
+      "no_valuations": "A�n no se han registrado valoraciones. Comience agregando la primera valoraci�n.",
+      "add_valuation": "A�adir valoraci�n",
+      "edit_valuation": "Editar valoraci�n",
       "value": "Valor",
-      "net_contribution": "Aportación neta",
-      "net_contribution_help": "El dinero que has aportado a este activo: su valor inicial más cualquier transacción vinculada. Es independiente de los cambios del valor de mercado, que registras manualmente mediante las valoraciones.",
+      "net_contribution": "Aportaci�n neta",
+      "net_contribution_help": "El dinero que has aportado a este activo: su valor inicial m�s cualquier transacci�n vinculada. Es independiente de los cambios del valor de mercado, que registras manualmente mediante las valoraciones.",
       "value_required": "Por favor introduce un valor",
-      "value_invalid": "Por favor ingresa un número válido",
-      "update_value_success": "Valoración agregada exitosamente",
-      "edit_valuation_success": "Valoración actualizada con éxito",
-      "delete_valuation_success": "Valoración eliminada con éxito",
+      "value_invalid": "Por favor ingresa un n�mero v�lido",
+      "update_value_success": "Valoraci�n agregada exitosamente",
+      "edit_valuation_success": "Valoraci�n actualizada con �xito",
+      "delete_valuation_success": "Valoraci�n eliminada con �xito",
       "delete_all_valuations": "Eliminar todas las valoraciones",
       "delete_all_valuations_success": "Todas las valoraciones se eliminaron correctamente"
     },
     "SORT": {
       "name_asc": "Nombre (A-Z)",
       "name_desc": "Nombre (Z-A)",
-      "value_asc": "Valor (el más bajo primero)",
-      "value_desc": "Valor (el más alto primero)"
+      "value_asc": "Valor (el m�s bajo primero)",
+      "value_desc": "Valor (el m�s alto primero)"
     }
   },
   "TARGET_TIMELINE_STATUSES": {
@@ -1317,19 +1317,19 @@
     "future": "Futuro"
   },
   "BACKUP": {
-    "no_file_selected": "Ningún archivo seleccionado",
-    "no_directory_selected": "Ningún directorio seleccionado",
+    "no_file_selected": "Ning�n archivo seleccionado",
+    "no_directory_selected": "Ning�n directorio seleccionado",
     "EXPORT": {
       "title": "Exportar datos",
       "title.short": "Exportar",
-      "type-of-export": "Tipo de exportación",
+      "type-of-export": "Tipo de exportaci�n",
       "other-options": "Opciones",
       "all": "Respaldo total",
       "all.descr": "Exporta todos tus datos (cuentas, transacciones, presupuestos, ajustes...). Importalos de nuevo en cualquier momento para no perder nada.",
       "transactions": "Respaldo de transacciones",
       "transactions.descr": "Exporta tus transacciones en CSV para que puedas analizarlas mas facilmente en otros programas o aplicaciones.",
       "transactions-to-export": {
-        "one": "1 transacción para exportar",
+        "one": "1 transacci�n para exportar",
         "other": "{{ n }} transacciones para exportar"
       },
       "description": "Exporta tus datos en diferentes formatos",
@@ -1343,85 +1343,85 @@
       "title": "Importar tus datos",
       "title.short": "Importar",
       "restore-backup": "Restaurar copia de seguridad",
-      "restore-backup-descr": "Importa una base de datos anteriormente guardada desde Monekin. Esta acción remplazará cualquier dato actual de la aplicación por los nuevos datos",
-      "restore-backup-warn.description": "Al importar una nueva base de datos, perderas toda la información actualmente guardada en la app. Se recomienda hacer una copia de seguridad antes de continuar. No subas aquí ningún fichero cuyo origen no conozcas, sube solo ficheros que hayas descargado previamente desde Monekin",
+      "restore-backup-descr": "Importa una base de datos anteriormente guardada desde Finance App. Esta acci�n remplazar� cualquier dato actual de la aplicaci�n por los nuevos datos",
+      "restore-backup-warn.description": "Al importar una nueva base de datos, perderas toda la informaci�n actualmente guardada en la app. Se recomienda hacer una copia de seguridad antes de continuar. No subas aqu� ning�n fichero cuyo origen no conozcas, sube solo ficheros que hayas descargado previamente desde Finance App",
       "restore-backup-warn.title": "Sobreescribir todos los datos",
       "select-other-file": "Selecciona otro fichero",
       "tap-to-select-file": "Pulsa para seleccionar un archivo",
       "MANUAL-IMPORT": {
-        "title": "Importación manual",
+        "title": "Importaci�n manual",
         "descr": "Importa transacciones desde un fichero .csv de forma manual",
         "defaultAccount": "Cuenta por defecto",
         "removeDefaultAccount": "Eliminar cuenta por defecto",
-        "defaultCategory": "Categoría por defecto",
+        "defaultCategory": "Categor�a por defecto",
         "defaultTags": "Etiquetas por defecto",
         "select-a-column": "Selecciona una columna del .csv",
         "date-format": "Formato de fecha",
         "note-column": "Columna de nota",
-        "title-column": "Columna de título",
+        "title-column": "Columna de t�tulo",
         "tag-separator": "Separador de etiquetas en el .csv",
         "steps": [
           "Selecciona tu fichero",
           "Columna para la cantidad",
           "Columna para la cuenta",
-          "Columna para la categoría",
+          "Columna para la categor�a",
           "Columna para las etiquetas",
           "Columna para la fecha",
           "Otras columnas"
         ],
         "steps-descr": [
-          "Selecciona un fichero .csv de tu dispositivo. Asegúrate de que este tenga una primera fila que describa el nombre de cada columna.",
-          "Selecciona la columna donde se especifica el valor de cada transacción. Usa valores negativos para los gastos y positivos para los ingresos.",
-          "Selecciona la columna donde se especifica la cuenta a la que pertenece cada transacción. Podrás también seleccionar una cuenta por defecto en el caso de que no encontremos la cuenta que desea. Si no se especifica una cuenta por defecto, crearemos una con el mismo nombre.",
-          "Especifica la columna donde se encuentra el nombre de la categoría de la transacción. Debes especificar una categoría por defecto para que asignemos esta categoría a las transacciones, en caso de que la categoría no se pueda encontrar.",
-          "Especifica la columna donde se encuentran las etiquetas de transacción. En caso de no especificarse, las transacciones se crearán con etiquetas predeterminadas.",
-          "Selecciona la columna donde se especifica la fecha de cada transacción. En caso de no especificarse, se crearan transacciones con la fecha actual.",
+          "Selecciona un fichero .csv de tu dispositivo. Aseg�rate de que este tenga una primera fila que describa el nombre de cada columna.",
+          "Selecciona la columna donde se especifica el valor de cada transacci�n. Usa valores negativos para los gastos y positivos para los ingresos.",
+          "Selecciona la columna donde se especifica la cuenta a la que pertenece cada transacci�n. Podr�s tambi�n seleccionar una cuenta por defecto en el caso de que no encontremos la cuenta que desea. Si no se especifica una cuenta por defecto, crearemos una con el mismo nombre.",
+          "Especifica la columna donde se encuentra el nombre de la categor�a de la transacci�n. Debes especificar una categor�a por defecto para que asignemos esta categor�a a las transacciones, en caso de que la categor�a no se pueda encontrar.",
+          "Especifica la columna donde se encuentran las etiquetas de transacci�n. En caso de no especificarse, las transacciones se crear�n con etiquetas predeterminadas.",
+          "Selecciona la columna donde se especifica la fecha de cada transacci�n. En caso de no especificarse, se crearan transacciones con la fecha actual.",
           "Especifica las columnas para otros atributos optativos de las transacciones."
         ],
         "success": "Se han importado correctamente {{x}} transacciones"
       },
-      "success": "Importación realizada con exito",
+      "success": "Importaci�n realizada con exito",
       "error": "Error al importar el archivo. Por favor contacte con el desarrollador via lozin.technologies@gmail.com",
-      "cancelled": "La importación fue cancelada por el usuario"
+      "cancelled": "La importaci�n fue cancelada por el usuario"
     },
     "ABOUT": {
-      "title": "Información sobre tu base de datos",
-      "create-date": "Fecha de creación",
-      "modify-date": "Última modificación",
-      "last-backup": "Última copia de seguridad",
-      "size": "Tamaño"
+      "title": "Informaci�n sobre tu base de datos",
+      "create-date": "Fecha de creaci�n",
+      "modify-date": "�ltima modificaci�n",
+      "last-backup": "�ltima copia de seguridad",
+      "size": "Tama�o"
     }
   },
   "SETTINGS": {
-    "title_long": "Ajustes y Personalización",
-    "title_short": "Configuración",
-    "description": "Tema, Idioma, Datos y más",
+    "title_long": "Ajustes y Personalizaci�n",
+    "title_short": "Configuraci�n",
+    "description": "Tema, Idioma, Datos y m�s",
     "edit_profile": "Editar perfil",
     "GENERAL": {
       "menu_title": "Ajustes generales",
-      "menu_descr": "Idioma, privacidad y más",
+      "menu_descr": "Idioma, privacidad y m�s",
       "show_all_decimals": "Mostrar todos los decimales",
       "show_all_decimals_descr": "Mostrar todos los decimales incluso si hay ceros finales",
       "LANGUAGE": {
         "section": "Idioma y textos",
-        "title": "Idioma de la aplicación",
-        "descr": "Idioma en el que se mostrarán los textos en la aplicación",
-        "help": "Si quieres colaborar con las traducciones de esta app puedes consultar <a href='https://github.com/enrique-lozano/Monekin/tree/main/lib/i18n'>nuestra guía</a> "
+        "title": "Idioma de la aplicaci�n",
+        "descr": "Idioma en el que se mostrar�n los textos en la aplicaci�n",
+        "help": "Si quieres colaborar con las traducciones de esta app puedes consultar <a href='https://github.com/enrique-lozano/Finance App/tree/main/lib/i18n'>nuestra gu�a</a> "
       },
       "LOCALE": {
-        "title": "Región",
+        "title": "Regi�n",
         "auto": "Sistema",
-        "descr": "Establecer el formato a utilizar para fechas, números...",
-        "warn": "Al cambiar la región, la aplicación se actualizará",
-        "first_day_of_week": "Primer día de la semana"
+        "descr": "Establecer el formato a utilizar para fechas, n�meros...",
+        "warn": "Al cambiar la regi�n, la aplicaci�n se actualizar�",
+        "first_day_of_week": "Primer d�a de la semana"
       }
     },
     "APP_STRUCTURES": {
       "title": "Estructuras de la app",
-      "tags": "Defina etiquetas para lograr una mejor organización de sus transacciones",
-      "categories": "Organización de categorías y subcategorías.",
+      "tags": "Defina etiquetas para lograr una mejor organizaci�n de sus transacciones",
+      "categories": "Organizaci�n de categor�as y subcategor�as.",
       "accounts": "Administra y edita tus cuentas",
-      "filters": "Configura filtros globales que puedes usar para transacciones y estadísticas"
+      "filters": "Configura filtros globales que puedes usar para transacciones y estad�sticas"
     },
     "SECURITY": {
       "title": "Seguridad",
@@ -1437,17 +1437,17 @@
       "menu_descr": "Configura el comportamiento y la apariencia de todo lo relacionado con tus transacciones",
       "title": "Ajustes de transacciones",
       "STYLE": {
-        "title": "Estilo de transacción",
-        "subtitle": "Configura cómo se ven las transacciones en las listas",
+        "title": "Estilo de transacci�n",
+        "subtitle": "Configura c�mo se ven las transacciones en las listas",
         "show_tags": "Ver Etiquetas",
         "show_time": "Ver Hora"
       },
       "SWIPE_ACTIONS": {
         "title": "Acciones al deslizar el dedo",
-        "choose_description": "Elije qué acción se activará cuando deslices una transacción del listado de transacciones usando esta dirección de deslizamiento",
+        "choose_description": "Elije qu� acci�n se activar� cuando deslices una transacci�n del listado de transacciones usando esta direcci�n de deslizamiento",
         "swipe_left": "Desliza hacia la izquierda",
         "swipe_right": "Desliza hacia la derecha",
-        "none": "Ninguna acción",
+        "none": "Ninguna acci�n",
         "toggle_reconciled": "Alternar conciliado",
         "toggle_pending": "Alternar pendiente",
         "toggle_voided": "Alternar anulado",
@@ -1456,13 +1456,13 @@
       },
       "DEFAULT_VALUES": {
         "title": "Valores por defecto",
-        "page_title": "Nueva transacción: Valores por defecto",
-        "reuse_last_transaction": "Reutilizar valores de la última transacción",
-        "reuse_last_transaction_descr": "Rellenar automáticamente el formulario con valores de la última transacción creada",
+        "page_title": "Nueva transacci�n: Valores por defecto",
+        "reuse_last_transaction": "Reutilizar valores de la �ltima transacci�n",
+        "reuse_last_transaction_descr": "Rellenar autom�ticamente el formulario con valores de la �ltima transacci�n creada",
         "fields_to_reuse": "Campos a reutilizar",
-        "reuse_last_values_modal_descr": "Selecciona los campos que deben rellenarse con los valores de la última transacción creada.",
+        "reuse_last_values_modal_descr": "Selecciona los campos que deben rellenarse con los valores de la �ltima transacci�n creada.",
         "default_values_separator": "Valores por defecto",
-        "default_category": "Categoría por defecto",
+        "default_category": "Categor�a por defecto",
         "default_status": "Estado por defecto",
         "default_tags": "Etiquetas por defecto",
         "no_tags_selected": "Sin etiquetas seleccionadas"
@@ -1474,7 +1474,7 @@
     },
     "APPEARANCE": {
       "menu_title": "Tema y estilo",
-      "menu_descr": "Selección de tema, colores y otras cosas relacionadas con la apariencia de la aplicación",
+      "menu_descr": "Selecci�n de tema, colores y otras cosas relacionadas con la apariencia de la aplicaci�n",
       "theme_and_colors": "Tema y colores",
       "THEME": {
         "title": "Tema",
@@ -1483,57 +1483,57 @@
         "dark": "Oscuro"
       },
       "amoled_mode": "Modo AMOLED",
-      "amoled_mode_descr": "Usar un fondo negro puro cuando sea posible. Esto ayudará ligeramente a la batería de dispositivos con pantallas AMOLED",
-      "dynamic_colors": "Colores dinámicos",
+      "amoled_mode_descr": "Usar un fondo negro puro cuando sea posible. Esto ayudar� ligeramente a la bater�a de dispositivos con pantallas AMOLED",
+      "dynamic_colors": "Colores din�micos",
       "dynamic_colors_descr": "Usar el color de acento de su sistema siempre que sea posible",
       "accent_color": "Color de acento",
-      "accent_color_descr": "Elegir el color que la aplicación usará para enfatizar ciertas partes de la interfaz",
+      "accent_color_descr": "Elegir el color que la aplicaci�n usar� para enfatizar ciertas partes de la interfaz",
       "text": "Texto",
       "font": "Fuente",
       "font_platform": "Plataforma"
     }
   },
   "MORE": {
-    "title": "Más",
-    "title_long": "Más acciones",
+    "title": "M�s",
+    "title_long": "M�s acciones",
     "DATA": {
       "display": "Datos",
       "display.descr": "Exporta y importa tus datos para no perder nada",
       "delete-all": "Eliminar mis datos",
-      "delete-all-header1": "Alto ahí padawan ⚠️⚠️",
-      "delete-all-message1": "¿Estas seguro de que quieres continuar? Todos tus datos serán borrados permanentemente y no podrán ser recuperados",
-      "delete-all-header2": "Un último paso ⚠️⚠️",
-      "delete-all-message2": "Al eliminar una cuenta eliminarás todos tus datos personales almacenados. Tus cuentas, transacciones, presupuestos y categorías serán borrados y no podrán ser recuperados. ¿Estas de acuerdo?"
+      "delete-all-header1": "Alto ah� padawan ????",
+      "delete-all-message1": "�Estas seguro de que quieres continuar? Todos tus datos ser�n borrados permanentemente y no podr�n ser recuperados",
+      "delete-all-header2": "Un �ltimo paso ????",
+      "delete-all-message2": "Al eliminar una cuenta eliminar�s todos tus datos personales almacenados. Tus cuentas, transacciones, presupuestos y categor�as ser�n borrados y no podr�n ser recuperados. �Estas de acuerdo?"
     },
     "ABOUT_US": {
-      "display": "Información de la app",
-      "description": "Consulta información relevante sobre Monekin. Conecta reportando errores o compartiendo ideas",
+      "display": "Informaci�n de la app",
+      "description": "Consulta informaci�n relevante sobre Finance App. Conecta reportando errores o compartiendo ideas",
       "LEGAL": {
-        "display": "Información legal",
-        "privacy": "Política de privacidad",
-        "terms": "Términos de uso",
+        "display": "Informaci�n legal",
+        "privacy": "Pol�tica de privacidad",
+        "terms": "T�rminos de uso",
         "licenses": "Licencias"
       },
       "PROJECT": {
         "display": "Proyecto",
         "contributors": "Colaboradores",
-        "contributors.descr": "Todos los desarrolladores que han hecho que Monekin crezca",
+        "contributors.descr": "Todos los desarrolladores que han hecho que Finance App crezca",
         "contact": "Contacta con nosotros"
       }
     },
     "HELP_US": {
-      "display": "Ayúdanos",
-      "description": "Descubre de que formas puedes ayudar a que Monekin sea cada vez mejor",
-      "rate-us": "Califícanos",
-      "rate-us.descr": "¡Cualquier valoración es bienvenida!",
-      "share": "Comparte Monekin",
+      "display": "Ay�danos",
+      "description": "Descubre de que formas puedes ayudar a que Finance App sea cada vez mejor",
+      "rate-us": "Calif�canos",
+      "rate-us.descr": "�Cualquier valoraci�n es bienvenida!",
+      "share": "Comparte Finance App",
       "share.descr": "Comparte nuestra app a amigos y familiares",
-      "share.text": "Monekin! La mejor app de finanzas personales. Descargala aquí",
-      "thanks": "¡Gracias!",
-      "thanks_long": "Tus contribuciones a Monekin y otros proyectos de código abierto, grandes o pequeños, hacen posibles grandes proyectos como este. Gracias por tomarse el tiempo para contribuir.",
-      "donate": "Haz una donación",
-      "donate.descr": "Con tu donación ayudaras a que la app siga recibiendo mejoras. ¿Que mejor forma que agradecer el trabajo realizado invitandome a un cafe?",
-      "donate.success": "Donación realizada. Muchas gracias por tu contribución! ❤️",
+      "share.text": "Finance App! La mejor app de finanzas personales. Descargala aqu�",
+      "thanks": "�Gracias!",
+      "thanks_long": "Tus contribuciones a Finance App y otros proyectos de c�digo abierto, grandes o peque�os, hacen posibles grandes proyectos como este. Gracias por tomarse el tiempo para contribuir.",
+      "donate": "Haz una donaci�n",
+      "donate.descr": "Con tu donaci�n ayudaras a que la app siga recibiendo mejoras. �Que mejor forma que agradecer el trabajo realizado invitandome a un cafe?",
+      "donate.success": "Donaci�n realizada. Muchas gracias por tu contribuci�n! ??",
       "donate.err": "Ups! Parece que ha habido un error a la hora de recibir tu pago",
       "report": "Reporta errores, deja sugerencias..."
     }

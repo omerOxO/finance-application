@@ -1,19 +1,19 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/models/budget/budget.dart';
-import 'package:monekin/core/models/budget/target_progress_status.enum.dart';
-import 'package:monekin/core/models/budget/target_timeline_status.enum.dart';
-import 'package:monekin/core/models/goal/goal.dart';
-import 'package:monekin/core/models/goal/goal_type.enum.dart';
-import 'package:monekin/core/models/mixins/financial_target_mixin.dart';
-import 'package:monekin/core/models/mixins/target_pace.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/widgets/animated_progress_bar.dart';
-import 'package:monekin/core/presentation/widgets/card_with_header.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
-import 'package:monekin/core/utils/date_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/models/budget/budget.dart';
+import 'package:finapp/core/models/budget/target_progress_status.enum.dart';
+import 'package:finapp/core/models/budget/target_timeline_status.enum.dart';
+import 'package:finapp/core/models/goal/goal.dart';
+import 'package:finapp/core/models/goal/goal_type.enum.dart';
+import 'package:finapp/core/models/mixins/financial_target_mixin.dart';
+import 'package:finapp/core/models/mixins/target_pace.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/widgets/animated_progress_bar.dart';
+import 'package:finapp/core/presentation/widgets/card_with_header.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
+import 'package:finapp/core/utils/date_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:skeletonizer/skeletonizer.dart';
 
 class FinancialTargetTimelineCard extends StatelessWidget {

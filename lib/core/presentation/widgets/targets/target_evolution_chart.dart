@@ -2,19 +2,19 @@ import 'dart:math';
 
 import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
-import 'package:monekin/app/stats/utils/common_axis_titles.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/currency/currency_service.dart';
-import 'package:monekin/core/extensions/date.extensions.dart';
-import 'package:monekin/core/models/budget/budget.dart';
-import 'package:monekin/core/models/goal/goal.dart';
-import 'package:monekin/core/models/goal/goal_type.enum.dart';
-import 'package:monekin/core/models/mixins/financial_target_mixin.dart';
-import 'package:monekin/core/models/mixins/target_pace.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
-import 'package:monekin/core/utils/date_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/stats/utils/common_axis_titles.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/currency/currency_service.dart';
+import 'package:finapp/core/extensions/date.extensions.dart';
+import 'package:finapp/core/models/budget/budget.dart';
+import 'package:finapp/core/models/goal/goal.dart';
+import 'package:finapp/core/models/goal/goal_type.enum.dart';
+import 'package:finapp/core/models/mixins/financial_target_mixin.dart';
+import 'package:finapp/core/models/mixins/target_pace.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
+import 'package:finapp/core/utils/date_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:rxdart/rxdart.dart';
 
 /// Cumulative value of a target over its period, against the target amount,

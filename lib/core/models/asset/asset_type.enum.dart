@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/database/utils/database_enum.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/database/utils/database_enum.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// Stored in [assets.assetType] as [databaseValue] (snake_case strings).
 ///

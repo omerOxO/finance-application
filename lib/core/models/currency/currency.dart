@@ -1,6 +1,6 @@
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/models/currency/currency_type.enum.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/models/currency/currency_type.enum.dart';
 import 'package:skeletonizer/skeletonizer.dart';
 
 class Currency extends CurrencyInDB {

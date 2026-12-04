@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/presentation/animations/animated_expanded.dart';
-import 'package:monekin/core/presentation/widgets/monekin_popup_menu_button.dart';
-import 'package:monekin/core/presentation/widgets/tappable.dart';
-import 'package:monekin/core/utils/list_tile_action_item.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/presentation/animations/animated_expanded.dart';
+import 'package:finapp/core/presentation/widgets/finapp_popup_menu_button.dart';
+import 'package:finapp/core/presentation/widgets/tappable.dart';
+import 'package:finapp/core/utils/list_tile_action_item.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// Shared visual building blocks for lists of items with a monetary value.
 class ValuedItemSummaryCard extends StatelessWidget {
@@ -176,7 +176,7 @@ class _ToolbarMenuButton extends StatelessWidget {
         borderRadius: BorderRadius.circular(18),
       ),
       clipBehavior: Clip.antiAlias,
-      child: MonekinPopupMenuButton(
+      child: FinAppPopupMenuButton(
         icon: Icon(icon),
         tooltip: tooltip,
         actionItems: actionItems,

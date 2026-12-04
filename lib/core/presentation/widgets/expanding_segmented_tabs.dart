@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/presentation/widgets/tappable.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/presentation/widgets/tappable.dart';
 
 /// A single tab/segment for [ExpandingSegmentedTabs].
 class SegmentedTabItem<T> {

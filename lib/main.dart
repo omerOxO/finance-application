@@ -6,33 +6,37 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart';
-import 'package:monekin/app/layout/page_switcher.dart';
-import 'package:monekin/app/layout/widgets/app_navigation_sidebar.dart';
-import 'package:monekin/app/layout/window_bar.dart';
-import 'package:monekin/app/onboarding/intro.page.dart';
-import 'package:monekin/core/database/services/app-data/app_data_service.dart';
-import 'package:monekin/core/database/services/user-setting/private_mode_service.dart';
-import 'package:monekin/core/database/services/user-setting/user_setting_service.dart';
-import 'package:monekin/core/database/services/user-setting/utils/get_theme_from_string.dart';
-import 'package:monekin/core/presentation/helpers/global_snackbar.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/theme.dart';
-import 'package:monekin/core/routes/content_modal_observer.dart';
-import 'package:monekin/core/routes/handle_will_pop_scope.dart';
-import 'package:monekin/core/routes/root_navigator_observer.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/app_utils.dart';
-import 'package:monekin/core/utils/keyboard_intents.dart';
-import 'package:monekin/core/utils/logger.dart';
-import 'package:monekin/core/utils/scroll_behavior_override.dart';
-import 'package:monekin/core/utils/unique_app_widgets_keys.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/layout/page_switcher.dart';
+import 'package:finapp/app/layout/widgets/app_navigation_sidebar.dart';
+import 'package:finapp/app/layout/window_bar.dart';
+import 'package:finapp/app/onboarding/intro.page.dart';
+import 'package:finapp/core/database/services/app-data/app_data_service.dart';
+import 'package:finapp/core/database/services/user-setting/private_mode_service.dart';
+import 'package:finapp/core/database/services/user-setting/user_setting_service.dart';
+import 'package:finapp/core/database/services/user-setting/utils/get_theme_from_string.dart';
+import 'package:finapp/core/presentation/helpers/global_snackbar.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/theme.dart';
+import 'package:finapp/core/routes/content_modal_observer.dart';
+import 'package:finapp/core/routes/handle_will_pop_scope.dart';
+import 'package:finapp/core/routes/root_navigator_observer.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/app_utils.dart';
+import 'package:finapp/core/utils/keyboard_intents.dart';
+import 'package:finapp/core/utils/logger.dart';
+import 'package:finapp/core/utils/scroll_behavior_override.dart';
+import 'package:finapp/core/utils/unique_app_widgets_keys.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  await UserSettingService.instance.initializeGlobalStateMap();
-  await AppDataService.instance.initializeGlobalStateMap();
+  try {
+    await UserSettingService.instance.initializeGlobalStateMap();
+    await AppDataService.instance.initializeGlobalStateMap();
+  } catch (e, stack) {
+    Logger.printDebug('Error during global state initialization: $e\n$stack');
+  }
 
   PrivateModeService.instance.setPrivateMode(
     appStateSettings[SettingKey.privateModeAtLaunch] == '1',
@@ -95,12 +99,12 @@ class _InitializeAppState extends State<InitializeApp> {
   @override
   Widget build(BuildContext context) {
     // ignore: prefer_const_constructors
-    return MonekinAppEntryPoint(key: const ValueKey('App Entry Point'));
+    return FinanceAppEntryPoint(key: const ValueKey('App Entry Point'));
   }
 }
 
-class MonekinAppEntryPoint extends StatelessWidget {
-  const MonekinAppEntryPoint({super.key});
+class FinanceAppEntryPoint extends StatelessWidget {
+  const FinanceAppEntryPoint({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -108,11 +112,17 @@ class MonekinAppEntryPoint extends StatelessWidget {
 
     _setAppLanguage();
 
+    final amoledMode = appStateSettings[SettingKey.amoledMode] == '1';
+    final accentColor = appStateSettings[SettingKey.accentColor] ?? 'auto';
+    final themeMode = getThemeFromString(
+      appStateSettings[SettingKey.themeMode],
+    );
+
     return TranslationProvider(
       child: MaterialAppContainer(
-        amoledMode: appStateSettings[SettingKey.amoledMode]! == '1',
-        accentColor: appStateSettings[SettingKey.accentColor]!,
-        themeMode: getThemeFromString(appStateSettings[SettingKey.themeMode]!),
+        amoledMode: amoledMode,
+        accentColor: accentColor,
+        themeMode: themeMode,
       ),
     );
   }
@@ -215,7 +225,7 @@ class MaterialAppContainer extends StatelessWidget {
     return DynamicColorBuilder(
       builder: (ColorScheme? lightDynamic, ColorScheme? darkDynamic) {
         return MaterialApp(
-          title: 'Monekin',
+          title: 'Finance App',
           debugShowCheckedModeBanner: false,
           color: Theme.of(context).colorScheme.primary,
           shortcuts: {...WidgetsApp.defaultShortcuts, ...appShortcuts},

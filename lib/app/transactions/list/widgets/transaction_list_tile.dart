@@ -1,26 +1,26 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:monekin/app/transactions/details/transaction_details.page.dart';
-import 'package:monekin/app/transactions/form/transaction_form.page.dart';
-import 'package:monekin/core/database/services/user-setting/enum/transaction-swipe-actions.enum.dart';
-import 'package:monekin/core/database/services/user-setting/user_setting_service.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/extensions/string.extension.dart';
-import 'package:monekin/core/models/date-utils/periodicity.dart';
-import 'package:monekin/core/models/supported-icon/icon_displayer.dart';
-import 'package:monekin/core/models/transaction/next_pay_status.enum.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/models/transaction/transaction_status.enum.dart';
-import 'package:monekin/core/presentation/animations/animated_expanded.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/theme.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/services/view-actions/transaction_view_actions_service.dart';
-import 'package:monekin/core/utils/constants.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/transactions/details/transaction_details.page.dart';
+import 'package:finapp/app/transactions/form/transaction_form.page.dart';
+import 'package:finapp/core/database/services/user-setting/enum/transaction-swipe-actions.enum.dart';
+import 'package:finapp/core/database/services/user-setting/user_setting_service.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/extensions/string.extension.dart';
+import 'package:finapp/core/models/date-utils/periodicity.dart';
+import 'package:finapp/core/models/supported-icon/icon_displayer.dart';
+import 'package:finapp/core/models/transaction/next_pay_status.enum.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/models/transaction/transaction_status.enum.dart';
+import 'package:finapp/core/presentation/animations/animated_expanded.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/theme.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/services/view-actions/transaction_view_actions_service.dart';
+import 'package:finapp/core/utils/constants.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 import '../../../../core/presentation/app_colors.dart';
 
@@ -753,7 +753,7 @@ Future<bool> executeTransactionSwipeAction(
         newTrStatus,
       );
 
-      MonekinSnackbar.success(SnackbarParams(t.transaction.edit_success));
+      FinAppSnackbar.success(SnackbarParams(t.transaction.edit_success));
       break;
   }
 

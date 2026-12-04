@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:monekin/app/transactions/form/dialogs/amount_selector.dart';
-import 'package:monekin/app/transactions/form/state/transaction_form_controller.dart';
-import 'package:monekin/app/transactions/form/widgets/transaction_form_dual_leg_amount_section.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/unique_app_widgets_keys.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/transactions/form/dialogs/amount_selector.dart';
+import 'package:finapp/app/transactions/form/state/transaction_form_controller.dart';
+import 'package:finapp/app/transactions/form/widgets/transaction_form_dual_leg_amount_section.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/unique_app_widgets_keys.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:provider/provider.dart';
 
 void main() {

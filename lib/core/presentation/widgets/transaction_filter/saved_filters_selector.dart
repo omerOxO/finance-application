@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/categories/selectors/draggableScrollableKeyboardAware.mixin.dart';
-import 'package:monekin/core/database/services/filters/saved_filters_service.dart';
-import 'package:monekin/core/models/filters/saved_filter.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/core/presentation/widgets/no_results.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/saved_filter_form_page.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/saved_filters_list_page.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/app_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/categories/selectors/draggableScrollableKeyboardAware.mixin.dart';
+import 'package:finapp/core/database/services/filters/saved_filters_service.dart';
+import 'package:finapp/core/models/filters/saved_filter.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/core/presentation/widgets/no_results.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/saved_filter_form_page.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/saved_filters_list_page.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/app_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 Future<SavedFilter?> showSavedFiltersBottomSheetSelector(BuildContext context) {
   return showModalBottomSheet<SavedFilter>(

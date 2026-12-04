@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/presentation/responsive/responsive_row_column.dart';
-import 'package:monekin/core/presentation/theme.dart';
-import 'package:monekin/core/presentation/widgets/html_text.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/presentation/responsive/responsive_row_column.dart';
+import 'package:finapp/core/presentation/theme.dart';
+import 'package:finapp/core/presentation/widgets/html_text.dart';
 
 abstract class InlineInfoCardMode {
   const InlineInfoCardMode();

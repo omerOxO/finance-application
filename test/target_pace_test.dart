@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:monekin/core/models/date-utils/date_period.dart';
-import 'package:monekin/core/models/date-utils/date_period_state.dart';
-import 'package:monekin/core/models/mixins/financial_target_mixin.dart';
-import 'package:monekin/core/models/mixins/target_pace.dart';
+import 'package:finapp/core/models/date-utils/date_period.dart';
+import 'package:finapp/core/models/date-utils/date_period_state.dart';
+import 'package:finapp/core/models/mixins/financial_target_mixin.dart';
+import 'package:finapp/core/models/mixins/target_pace.dart';
 
 class _FakeTarget implements FinancialTarget {
   _FakeTarget(this.range, {this.initialValue = 0});

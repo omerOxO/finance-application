@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/securities/widgets/security_form_sheet.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/taxonomy/taxonomy_service.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/presentation/widgets/card_with_header.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/securities/widgets/security_form_sheet.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/taxonomy/taxonomy_service.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/presentation/widgets/card_with_header.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// Shows a security's current classification (asset class, region, sector,
 /// risk) as chips grouped by taxonomy, with an action to edit them.

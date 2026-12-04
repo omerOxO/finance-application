@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/utils/app_utils.dart';
+import 'package:finapp/core/utils/app_utils.dart';
 
 /// Full-width page content with consistent responsive gutters.
 class PageContent extends StatelessWidget {

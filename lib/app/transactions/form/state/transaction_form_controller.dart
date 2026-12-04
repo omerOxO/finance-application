@@ -4,40 +4,40 @@ import 'package:collection/collection.dart';
 import 'package:drift/drift.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:monekin/app/accounts/account_selector.dart';
-import 'package:monekin/app/accounts/details/holdings_card.dart';
-import 'package:monekin/app/categories/selectors/category_picker.dart';
-import 'package:monekin/app/tags/tags_selector.modal.dart';
-import 'package:monekin/app/transactions/form/dialogs/amount_selector.dart';
-import 'package:monekin/app/transactions/form/dialogs/evaluate_expression.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/account/account_service.dart';
-import 'package:monekin/core/database/services/account/holding_service.dart';
-import 'package:monekin/core/database/services/account/security_service.dart';
-import 'package:monekin/core/database/services/category/category_service.dart';
-import 'package:monekin/core/database/services/currency/currency_service.dart';
-import 'package:monekin/core/database/services/exchange-rate/exchange_rate_service.dart';
-import 'package:monekin/core/database/services/tags/tags_service.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/database/services/user-setting/default_transaction_values.service.dart';
-import 'package:monekin/core/database/services/user-setting/user_setting_service.dart';
-import 'package:monekin/core/database/utils/drift_utils.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/extensions/numbers.extensions.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/category/category.dart';
-import 'package:monekin/core/models/debt/debt.dart';
-import 'package:monekin/core/models/tags/tag.dart';
-import 'package:monekin/core/models/transaction/recurrency_data.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/models/transaction/transaction_form_field.enum.dart';
-import 'package:monekin/core/models/transaction/transaction_status.enum.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/animations/shake_widget.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/uuid.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/accounts/account_selector.dart';
+import 'package:finapp/app/accounts/details/holdings_card.dart';
+import 'package:finapp/app/categories/selectors/category_picker.dart';
+import 'package:finapp/app/tags/tags_selector.modal.dart';
+import 'package:finapp/app/transactions/form/dialogs/amount_selector.dart';
+import 'package:finapp/app/transactions/form/dialogs/evaluate_expression.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/account/account_service.dart';
+import 'package:finapp/core/database/services/account/holding_service.dart';
+import 'package:finapp/core/database/services/account/security_service.dart';
+import 'package:finapp/core/database/services/category/category_service.dart';
+import 'package:finapp/core/database/services/currency/currency_service.dart';
+import 'package:finapp/core/database/services/exchange-rate/exchange_rate_service.dart';
+import 'package:finapp/core/database/services/tags/tags_service.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/database/services/user-setting/default_transaction_values.service.dart';
+import 'package:finapp/core/database/services/user-setting/user_setting_service.dart';
+import 'package:finapp/core/database/utils/drift_utils.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/extensions/numbers.extensions.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/category/category.dart';
+import 'package:finapp/core/models/debt/debt.dart';
+import 'package:finapp/core/models/tags/tag.dart';
+import 'package:finapp/core/models/transaction/recurrency_data.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/models/transaction/transaction_form_field.enum.dart';
+import 'package:finapp/core/models/transaction/transaction_status.enum.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/animations/shake_widget.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/uuid.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 class TransactionFormController extends ChangeNotifier {
   TransactionFormController({
@@ -728,14 +728,14 @@ class TransactionFormController extends ChangeNotifier {
     final t = Translations.of(context);
 
     if (transactionValue == 0) {
-      MonekinSnackbar.warning(
+      FinAppSnackbar.warning(
         SnackbarParams(t.transaction.form.validators.zero),
       );
       return;
     }
 
     if (transactionValue < 0 && transactionType.isTransfer) {
-      MonekinSnackbar.warning(
+      FinAppSnackbar.warning(
         SnackbarParams(t.transaction.form.validators.negative_transfer),
       );
       return;
@@ -746,7 +746,7 @@ class TransactionFormController extends ChangeNotifier {
         : fromAccount;
     if (accountForDateCheck != null &&
         accountForDateCheck.date.compareTo(date) > 0) {
-      MonekinSnackbar.warning(
+      FinAppSnackbar.warning(
         SnackbarParams(
           t.transaction.form.validators.date_after_account_creation,
         ),
@@ -860,7 +860,7 @@ class TransactionFormController extends ChangeNotifier {
 
             RouteUtils.popRoute();
 
-            MonekinSnackbar.success(
+            FinAppSnackbar.success(
               SnackbarParams(
                 isEditMode
                     ? t.transaction.edit_success
@@ -869,11 +869,11 @@ class TransactionFormController extends ChangeNotifier {
             );
           } catch (error) {
             if (context.mounted) RouteUtils.popRoute();
-            MonekinSnackbar.error(SnackbarParams.fromError(error));
+            FinAppSnackbar.error(SnackbarParams.fromError(error));
           }
         })
         .catchError((error) {
-          MonekinSnackbar.error(SnackbarParams.fromError(error));
+          FinAppSnackbar.error(SnackbarParams.fromError(error));
         });
   }
 
@@ -888,7 +888,7 @@ class TransactionFormController extends ChangeNotifier {
     }
 
     if (account == null) {
-      MonekinSnackbar.error(
+      FinAppSnackbar.error(
         SnackbarParams.fromError(t.general.validations.form_error),
       );
       return;
@@ -899,14 +899,14 @@ class TransactionFormController extends ChangeNotifier {
     final cash = securityTradeCashAmount;
 
     if (qty <= 0 || price <= 0 || cash <= 0) {
-      MonekinSnackbar.warning(
+      FinAppSnackbar.warning(
         SnackbarParams(t.transaction.form.validators.zero),
       );
       return;
     }
 
     if (account.date.compareTo(date) > 0) {
-      MonekinSnackbar.warning(
+      FinAppSnackbar.warning(
         SnackbarParams(
           t.transaction.form.validators.date_after_account_creation,
         ),
@@ -919,7 +919,7 @@ class TransactionFormController extends ChangeNotifier {
 
     final available = securityTradeAvailableUnits;
     if (!securityTradeIsBuy && available != null && qty > available + 1e-7) {
-      MonekinSnackbar.warning(
+      FinAppSnackbar.warning(
         SnackbarParams(t.assets.holdings.not_enough_units),
       );
       return;
@@ -974,13 +974,13 @@ class TransactionFormController extends ChangeNotifier {
       );
 
       RouteUtils.popRoute();
-      MonekinSnackbar.success(
+      FinAppSnackbar.success(
         SnackbarParams(
           isEditMode ? t.transaction.edit_success : t.transaction.new_success,
         ),
       );
     } catch (error) {
-      MonekinSnackbar.error(SnackbarParams.fromError(error));
+      FinAppSnackbar.error(SnackbarParams.fromError(error));
     }
   }
 
@@ -1316,7 +1316,7 @@ class TransactionFormController extends ChangeNotifier {
         if (!_disposed) notifyListeners();
       }
     } else {
-      MonekinSnackbar.error(
+      FinAppSnackbar.error(
         SnackbarParams(Translations.of(context).general.validations.form_error),
       );
     }

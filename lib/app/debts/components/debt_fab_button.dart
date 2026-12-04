@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_expandable_fab/flutter_expandable_fab.dart';
-import 'package:monekin/app/debts/debt_form_page.dart';
-import 'package:monekin/core/models/debt/debt_direction.enum.dart';
-import 'package:monekin/core/routes/route_utils.dart';
+import 'package:finapp/app/debts/debt_form_page.dart';
+import 'package:finapp/core/models/debt/debt_direction.enum.dart';
+import 'package:finapp/core/routes/route_utils.dart';
 
 class DebtFabButton extends StatefulWidget {
   const DebtFabButton({super.key});

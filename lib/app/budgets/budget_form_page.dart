@@ -1,29 +1,29 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:monekin/app/accounts/account_selector.dart';
-import 'package:monekin/app/categories/selectors/category_multi_selector.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/account/account_service.dart';
-import 'package:monekin/core/database/services/budget/budget_service.dart';
-import 'package:monekin/core/database/services/category/category_service.dart';
-import 'package:monekin/core/database/services/currency/currency_service.dart';
-import 'package:monekin/core/extensions/lists.extensions.dart';
-import 'package:monekin/core/models/budget/budget.dart';
-import 'package:monekin/core/models/category/category.dart';
-import 'package:monekin/core/models/date-utils/periodicity.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/widgets/form_fields/date_field.dart';
-import 'package:monekin/core/presentation/widgets/form_fields/date_form_field.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/text_field_utils.dart';
-import 'package:monekin/core/utils/uuid.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/accounts/account_selector.dart';
+import 'package:finapp/app/categories/selectors/category_multi_selector.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/account/account_service.dart';
+import 'package:finapp/core/database/services/budget/budget_service.dart';
+import 'package:finapp/core/database/services/category/category_service.dart';
+import 'package:finapp/core/database/services/currency/currency_service.dart';
+import 'package:finapp/core/extensions/lists.extensions.dart';
+import 'package:finapp/core/models/budget/budget.dart';
+import 'package:finapp/core/models/category/category.dart';
+import 'package:finapp/core/models/date-utils/periodicity.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/widgets/form_fields/date_field.dart';
+import 'package:finapp/core/presentation/widgets/form_fields/date_form_field.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/text_field_utils.dart';
+import 'package:finapp/core/utils/uuid.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 import '../../core/models/account/account.dart';
 import '../../core/presentation/widgets/count_indicator.dart';
 import '../../core/presentation/widgets/form_fields/list_tile_field.dart';
-import 'package:monekin/core/presentation/styles/button_styles.dart';
+import 'package:finapp/core/presentation/styles/button_styles.dart';
 
 import '../../core/presentation/widgets/persistent_footer_button.dart';
 
@@ -60,14 +60,14 @@ class _BudgetFormPageState extends State<BudgetFormPage> {
     final t = Translations.of(context);
 
     if (valueToNumber! < 0) {
-      MonekinSnackbar.warning(SnackbarParams(t.budgets.form.negative_warn));
+      FinAppSnackbar.warning(SnackbarParams(t.budgets.form.negative_warn));
       return;
     }
 
     onSuccess() {
       RouteUtils.popRoute();
 
-      MonekinSnackbar.success(
+      FinAppSnackbar.success(
         SnackbarParams(
           isEditMode
               ? t.budgets.form.edit_success
@@ -99,7 +99,7 @@ class _BudgetFormPageState extends State<BudgetFormPage> {
             onSuccess();
           })
           .catchError((error) {
-            MonekinSnackbar.error(SnackbarParams.fromError(error));
+            FinAppSnackbar.error(SnackbarParams.fromError(error));
           });
     } else {
       BudgetServive.instance
@@ -108,7 +108,7 @@ class _BudgetFormPageState extends State<BudgetFormPage> {
             onSuccess();
           })
           .catchError((error) {
-            MonekinSnackbar.error(SnackbarParams.fromError(error));
+            FinAppSnackbar.error(SnackbarParams.fromError(error));
           });
     }
   }

@@ -1,8 +1,8 @@
 import 'package:drift/drift.dart';
 import 'package:flutter/foundation.dart' show visibleForTesting;
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/utils/converters/date_converters.dart';
-import 'package:monekin/core/utils/uuid.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/utils/converters/date_converters.dart';
+import 'package:finapp/core/utils/uuid.dart';
 
 /// CRUD and manual price updates for [securities] (shared financial instruments).
 class SecurityService {

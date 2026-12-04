@@ -1,7 +1,7 @@
 import 'dart:math';
 
-import 'package:monekin/core/extensions/date.extensions.dart';
-import 'package:monekin/core/models/mixins/financial_target_mixin.dart';
+import 'package:finapp/core/extensions/date.extensions.dart';
+import 'package:finapp/core/models/mixins/financial_target_mixin.dart';
 
 /// Linear pace figures of an active target with a closed date range. Days are
 /// counted as whole calendar days, with today counted as elapsed.

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/database/services/user-setting/enum/transaction-swipe-actions.enum.dart';
-import 'package:monekin/core/presentation/widgets/dynamic_selector_modal.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/database/services/user-setting/enum/transaction-swipe-actions.enum.dart';
+import 'package:finapp/core/presentation/widgets/dynamic_selector_modal.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 Future<ModalResult<TransactionSwipeAction?>?>
 showTransactionSwipeActionSelector(

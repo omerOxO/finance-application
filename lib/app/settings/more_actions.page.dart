@@ -1,23 +1,23 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/assets/assets_list_page.dart';
-import 'package:monekin/app/budgets/budgets_page.dart';
-import 'package:monekin/app/currencies/currency_manager.dart';
-import 'package:monekin/app/debts/debts_page.dart';
-import 'package:monekin/app/goals/goals_page.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/securities/securities_list_page.dart';
-import 'package:monekin/app/settings/about.page.dart';
-import 'package:monekin/app/settings/help_us_page.dart';
-import 'package:monekin/app/settings/settings_page.dart';
-import 'package:monekin/app/settings/widgets/setting_card_item.dart';
-import 'package:monekin/app/stats/stats_page.dart';
-import 'package:monekin/app/transactions/list/recurrent_transactions_page.dart';
-import 'package:monekin/core/models/debt/debt.dart';
-import 'package:monekin/core/models/goal/goal.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/routes/destinations.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/assets/assets_list_page.dart';
+import 'package:finapp/app/budgets/budgets_page.dart';
+import 'package:finapp/app/currencies/currency_manager.dart';
+import 'package:finapp/app/debts/debts_page.dart';
+import 'package:finapp/app/goals/goals_page.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/securities/securities_list_page.dart';
+import 'package:finapp/app/settings/about.page.dart';
+import 'package:finapp/app/settings/help_us_page.dart';
+import 'package:finapp/app/settings/settings_page.dart';
+import 'package:finapp/app/settings/widgets/setting_card_item.dart';
+import 'package:finapp/app/stats/stats_page.dart';
+import 'package:finapp/app/transactions/list/recurrent_transactions_page.dart';
+import 'package:finapp/core/models/debt/debt.dart';
+import 'package:finapp/core/models/goal/goal.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/routes/destinations.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// "More Actions" Page that contains links to various other pages. Usually at last place in the main navbar
 class MoreActionsPage extends StatefulWidget {

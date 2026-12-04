@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/budgets/budget_form_page.dart';
-import 'package:monekin/app/layout/page_context.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/core/database/services/budget/budget_service.dart';
-import 'package:monekin/core/presentation/styles/button_styles.dart';
-import 'package:monekin/core/presentation/widgets/expanding_segmented_tabs.dart';
-import 'package:monekin/core/presentation/widgets/targets/target_list_with_empty_indicator.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/app_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/budgets/budget_form_page.dart';
+import 'package:finapp/app/layout/page_context.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/core/database/services/budget/budget_service.dart';
+import 'package:finapp/core/presentation/styles/button_styles.dart';
+import 'package:finapp/core/presentation/widgets/expanding_segmented_tabs.dart';
+import 'package:finapp/core/presentation/widgets/targets/target_list_with_empty_indicator.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/app_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 class BudgetsPage extends StatefulWidget {
   const BudgetsPage({super.key});

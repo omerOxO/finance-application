@@ -1,9 +1,8 @@
-import 'dart:io';
-
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:monekin/core/extensions/string.extension.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/widgets/tappable.dart';
+import 'package:finapp/core/extensions/string.extension.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/widgets/tappable.dart';
 
 class TappableTextEntry extends StatelessWidget {
   const TappableTextEntry({
@@ -92,7 +91,8 @@ class TappableTextEntry extends StatelessWidget {
             onTap: disabled == true ? null : onTap,
             bgColor: Colors.transparent,
             borderRadius: BorderRadius.circular(
-              textStyle.fontSize! * (Platform.isIOS ? 0.25 : 0.5),
+              textStyle.fontSize! *
+                  (defaultTargetPlatform == TargetPlatform.iOS ? 0.25 : 0.5),
             ),
             child: Padding(
               padding: padding,

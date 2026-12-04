@@ -1,11 +1,11 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
-import 'package:monekin/core/presentation/helpers/global_snackbar.dart';
-import 'package:monekin/core/presentation/theme.dart';
-import 'package:monekin/core/utils/app_utils.dart';
-import 'package:monekin/core/utils/logger.dart';
-import 'package:monekin/core/utils/unique_app_widgets_keys.dart';
+import 'package:finapp/core/presentation/helpers/global_snackbar.dart';
+import 'package:finapp/core/presentation/theme.dart';
+import 'package:finapp/core/utils/app_utils.dart';
+import 'package:finapp/core/utils/logger.dart';
+import 'package:finapp/core/utils/unique_app_widgets_keys.dart';
 
 class SnackbarParams {
   /// The amount of time the snack bar should be displayed.
@@ -14,7 +14,7 @@ class SnackbarParams {
   final Duration duration;
   final String title;
   final String? message;
-  final List<MonekinSnackbarAction>? actions;
+  final List<FinAppSnackbarAction>? actions;
 
   /// Whether to clear all previous snackbars before showing the new one.
   ///
@@ -24,7 +24,7 @@ class SnackbarParams {
   /// Whether to show the snackbar at the top of the screen using global snackbar
   /// or at the bottom using ScaffoldMessenger.
   ///
-  /// If null, uses the default defined in [MonekinSnackbar.showAtTopDefault].
+  /// If null, uses the default defined in [FinAppSnackbar.showAtTopDefault].
   final bool? showAtTop;
 
   SnackbarParams(
@@ -54,7 +54,7 @@ class SnackbarParams {
 }
 
 /// Hosts an isolated [ScaffoldMessenger] for a subtree that is presented on top
-/// of the page (a side drawer), and makes [MonekinSnackbar] target it while it
+/// of the page (a side drawer), and makes [FinAppSnackbar] target it while it
 /// is on screen.
 ///
 /// A [ScaffoldMessenger] lays its snackbars out in **every** [Scaffold]
@@ -110,7 +110,7 @@ class _SnackbarScopeState extends State<SnackbarScope> {
   }
 }
 
-abstract class MonekinSnackbar {
+abstract class FinAppSnackbar {
   /// Whether to show snackbars at the top of the screen using global snackbar
   /// or at the bottom using ScaffoldMessenger.
   static bool get showAtTopDefault => false;
@@ -154,7 +154,7 @@ abstract class MonekinSnackbar {
     required Color textColor,
     required IconData iconData,
   }) {
-    final showAtTop = options.showAtTop ?? MonekinSnackbar.showAtTopDefault;
+    final showAtTop = options.showAtTop ?? FinAppSnackbar.showAtTopDefault;
 
     if (showAtTop) {
       _getScaffoldMessenger(options);
@@ -203,7 +203,7 @@ abstract class MonekinSnackbar {
               )
             : null,
         duration: options.duration,
-        content: MonekinSnackbarContent(
+        content: FinAppSnackbarContent(
           title: options.title,
           message: options.message,
           color: textColor,
@@ -215,7 +215,7 @@ abstract class MonekinSnackbar {
   }
 
   static success(SnackbarParams options) {
-    return MonekinSnackbar.openSnackbar(
+    return FinAppSnackbar.openSnackbar(
       options: options,
       bgColor: Colors.green[50]!,
       textColor: Colors.green,
@@ -226,7 +226,7 @@ abstract class MonekinSnackbar {
   static error(SnackbarParams options) {
     final context = _context!;
 
-    return MonekinSnackbar.openSnackbar(
+    return FinAppSnackbar.openSnackbar(
       options: options,
       bgColor: isAppInLightBrightness(context)
           ? Theme.of(context).colorScheme.errorContainer
@@ -239,7 +239,7 @@ abstract class MonekinSnackbar {
   }
 
   static warning(SnackbarParams options) {
-    return MonekinSnackbar.openSnackbar(
+    return FinAppSnackbar.openSnackbar(
       options: options,
       bgColor: Colors.amber[50]!,
       textColor: Colors.amber,
@@ -248,7 +248,7 @@ abstract class MonekinSnackbar {
   }
 
   static info(SnackbarParams options) {
-    return MonekinSnackbar.openSnackbar(
+    return FinAppSnackbar.openSnackbar(
       options: options,
       bgColor: Colors.blue[50]!,
       textColor: Colors.blue,
@@ -257,15 +257,15 @@ abstract class MonekinSnackbar {
   }
 }
 
-class MonekinSnackbarAction {
+class FinAppSnackbarAction {
   final String label;
   final VoidCallback? onPressed;
 
-  MonekinSnackbarAction({required this.label, required this.onPressed});
+  FinAppSnackbarAction({required this.label, required this.onPressed});
 }
 
-class MonekinSnackbarContent extends StatelessWidget {
-  const MonekinSnackbarContent({
+class FinAppSnackbarContent extends StatelessWidget {
+  const FinAppSnackbarContent({
     super.key,
     required this.title,
     required this.color,
@@ -285,7 +285,7 @@ class MonekinSnackbarContent extends StatelessWidget {
   /// `optional` color of the SnackBar/MaterialBanner body
   final IconData? icon;
 
-  final List<MonekinSnackbarAction>? actions;
+  final List<FinAppSnackbarAction>? actions;
 
   @override
   Widget build(BuildContext context) {

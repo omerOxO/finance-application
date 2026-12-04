@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:monekin/core/models/currency/currency.dart';
-import 'package:monekin/core/models/date-utils/date_period.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/widgets/evolution_charts/evolution_card.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/models/currency/currency.dart';
+import 'package:finapp/core/models/date-utils/date_period.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/widgets/evolution_charts/evolution_card.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 void main() {
   testWidgets('keeps value header stable across chip breakpoint changes', (

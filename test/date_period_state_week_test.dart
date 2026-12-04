@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:monekin/core/models/date-utils/date_period.dart';
-import 'package:monekin/core/models/date-utils/date_period_state.dart';
-import 'package:monekin/core/models/date-utils/periodicity.dart';
+import 'package:finapp/core/models/date-utils/date_period.dart';
+import 'package:finapp/core/models/date-utils/date_period_state.dart';
+import 'package:finapp/core/models/date-utils/periodicity.dart';
 
 void main() {
   group('DatePeriodState weekly cycle', () {

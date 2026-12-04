@@ -1,21 +1,21 @@
 import 'package:drift/drift.dart' as drift;
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/account/holding_service.dart';
-import 'package:monekin/core/database/services/account/security_service.dart';
-import 'package:monekin/core/database/services/exchange-rate/exchange_rate_service.dart';
-import 'package:monekin/core/database/services/tags/tags_service.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/widgets/confirm_dialog.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/list_tile_action_item.dart';
-import 'package:monekin/core/utils/uuid.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/account/holding_service.dart';
+import 'package:finapp/core/database/services/account/security_service.dart';
+import 'package:finapp/core/database/services/exchange-rate/exchange_rate_service.dart';
+import 'package:finapp/core/database/services/tags/tags_service.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/widgets/confirm_dialog.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/list_tile_action_item.dart';
+import 'package:finapp/core/utils/uuid.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 List<ListTileActionItem> getPayActions(
   BuildContext context,
@@ -183,7 +183,7 @@ Future<void> _payTransaction(
 
       await transactionService.deleteTransaction(transaction.id);
 
-      MonekinSnackbar.success(
+      FinAppSnackbar.success(
         SnackbarParams(
           '${t.transaction.new_success}. ${t.transaction.next_payments.recurrent_rule_finished}',
         ),
@@ -205,9 +205,9 @@ Future<void> _payTransaction(
         .setTransactionNextPayment(transaction);
 
     if (nextPaymentResult > 0) {
-      MonekinSnackbar.success(SnackbarParams(t.transaction.new_success));
+      FinAppSnackbar.success(SnackbarParams(t.transaction.new_success));
     }
   } else {
-    MonekinSnackbar.success(SnackbarParams(t.transaction.edit_success));
+    FinAppSnackbar.success(SnackbarParams(t.transaction.edit_success));
   }
 }

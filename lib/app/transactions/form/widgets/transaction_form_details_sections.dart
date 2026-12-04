@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/transactions/form/state/transaction_form_controller.dart';
-import 'package:monekin/app/transactions/form/widgets/debt_link_banner.dart';
-import 'package:monekin/app/transactions/form/widgets/transaction_date_selector.dart';
-import 'package:monekin/app/transactions/form/widgets/transaction_form_fields.dart';
-import 'package:monekin/app/transactions/form/widgets/transaction_selectors.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/styles/borders.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/transactions/form/state/transaction_form_controller.dart';
+import 'package:finapp/app/transactions/form/widgets/debt_link_banner.dart';
+import 'package:finapp/app/transactions/form/widgets/transaction_date_selector.dart';
+import 'package:finapp/app/transactions/form/widgets/transaction_form_fields.dart';
+import 'package:finapp/app/transactions/form/widgets/transaction_selectors.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/styles/borders.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:provider/provider.dart';
 
 /// Details / extra / tags for the transaction form (keeps [TransactionFormScaffold] thin).

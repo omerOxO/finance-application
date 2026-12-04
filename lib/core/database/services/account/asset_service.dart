@@ -1,6 +1,6 @@
 import 'package:drift/drift.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/models/asset/asset.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/models/asset/asset.dart';
 
 /// Service for asset CRUD and asset/transaction linking operations.
 class AssetService {

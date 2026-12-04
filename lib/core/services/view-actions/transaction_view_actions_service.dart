@@ -1,19 +1,19 @@
 import 'package:drift/drift.dart';
 import 'package:flutter/material.dart';
-import 'package:monekin/app/transactions/form/transaction_form.page.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/debts/debt_service.dart';
-import 'package:monekin/core/database/services/tags/tags_service.dart';
-import 'package:monekin/core/database/services/account/asset_valuation_service.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/models/transaction/transaction_status.enum.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/widgets/confirm_dialog.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/list_tile_action_item.dart';
-import 'package:monekin/core/utils/uuid.dart';
+import 'package:finapp/app/transactions/form/transaction_form.page.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/debts/debt_service.dart';
+import 'package:finapp/core/database/services/tags/tags_service.dart';
+import 'package:finapp/core/database/services/account/asset_valuation_service.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/models/transaction/transaction_status.enum.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/widgets/confirm_dialog.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/list_tile_action_item.dart';
+import 'package:finapp/core/utils/uuid.dart';
 
 import '../../../i18n/generated/translations.g.dart';
 
@@ -86,11 +86,11 @@ class TransactionViewActionService {
     if (confirmed != true) return;
     try {
       await DebtService.instance.unlinkTransactionFromDebt(transactionId);
-      MonekinSnackbar.success(
+      FinAppSnackbar.success(
         SnackbarParams(t.debts.actions.unlink_transaction.success),
       );
     } catch (e) {
-      MonekinSnackbar.error(SnackbarParams.fromError(e));
+      FinAppSnackbar.error(SnackbarParams.fromError(e));
     }
   }
 
@@ -123,7 +123,7 @@ class TransactionViewActionService {
           .deleteTransaction(transactionId)
           .then((value) {
             if (value == 0) {
-              MonekinSnackbar.error(
+              FinAppSnackbar.error(
                 SnackbarParams('Error removing the transaction'),
               );
 
@@ -134,12 +134,12 @@ class TransactionViewActionService {
               RouteUtils.popRoute();
             }
 
-            MonekinSnackbar.success(
+            FinAppSnackbar.success(
               SnackbarParams(t.transaction.delete_success),
             );
           })
           .catchError((err) {
-            MonekinSnackbar.error(SnackbarParams.fromError(err));
+            FinAppSnackbar.error(SnackbarParams.fromError(err));
           });
     });
   }
@@ -164,11 +164,11 @@ class TransactionViewActionService {
       try {
         await _duplicateTransaction(transaction, newTrId);
 
-        MonekinSnackbar.success(
+        FinAppSnackbar.success(
           SnackbarParams(t.transaction.duplicate_success),
         );
       } catch (error) {
-        MonekinSnackbar.error(SnackbarParams.fromError(error));
+        FinAppSnackbar.error(SnackbarParams.fromError(error));
       }
     });
   }

@@ -1,25 +1,25 @@
 import 'package:drift/drift.dart' as drift;
 import 'package:flutter/material.dart';
-import 'package:monekin/app/categories/form/category_form_functions.dart';
-import 'package:monekin/app/categories/form/icon_and_color_selector.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/category/category_service.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/extensions/lists.extensions.dart';
-import 'package:monekin/core/models/category/category.dart';
-import 'package:monekin/core/models/supported-icon/icon_displayer.dart';
-import 'package:monekin/core/models/supported-icon/supported_icon.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/widgets/color_picker/color_picker.dart';
-import 'package:monekin/core/presentation/widgets/icon_selector_modal.dart';
-import 'package:monekin/core/presentation/styles/button_styles.dart';
-import 'package:monekin/core/presentation/widgets/persistent_footer_button.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/constants.dart';
-import 'package:monekin/core/utils/text_field_utils.dart';
-import 'package:monekin/core/utils/uuid.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/categories/form/category_form_functions.dart';
+import 'package:finapp/app/categories/form/icon_and_color_selector.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/category/category_service.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/extensions/lists.extensions.dart';
+import 'package:finapp/core/models/category/category.dart';
+import 'package:finapp/core/models/supported-icon/icon_displayer.dart';
+import 'package:finapp/core/models/supported-icon/supported_icon.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/widgets/color_picker/color_picker.dart';
+import 'package:finapp/core/presentation/widgets/icon_selector_modal.dart';
+import 'package:finapp/core/presentation/styles/button_styles.dart';
+import 'package:finapp/core/presentation/widgets/persistent_footer_button.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/constants.dart';
+import 'package:finapp/core/utils/text_field_utils.dart';
+import 'package:finapp/core/utils/uuid.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 class CategoryFormPage extends StatefulWidget {
   const CategoryFormPage({super.key, this.categoryUUID});
@@ -89,10 +89,10 @@ class _CategoryFormPageState extends State<CategoryFormPage> {
       await CategoryService.instance
           .updateCategory(categoryToEdit!)
           .then((value) {
-            MonekinSnackbar.success(SnackbarParams(t.categories.edit_success));
+            FinAppSnackbar.success(SnackbarParams(t.categories.edit_success));
           })
           .catchError((error) {
-            MonekinSnackbar.error(SnackbarParams.fromError(error));
+            FinAppSnackbar.error(SnackbarParams.fromError(error));
           });
     } else {
       final db = AppDB.instance;
@@ -102,7 +102,7 @@ class _CategoryFormPageState extends State<CategoryFormPage> {
         ..where((tbl) => tbl.name.isValue(_nameController.text));
 
       if (await query.watchSingleOrNull().first != null) {
-        MonekinSnackbar.error(SnackbarParams(t.categories.already_exists));
+        FinAppSnackbar.error(SnackbarParams(t.categories.already_exists));
         return;
       }
 
@@ -120,12 +120,12 @@ class _CategoryFormPageState extends State<CategoryFormPage> {
           .then((value) {
             if (mounted) RouteUtils.popRoute();
 
-            MonekinSnackbar.success(
+            FinAppSnackbar.success(
               SnackbarParams(t.categories.create_success),
             );
           })
           .catchError((error) {
-            MonekinSnackbar.error(SnackbarParams.fromError(error));
+            FinAppSnackbar.error(SnackbarParams.fromError(error));
           });
     }
   }

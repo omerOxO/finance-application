@@ -1,24 +1,24 @@
 import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/settings/pages/default_form_transacation_values.page.dart';
-import 'package:monekin/app/settings/pages/general_settings.page.dart';
-import 'package:monekin/app/settings/widgets/monekin_tile_switch.dart';
-import 'package:monekin/app/settings/widgets/settings_list_utils.dart';
-import 'package:monekin/app/settings/widgets/transaction_swipe_action_selector.dart';
-import 'package:monekin/app/transactions/list/widgets/transaction_list_tile.dart';
-import 'package:monekin/core/database/services/account/account_service.dart';
-import 'package:monekin/core/database/services/category/category_service.dart';
-import 'package:monekin/core/database/services/user-setting/enum/transaction-swipe-actions.enum.dart';
-import 'package:monekin/core/database/services/user-setting/user_setting_service.dart';
-import 'package:monekin/core/extensions/padding.extension.dart';
-import 'package:monekin/core/models/tags/tag.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/widgets/dynamic_selector_modal.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/settings/pages/default_form_transacation_values.page.dart';
+import 'package:finapp/app/settings/pages/general_settings.page.dart';
+import 'package:finapp/app/settings/widgets/finapp_tile_switch.dart';
+import 'package:finapp/app/settings/widgets/settings_list_utils.dart';
+import 'package:finapp/app/settings/widgets/transaction_swipe_action_selector.dart';
+import 'package:finapp/app/transactions/list/widgets/transaction_list_tile.dart';
+import 'package:finapp/core/database/services/account/account_service.dart';
+import 'package:finapp/core/database/services/category/category_service.dart';
+import 'package:finapp/core/database/services/user-setting/enum/transaction-swipe-actions.enum.dart';
+import 'package:finapp/core/database/services/user-setting/user_setting_service.dart';
+import 'package:finapp/core/extensions/padding.extension.dart';
+import 'package:finapp/core/models/tags/tag.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/widgets/dynamic_selector_modal.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:rxdart/rxdart.dart';
 
 class TransactionsSettingsPage extends StatelessWidget {
@@ -121,7 +121,7 @@ class TransactionsSettingsPage extends StatelessWidget {
                               ),
 
                               const SizedBox(height: 16),
-                              MonekinTileSwitch(
+                              FinAppTileSwitch(
                                 title: t.settings.transactions.style.show_tags,
                                 initialValue:
                                     appStateSettings[SettingKey
@@ -137,7 +137,7 @@ class TransactionsSettingsPage extends StatelessWidget {
                                   );
                                 },
                               ),
-                              MonekinTileSwitch(
+                              FinAppTileSwitch(
                                 title: t.settings.transactions.style.show_time,
                                 initialValue:
                                     appStateSettings[SettingKey

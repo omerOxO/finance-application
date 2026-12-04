@@ -2,15 +2,15 @@ import 'dart:math';
 
 import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
-import 'package:monekin/app/stats/utils/common_axis_titles.dart';
-import 'package:monekin/app/stats/widgets/period_value_header.dart';
-import 'package:monekin/core/database/services/currency/currency_service.dart';
-import 'package:monekin/core/database/services/net_worth/net_worth_service.dart';
-import 'package:monekin/core/models/currency/currency.dart';
-import 'package:monekin/core/models/date-utils/date_period_state.dart';
-import 'package:monekin/core/presentation/widgets/evolution_charts/monetary_evolution_chart_shared.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/stats/utils/common_axis_titles.dart';
+import 'package:finapp/app/stats/widgets/period_value_header.dart';
+import 'package:finapp/core/database/services/currency/currency_service.dart';
+import 'package:finapp/core/database/services/net_worth/net_worth_service.dart';
+import 'package:finapp/core/models/currency/currency.dart';
+import 'package:finapp/core/models/date-utils/date_period_state.dart';
+import 'package:finapp/core/presentation/widgets/evolution_charts/monetary_evolution_chart_shared.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 class NetWorthEvolutionCard extends StatelessWidget {
   const NetWorthEvolutionCard({

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/presentation/responsive/responsive_row_column.dart';
+import 'package:finapp/core/presentation/responsive/responsive_row_column.dart';
 
 /// Lays out [first] and [second] side-by-side (each flexed) when the available
 /// width is at least [breakpoint]; otherwise stacks them vertically.

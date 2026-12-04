@@ -3,12 +3,12 @@ import 'dart:ui';
 import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:monekin/app/stats/utils/common_axis_titles.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/extensions/date.extensions.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/widgets/evolution_charts/monetary_evolution_chart_shared.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
+import 'package:finapp/app/stats/utils/common_axis_titles.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/extensions/date.extensions.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/widgets/evolution_charts/monetary_evolution_chart_shared.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
 
 /// A generic time-series line chart that displays data points over time
 /// with an optional gradient fill, hover interaction, and an

@@ -1,27 +1,27 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:monekin/app/accounts/widgets/balance_currency_form_field.dart';
-import 'package:monekin/app/securities/widgets/security_avatar.dart';
-import 'package:monekin/app/securities/widgets/taxonomy_category_picker.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/account/security_service.dart';
-import 'package:monekin/core/database/services/currency/currency_service.dart';
-import 'package:monekin/core/database/services/taxonomy/taxonomy_service.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/models/asset/security_type.enum.dart';
-import 'package:monekin/core/models/currency/currency.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/styles/button_styles.dart';
-import 'package:monekin/core/presentation/widgets/expanding_segmented_tabs.dart';
-import 'package:monekin/core/presentation/widgets/persistent_footer_button.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/services/market_data/market_data_provider.dart';
-import 'package:monekin/core/services/market_data/market_data_service.dart';
-import 'package:monekin/core/utils/text_field_utils.dart';
-import 'package:monekin/core/utils/uuid.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/accounts/widgets/balance_currency_form_field.dart';
+import 'package:finapp/app/securities/widgets/security_avatar.dart';
+import 'package:finapp/app/securities/widgets/taxonomy_category_picker.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/account/security_service.dart';
+import 'package:finapp/core/database/services/currency/currency_service.dart';
+import 'package:finapp/core/database/services/taxonomy/taxonomy_service.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/models/asset/security_type.enum.dart';
+import 'package:finapp/core/models/currency/currency.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/styles/button_styles.dart';
+import 'package:finapp/core/presentation/widgets/expanding_segmented_tabs.dart';
+import 'package:finapp/core/presentation/widgets/persistent_footer_button.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/services/market_data/market_data_provider.dart';
+import 'package:finapp/core/services/market_data/market_data_service.dart';
+import 'package:finapp/core/utils/text_field_utils.dart';
+import 'package:finapp/core/utils/uuid.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// Opens the unified security editor (general details + classification) as a
 /// full page. Returns the created/updated [SecurityInDB], or `null` when
@@ -340,7 +340,7 @@ class _SecurityFormPageState extends State<_SecurityFormPage> {
     }
 
     if (_currency == null) {
-      MonekinSnackbar.error(
+      FinAppSnackbar.error(
         SnackbarParams.fromError(t.assets.form.select_currency),
       );
       return;
@@ -354,7 +354,7 @@ class _SecurityFormPageState extends State<_SecurityFormPage> {
         final total = state.rows.fold<double>(0, (s, r) => s + r.weightPercent);
         if (total > 100.0001) {
           setState(() => _tab = _FormTab.classification);
-          MonekinSnackbar.error(
+          FinAppSnackbar.error(
             SnackbarParams(
               t.assets.securities.classification.weight_over_100(
                 taxonomy: state.taxonomy.name,

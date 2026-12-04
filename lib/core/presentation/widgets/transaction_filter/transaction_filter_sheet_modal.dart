@@ -1,21 +1,21 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/filters/saved_filters_service.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/widgets/bottomSheetFooter.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/core/presentation/widgets/scrollable_with_bottom_gradient.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/saved_filters_selector.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_form.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/app_utils.dart';
-import 'package:monekin/core/utils/list_tile_action_item.dart';
-import 'package:monekin/core/utils/uuid.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/filters/saved_filters_service.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/widgets/bottomSheetFooter.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/core/presentation/widgets/scrollable_with_bottom_gradient.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/saved_filters_selector.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_form.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/app_utils.dart';
+import 'package:finapp/core/utils/list_tile_action_item.dart';
+import 'package:finapp/core/utils/uuid.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 Future<TransactionFilterSet?> openFilterSheetModal(
   BuildContext context,
@@ -122,7 +122,7 @@ class _FilterSheetModalState extends State<FilterSheetModal> {
                 });
 
                 if (context.mounted) {
-                  MonekinSnackbar.success(
+                  FinAppSnackbar.success(
                     SnackbarParams(
                       t.transaction.filters.saved.save_success,
                       showAtTop: true,
@@ -131,7 +131,7 @@ class _FilterSheetModalState extends State<FilterSheetModal> {
                 }
               } catch (e) {
                 if (context.mounted) {
-                  MonekinSnackbar.error(SnackbarParams.fromError(e));
+                  FinAppSnackbar.error(SnackbarParams.fromError(e));
                 }
               }
             },

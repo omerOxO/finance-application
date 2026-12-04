@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:monekin/core/database/services/account/account_service.dart';
+import 'package:finapp/core/database/services/account/account_service.dart';
 import 'package:sqlite3/sqlite3.dart';
 
 /// Mirrors [splitSQLStatements] in `app_db.dart`: the app splits a migration

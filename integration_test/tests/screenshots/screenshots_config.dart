@@ -1,8 +1,8 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/painting.dart';
-import 'package:monekin/core/database/services/user-setting/enum/app-fonts.enum.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
+import 'package:finapp/core/database/services/user-setting/enum/app-fonts.enum.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
 
 /// Names of the generated images. The number sets the order in the stores.
 enum ScreenshotName {
@@ -52,7 +52,7 @@ class ScreenshotStyle {
 /// Settings of the screenshot generation. Edit the values here.
 abstract final class ScreenshotConfig {
   /// The only database the test may wipe and seed. Must match the
-  /// `MONEKIN_DB_NAME` passed by `generate_screenshots.bat`.
+  /// `FINAPP_DB_NAME` passed by `generate_screenshots.bat`.
   static const dbName = 'screenshots.db';
 
   /// Comma-separated `<app locale>-<currency>` pairs to capture (e.g.

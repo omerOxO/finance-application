@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/database/utils/database_enum.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/database/utils/database_enum.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// Type of a financial [security] (a tradable instrument held inside an
 /// investment account). Stored in [securities.type] as [databaseValue].

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/widgets/animated_progress_bar.dart';
-import 'package:monekin/core/services/finance_health_service.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/widgets/animated_progress_bar.dart';
+import 'package:finapp/core/services/finance_health_service.dart';
 
 /// Small caps header used to separate the sections of the financial-health
 /// sheets.

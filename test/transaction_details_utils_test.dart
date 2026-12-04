@@ -1,11 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:monekin/app/transactions/details/utils/transaction_details.utils.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/date-utils/periodicity.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/models/transaction/transaction_status.enum.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/app/transactions/details/utils/transaction_details.utils.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/date-utils/periodicity.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/models/transaction/transaction_status.enum.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
 
 void main() {
   test('accepting a recurrent transaction preserves its status', () {

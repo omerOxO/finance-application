@@ -1,22 +1,21 @@
 import 'dart:io';
 
 import 'package:file_picker/file_picker.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/settings/widgets/settings_list_utils.dart';
-import 'package:monekin/core/database/backup/backup_database_service.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/presentation/animations/animated_expanded.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/styles/button_styles.dart';
-import 'package:monekin/core/presentation/widgets/persistent_footer_button.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_sheet_modal.dart';
-import 'package:monekin/core/utils/logger.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/settings/widgets/settings_list_utils.dart';
+import 'package:finapp/core/database/backup/backup_database_service.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/presentation/animations/animated_expanded.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/styles/button_styles.dart';
+import 'package:finapp/core/presentation/widgets/persistent_footer_button.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_sheet_modal.dart';
+import 'package:finapp/core/utils/logger.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:path_provider/path_provider.dart';
-import 'package:saf_stream/saf_stream.dart';
-import 'package:saf_util/saf_util.dart';
 import 'package:share_plus/share_plus.dart';
 
 enum _ExportFormats { csv, db }
@@ -37,7 +36,7 @@ class _ExportDataPageState extends State<ExportDataPage> {
   bool _isSharing = false;
 
   void _showErrorSnackBar(String error) {
-    MonekinSnackbar.error(SnackbarParams.fromError(error));
+    FinAppSnackbar.error(SnackbarParams.fromError(error));
   }
 
   Future<File> _generateExportFile(String directoryPath) async {
@@ -69,30 +68,50 @@ class _ExportDataPageState extends State<ExportDataPage> {
     });
 
     try {
-      final directory = await getTemporaryDirectory();
-      final exportedFile = await _generateExportFile(directory.path);
+      final backupService = BackupDatabaseService();
+      final isDb = selectedExportFormat == _ExportFormats.db;
+      final timestamp = DateTime.now().millisecondsSinceEpoch;
+      final fileName =
+          isDb ? 'finance_app_export_$timestamp.db' : 'finance_app_export_$timestamp.csv';
+      final mimeType = isDb ? 'application/octet-stream' : 'text/csv';
 
-      final xFile = selectedExportFormat == _ExportFormats.csv
-          ? XFile(exportedFile.path, mimeType: 'text/csv')
-          : XFile(exportedFile.path);
+      XFile xFile;
+      if (kIsWeb) {
+        // On web, build XFile from bytes (no dart:io File / temp directory)
+        Uint8List bytes;
+        if (isDb) {
+          bytes = await backupService.getDbFileInBytes();
+        } else {
+          final txns = await TransactionService.instance
+              .getTransactions(filters: filters)
+              .first;
+          final csv = backupService.createCsvFromTransactions(txns);
+          bytes = Uint8List.fromList(csv.codeUnits);
+        }
+        xFile = XFile.fromData(bytes, name: fileName, mimeType: mimeType);
+      } else {
+        final directory = await getTemporaryDirectory();
+        final exportedFile = await _generateExportFile(directory.path);
+        xFile = XFile(exportedFile.path, mimeType: mimeType);
+      }
 
       await SharePlus.instance.share(
         ShareParams(
-          title: selectedExportFormat == _ExportFormats.csv
-              ? t.backup.export.transactions
-              : t.backup.export.all,
+          title: isDb ? t.backup.export.all : t.backup.export.transactions,
           files: [xFile],
         ),
       );
 
-      await File(exportedFile.path)
-          .delete()
-          .then((v) {
-            Logger.printDebug('Temporary file deleted: $exportedFile');
-          })
-          .catchError((err) {
-            Logger.printDebug('Error deleting temporary file: $err');
-          });
+      if (!kIsWeb) {
+        await File(xFile.path)
+            .delete()
+            .then((v) {
+              Logger.printDebug('Temporary file deleted: ${xFile.path}');
+            })
+            .catchError((err) {
+              Logger.printDebug('Error deleting temporary file: $err');
+            });
+      }
     } catch (err) {
       _showErrorSnackBar('$err');
     } finally {
@@ -107,93 +126,43 @@ class _ExportDataPageState extends State<ExportDataPage> {
   Future<void> downloadFile() async {
     if (_isDownloading) return; // Prevent multiple concurrent operations
 
+    // On web or when sharing is preferred, use the share/save flow directly
+    if (kIsWeb) {
+      await _shareFile();
+      return;
+    }
+
     setState(() {
       _isDownloading = true;
     });
 
-    if (Platform.isAndroid) {
+    try {
+      String? path;
+
       try {
-        final safUtil = SafUtil();
-
-        final directory = await safUtil.pickDirectory(
-          writePermission: true,
-          persistablePermission: true,
-        );
-
-        if (directory == null) {
-          MonekinSnackbar.info(SnackbarParams(t.backup.no_directory_selected));
-          return;
-        }
-
-        final directoryUri = directory.uri;
-
-        final tempDir = await getTemporaryDirectory();
-        final exportedFile = await _generateExportFile(tempDir.path);
-
-        final safStream = SafStream();
-
-        final timestamp = DateTime.now().millisecondsSinceEpoch;
-
-        final fileName = selectedExportFormat == _ExportFormats.csv
-            ? 'monekin_export_$timestamp.csv'
-            : 'monekin_export_$timestamp.db';
-
-        final mimeType = selectedExportFormat == _ExportFormats.csv
-            ? 'text/csv'
-            : 'application/octet-stream';
-
-        await safStream.pasteLocalFile(
-          exportedFile.path,
-          directoryUri,
-          fileName,
-          mimeType,
-        );
-
-        try {
-          await exportedFile.delete();
-        } catch (_) {}
-
-        MonekinSnackbar.success(
-          SnackbarParams(t.backup.export.success(x: directory.name)),
-        );
-      } catch (err) {
-        _showErrorSnackBar('$err');
-      } finally {
-        if (mounted) {
-          setState(() {
-            _isDownloading = false;
-          });
-        }
+        path = await FilePicker.getDirectoryPath();
+      } catch (e) {
+        // Platform doesn't support directory picker, use documents directory as fallback
+        path = (await getApplicationDocumentsDirectory()).path;
       }
-    } else {
-      try {
-        String? path;
 
-        try {
-          path = await FilePicker.getDirectoryPath();
-        } catch (e) {
-          // Platform doesn't support directory picker, use documents directory as fallback
-          path = (await getApplicationDocumentsDirectory()).path;
-        }
+      if (path == null) {
+        FinAppSnackbar.info(SnackbarParams(t.backup.no_directory_selected));
+        return;
+      }
 
-        if (path == null) {
-          MonekinSnackbar.info(SnackbarParams(t.backup.no_directory_selected));
-          return;
-        }
+      final file = await _generateExportFile(path);
 
-        final file = await _generateExportFile(path);
-
-        MonekinSnackbar.success(
-          SnackbarParams(t.backup.export.success(x: file.parent.path)),
-        );
-      } catch (err) {
-        _showErrorSnackBar('$err');
-      } finally {
-        if (mounted) {
-          setState(() {
-            _isDownloading = false;
-          });
-        }
+      FinAppSnackbar.success(
+        SnackbarParams(t.backup.export.success(x: file.parent.path)),
+      );
+    } catch (err) {
+      _showErrorSnackBar('$err');
+    } finally {
+      if (mounted) {
+        setState(() {
+          _isDownloading = false;
+        });
       }
     }
   }

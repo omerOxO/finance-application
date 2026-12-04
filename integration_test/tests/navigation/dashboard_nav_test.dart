@@ -1,23 +1,23 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:monekin/app/accounts/account_form.dart';
-import 'package:monekin/app/home/dashboard.page.dart';
-import 'package:monekin/app/settings/widgets/edit_profile_modal.dart';
-import 'package:monekin/app/stats/stats_page.dart';
-import 'package:monekin/app/transactions/list/transactions.page.dart';
-import 'package:monekin/core/presentation/widgets/card_with_header.dart';
-import 'package:monekin/core/presentation/widgets/dates/date_period_modal.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/accounts/account_form.dart';
+import 'package:finapp/app/home/dashboard.page.dart';
+import 'package:finapp/app/settings/widgets/edit_profile_modal.dart';
+import 'package:finapp/app/stats/stats_page.dart';
+import 'package:finapp/app/transactions/list/transactions.page.dart';
+import 'package:finapp/core/presentation/widgets/card_with_header.dart';
+import 'package:finapp/core/presentation/widgets/dates/date_period_modal.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 import '../helpers.dart';
 
 void main() {
   setUpAll(() async {
-    await setupMonekin();
+    await setupFinApp();
   });
 
   testWidgets('Navigation', (tester) async {
-    await startMonekin(tester);
+    await startFinApp(tester);
 
     await tester.tap(find.text('User'));
     await tester.pumpAndSettle();

@@ -5,15 +5,15 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
-import 'package:monekin/app/home/dashboard.page.dart';
-import 'package:monekin/app/onboarding/onboarding.dart';
-import 'package:monekin/app/settings/more_actions.page.dart';
-import 'package:monekin/core/database/services/app-data/app_data_service.dart';
-import 'package:monekin/core/database/services/user-setting/user_setting_service.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
-import 'package:monekin/main.dart';
+import 'package:finapp/app/home/dashboard.page.dart';
+import 'package:finapp/app/onboarding/onboarding.dart';
+import 'package:finapp/app/settings/more_actions.page.dart';
+import 'package:finapp/core/database/services/app-data/app_data_service.dart';
+import 'package:finapp/core/database/services/user-setting/user_setting_service.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
+import 'package:finapp/main.dart';
 
-Future<void> setupMonekin() async {
+Future<void> setupFinApp() async {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
   await UserSettingService.instance.initializeGlobalStateMap();
   await AppDataService.instance.initializeGlobalStateMap();
@@ -25,10 +25,10 @@ Future<void> setupMonekin() async {
   );
 }
 
-Future<void> startMonekin(WidgetTester tester) async {
-  await tester.pumpWidget(const MonekinAppEntryPoint());
+Future<void> startFinApp(WidgetTester tester) async {
+  await tester.pumpWidget(const FinAppEntryPoint());
   await tester.pumpAndSettle();
-  expect(find.byType(MonekinAppEntryPoint), findsOneWidget);
+  expect(find.byType(FinAppEntryPoint), findsOneWidget);
 
   await tester.tap(find.text(t.intro.offline_start));
 

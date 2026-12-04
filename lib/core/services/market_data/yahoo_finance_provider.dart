@@ -1,8 +1,8 @@
 import 'dart:convert';
 
 import 'package:http/http.dart' as http;
-import 'package:monekin/core/services/market_data/market_data_provider.dart';
-import 'package:monekin/core/utils/logger.dart';
+import 'package:finapp/core/services/market_data/market_data_provider.dart';
+import 'package:finapp/core/utils/logger.dart';
 
 /// [MarketDataProvider] backed by Yahoo Finance's public JSON endpoints. No API
 /// key is required.
@@ -16,7 +16,7 @@ class YahooFinanceProvider implements MarketDataProvider {
 
   // Yahoo rejects requests without a browser-like User-Agent.
   static const _headers = {
-    'User-Agent': 'Mozilla/5.0 (compatible; Monekin/1.0; +https://monekin.app)',
+    'User-Agent': 'Mozilla/5.0 (compatible; FinApp/1.0; +https://finapp.com)',
     'Accept': 'application/json',
   };
 

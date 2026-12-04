@@ -1,5 +1,5 @@
 import 'package:drift/drift.dart' show TypeConverter;
-import 'package:monekin/core/database/utils/database_enum.dart';
+import 'package:finapp/core/database/utils/database_enum.dart';
 
 /// A Drift TypeConverter for storing enum values in the database using their `databaseValue`.
 ///

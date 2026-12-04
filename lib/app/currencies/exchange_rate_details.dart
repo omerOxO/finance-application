@@ -1,46 +1,46 @@
 import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:monekin/app/currencies/exchange_rate_form.dart';
-import 'package:monekin/app/currencies/widgets/currency_edit_fields.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/securities/widgets/security_avatar.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/account/account_service.dart';
-import 'package:monekin/core/database/services/account/holding_service.dart';
-import 'package:monekin/core/database/services/currency/currency_service.dart';
-import 'package:monekin/core/database/services/exchange-rate/exchange_rate_service.dart';
-import 'package:monekin/core/database/services/user-setting/user_setting_service.dart';
-import 'package:monekin/core/extensions/date.extensions.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/asset/holding.dart';
-import 'package:monekin/core/models/currency/currency.dart';
-import 'package:monekin/core/models/currency/currency_type.enum.dart';
-import 'package:monekin/core/models/date-utils/date_period.dart';
-import 'package:monekin/core/models/date-utils/date_period_state.dart';
-import 'package:monekin/core/models/exchange-rate/exchange_rate.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/responsive/breakpoint_container.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/responsive/page_content.dart';
-import 'package:monekin/core/presentation/styles/button_styles.dart';
-import 'package:monekin/core/presentation/widgets/card_with_header.dart';
-import 'package:monekin/core/presentation/widgets/confirm_dialog.dart';
-import 'package:monekin/core/presentation/widgets/dates/date_range_chips.dart';
-import 'package:monekin/core/presentation/widgets/editable_time_series_list.dart';
-import 'package:monekin/core/presentation/widgets/evolution_charts/time_series_evolution_chart.dart';
-import 'package:monekin/core/presentation/widgets/exit_without_save_warn_dialog.dart';
-import 'package:monekin/core/presentation/widgets/expanding_segmented_tabs.dart';
-import 'package:monekin/core/presentation/widgets/monekin_popup_menu_button.dart';
-import 'package:monekin/core/presentation/widgets/no_results.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
-import 'package:monekin/core/presentation/widgets/persistent_footer_button.dart';
-import 'package:monekin/core/presentation/widgets/trending_value.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/app_utils.dart';
-import 'package:monekin/core/utils/list_tile_action_item.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/currencies/exchange_rate_form.dart';
+import 'package:finapp/app/currencies/widgets/currency_edit_fields.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/securities/widgets/security_avatar.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/account/account_service.dart';
+import 'package:finapp/core/database/services/account/holding_service.dart';
+import 'package:finapp/core/database/services/currency/currency_service.dart';
+import 'package:finapp/core/database/services/exchange-rate/exchange_rate_service.dart';
+import 'package:finapp/core/database/services/user-setting/user_setting_service.dart';
+import 'package:finapp/core/extensions/date.extensions.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/asset/holding.dart';
+import 'package:finapp/core/models/currency/currency.dart';
+import 'package:finapp/core/models/currency/currency_type.enum.dart';
+import 'package:finapp/core/models/date-utils/date_period.dart';
+import 'package:finapp/core/models/date-utils/date_period_state.dart';
+import 'package:finapp/core/models/exchange-rate/exchange_rate.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/responsive/breakpoint_container.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/responsive/page_content.dart';
+import 'package:finapp/core/presentation/styles/button_styles.dart';
+import 'package:finapp/core/presentation/widgets/card_with_header.dart';
+import 'package:finapp/core/presentation/widgets/confirm_dialog.dart';
+import 'package:finapp/core/presentation/widgets/dates/date_range_chips.dart';
+import 'package:finapp/core/presentation/widgets/editable_time_series_list.dart';
+import 'package:finapp/core/presentation/widgets/evolution_charts/time_series_evolution_chart.dart';
+import 'package:finapp/core/presentation/widgets/exit_without_save_warn_dialog.dart';
+import 'package:finapp/core/presentation/widgets/expanding_segmented_tabs.dart';
+import 'package:finapp/core/presentation/widgets/finapp_popup_menu_button.dart';
+import 'package:finapp/core/presentation/widgets/no_results.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/presentation/widgets/persistent_footer_button.dart';
+import 'package:finapp/core/presentation/widgets/trending_value.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/app_utils.dart';
+import 'package:finapp/core/utils/list_tile_action_item.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:rxdart/rxdart.dart';
 import 'package:skeletonizer/skeletonizer.dart';
 
@@ -294,13 +294,13 @@ class _ExchangeRateDetailsPageState extends State<ExchangeRateDetailsPage> {
       try {
         await CurrencyService.instance.deleteCurrency(_currency.code);
 
-        MonekinSnackbar.success(
+        FinAppSnackbar.success(
           SnackbarParams(t.currencies.currency_form.delete_success),
         );
 
         RouteUtils.popRoute();
       } catch (err) {
-        MonekinSnackbar.error(SnackbarParams.fromError(err));
+        FinAppSnackbar.error(SnackbarParams.fromError(err));
       }
     }
   }
@@ -366,7 +366,7 @@ class _ExchangeRateDetailsPageState extends State<ExchangeRateDetailsPage> {
       setState(() {});
     }
 
-    MonekinSnackbar.success(
+    FinAppSnackbar.success(
       SnackbarParams(t.currencies.currency_form.edit_success),
     );
     getExchangeRates();
@@ -470,7 +470,7 @@ class _ExchangeRateDetailsPageState extends State<ExchangeRateDetailsPage> {
             ),
             const SizedBox(width: 4),
           ],
-          MonekinPopupMenuButton(
+          FinAppPopupMenuButton(
             actionItems: [
               ListTileActionItem(
                 label: t.currencies.exchange_rate_form.remove_all,

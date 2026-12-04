@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:monekin/core/database/app_db.dart';
+import 'package:finapp/core/database/app_db.dart';
 import 'package:sqlite3/sqlite3.dart';
 
 /// `assets/sql/samples/v<schemaVersion>_sample.db` is a hand-maintained fixture

@@ -1,13 +1,13 @@
-import 'package:monekin/core/models/asset/security_type.enum.dart';
-import 'package:monekin/core/services/market_data/market_data_provider.dart';
-import 'package:monekin/core/services/market_data/yahoo_finance_provider.dart';
+import 'package:finapp/core/models/asset/security_type.enum.dart';
+import 'package:finapp/core/services/market_data/market_data_provider.dart';
+import 'package:finapp/core/services/market_data/yahoo_finance_provider.dart';
 
 /// A single, 100%-weight taxonomy assignment guessed from online data.
 typedef OnlineTaxonomyGuess = ({String taxonomyId, String categoryId});
 
 /// Entry point for the online market-data lookup (search, autofill and logos).
 ///
-/// Monekin stays offline-first: calls only happen as a result of a user action
+/// FinApp stays offline-first: calls only happen as a result of a user action
 /// and degrade to empty/null when offline. Swap [provider] to add more sources.
 class MarketDataService {
   MarketDataService._(this.provider);

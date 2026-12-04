@@ -1,43 +1,43 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/accounts/details/account_snapshots.dart';
-import 'package:monekin/app/accounts/details/holdings_card.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/securities/widgets/security_avatar.dart';
-import 'package:monekin/app/securities/widgets/security_classification_card.dart';
-import 'package:monekin/app/securities/widgets/security_form_sheet.dart';
-import 'package:monekin/app/securities/widgets/security_price_form_dialog.dart';
-import 'package:monekin/app/securities/widgets/security_price_import_sheet.dart';
-import 'package:monekin/app/transactions/form/transaction_form.page.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/account/holding_service.dart';
-import 'package:monekin/core/database/services/account/security_service.dart';
-import 'package:monekin/core/database/services/currency/currency_service.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/asset/holding.dart';
-import 'package:monekin/core/models/currency/currency.dart';
-import 'package:monekin/core/models/date-utils/date_period.dart';
-import 'package:monekin/core/models/date-utils/date_period_state.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/responsive/breakpoint_container.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/responsive/page_content.dart';
-import 'package:monekin/core/presentation/widgets/card_with_header.dart';
-import 'package:monekin/core/presentation/widgets/confirm_dialog.dart';
-import 'package:monekin/core/presentation/widgets/editable_time_series_list.dart';
-import 'package:monekin/core/presentation/widgets/evolution_charts/evolution_card.dart';
-import 'package:monekin/core/presentation/widgets/evolution_charts/time_series_evolution_chart.dart';
-import 'package:monekin/core/presentation/widgets/expanding_segmented_tabs.dart';
-import 'package:monekin/core/presentation/widgets/label_value_info_list.dart';
-import 'package:monekin/core/presentation/widgets/monekin_popup_menu_button.dart';
-import 'package:monekin/core/presentation/widgets/no_results.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
-import 'package:monekin/core/presentation/widgets/trailing_value.dart';
-import 'package:monekin/core/presentation/widgets/trending_value.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/list_tile_action_item.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/accounts/details/account_snapshots.dart';
+import 'package:finapp/app/accounts/details/holdings_card.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/securities/widgets/security_avatar.dart';
+import 'package:finapp/app/securities/widgets/security_classification_card.dart';
+import 'package:finapp/app/securities/widgets/security_form_sheet.dart';
+import 'package:finapp/app/securities/widgets/security_price_form_dialog.dart';
+import 'package:finapp/app/securities/widgets/security_price_import_sheet.dart';
+import 'package:finapp/app/transactions/form/transaction_form.page.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/account/holding_service.dart';
+import 'package:finapp/core/database/services/account/security_service.dart';
+import 'package:finapp/core/database/services/currency/currency_service.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/asset/holding.dart';
+import 'package:finapp/core/models/currency/currency.dart';
+import 'package:finapp/core/models/date-utils/date_period.dart';
+import 'package:finapp/core/models/date-utils/date_period_state.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/responsive/breakpoint_container.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/responsive/page_content.dart';
+import 'package:finapp/core/presentation/widgets/card_with_header.dart';
+import 'package:finapp/core/presentation/widgets/confirm_dialog.dart';
+import 'package:finapp/core/presentation/widgets/editable_time_series_list.dart';
+import 'package:finapp/core/presentation/widgets/evolution_charts/evolution_card.dart';
+import 'package:finapp/core/presentation/widgets/evolution_charts/time_series_evolution_chart.dart';
+import 'package:finapp/core/presentation/widgets/expanding_segmented_tabs.dart';
+import 'package:finapp/core/presentation/widgets/label_value_info_list.dart';
+import 'package:finapp/core/presentation/widgets/finapp_popup_menu_button.dart';
+import 'package:finapp/core/presentation/widgets/no_results.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
+import 'package:finapp/core/presentation/widgets/trailing_value.dart';
+import 'package:finapp/core/presentation/widgets/trending_value.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/list_tile_action_item.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:rxdart/rxdart.dart';
 
 /// A single price observation used to draw the price chart.
@@ -151,12 +151,12 @@ class _SecurityDetailsPageState extends State<SecurityDetailsPage> {
 
     try {
       await SecurityService.instance.deleteSecurity(security.id);
-      MonekinSnackbar.success(
+      FinAppSnackbar.success(
         SnackbarParams(t.assets.securities.delete_success),
       );
       RouteUtils.popRoute();
     } catch (_) {
-      MonekinSnackbar.error(
+      FinAppSnackbar.error(
         SnackbarParams.fromError(t.assets.securities.in_use_error),
       );
     }
@@ -276,7 +276,7 @@ class _SecurityDetailsPageState extends State<SecurityDetailsPage> {
             child: SecurityAvatar(security: security, size: 40),
           ),
           appBarActions: [
-            MonekinPopupMenuButton(
+            FinAppPopupMenuButton(
               actionItems: [
                 ListTileActionItem(
                   label: t.assets.holdings.update_price,
@@ -682,7 +682,7 @@ class _SecurityDetailsPageState extends State<SecurityDetailsPage> {
                           ),
                         )
                       else
-                        MonekinPopupMenuButton(
+                        FinAppPopupMenuButton(
                           actionItems: [
                             ListTileActionItem(
                               label: t.assets.holdings.buy,

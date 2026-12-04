@@ -1,8 +1,8 @@
 import 'package:bitsdojo_window/bitsdojo_window.dart';
 import 'package:flutter/material.dart';
-import 'package:monekin/app/settings/widgets/display_app_icon.dart';
-import 'package:monekin/core/utils/app_utils.dart';
-import 'package:monekin/core/utils/unique_app_widgets_keys.dart';
+import 'package:finapp/app/settings/widgets/display_app_icon.dart';
+import 'package:finapp/core/utils/app_utils.dart';
+import 'package:finapp/core/utils/unique_app_widgets_keys.dart';
 
 Color getWindowBackgroundColor(BuildContext context) {
   // return Colors.red;
@@ -80,7 +80,7 @@ class WindowBarState extends State<WindowBar> {
                         width: double.infinity,
                         alignment: Alignment.centerLeft,
                         child: Text(
-                          'Monekin',
+                          'Finance App',
                           style: Theme.of(context).textTheme.labelMedium,
                         ),
                       ),

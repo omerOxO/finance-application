@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/database/services/account/account_service.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/widgets/bottomSheetFooter.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/database/services/account/account_service.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/widgets/bottomSheetFooter.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// A modal that updates the balance of an account (or its invested capital in case of an investment account)
 class BalanceCorrectionModal extends StatefulWidget {
@@ -50,7 +50,7 @@ class _BalanceCorrectionModalState extends State<BalanceCorrectionModal> {
     final newBalance = double.tryParse(_balanceController.text);
 
     if (newBalance == null) {
-      MonekinSnackbar.error(SnackbarParams('Invalid number'));
+      FinAppSnackbar.error(SnackbarParams('Invalid number'));
       return;
     }
 
@@ -64,7 +64,7 @@ class _BalanceCorrectionModalState extends State<BalanceCorrectionModal> {
     if (mounted) {
       Navigator.of(context).pop();
       //TODO
-      //MonekinSnackbar.success(SnackbarParams(t.account.form.edit));
+      //FinAppSnackbar.success(SnackbarParams(t.account.form.edit));
     }
   }
 

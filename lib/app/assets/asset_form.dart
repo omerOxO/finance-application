@@ -2,38 +2,38 @@ import 'package:collection/collection.dart';
 import 'package:drift/drift.dart' show BaseAggregate;
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:monekin/app/accounts/widgets/balance_currency_form_field.dart';
-import 'package:monekin/app/assets/widgets/asset_type_selector.dart';
-import 'package:monekin/app/debts/components/transaction_selector.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/account/asset_service.dart';
-import 'package:monekin/core/database/services/account/asset_valuation_service.dart';
-import 'package:monekin/core/database/services/currency/currency_service.dart';
-import 'package:monekin/core/database/services/debts/debt_service.dart';
-import 'package:monekin/core/database/services/exchange-rate/exchange_rate_service.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/models/asset/asset.dart';
-import 'package:monekin/core/models/asset/asset_type.enum.dart';
-import 'package:monekin/core/models/currency/currency.dart';
-import 'package:monekin/core/models/debt/debt.dart';
-import 'package:monekin/core/models/debt/debt_direction.enum.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/animations/animated_expanded.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/styles/button_styles.dart';
-import 'package:monekin/core/presentation/widgets/form_fields/date_form_field.dart';
-import 'package:monekin/core/presentation/widgets/form_fields/list_tile_field.dart';
-import 'package:monekin/core/presentation/widgets/inline_info_card.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/core/presentation/widgets/persistent_footer_button.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/date_utils.dart';
-import 'package:monekin/core/utils/text_field_utils.dart';
-import 'package:monekin/core/utils/uuid.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/accounts/widgets/balance_currency_form_field.dart';
+import 'package:finapp/app/assets/widgets/asset_type_selector.dart';
+import 'package:finapp/app/debts/components/transaction_selector.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/account/asset_service.dart';
+import 'package:finapp/core/database/services/account/asset_valuation_service.dart';
+import 'package:finapp/core/database/services/currency/currency_service.dart';
+import 'package:finapp/core/database/services/debts/debt_service.dart';
+import 'package:finapp/core/database/services/exchange-rate/exchange_rate_service.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/models/asset/asset.dart';
+import 'package:finapp/core/models/asset/asset_type.enum.dart';
+import 'package:finapp/core/models/currency/currency.dart';
+import 'package:finapp/core/models/debt/debt.dart';
+import 'package:finapp/core/models/debt/debt_direction.enum.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/animations/animated_expanded.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/styles/button_styles.dart';
+import 'package:finapp/core/presentation/widgets/form_fields/date_form_field.dart';
+import 'package:finapp/core/presentation/widgets/form_fields/list_tile_field.dart';
+import 'package:finapp/core/presentation/widgets/inline_info_card.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/core/presentation/widgets/persistent_footer_button.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/date_utils.dart';
+import 'package:finapp/core/utils/text_field_utils.dart';
+import 'package:finapp/core/utils/uuid.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 
 enum _AcquisitionValueMode { manual, transaction }
@@ -532,7 +532,7 @@ class _AssetFormPageState extends State<AssetFormPage> {
     final t = Translations.of(context);
 
     if (_creationDateBeforeAcquisitionTransaction) {
-      MonekinSnackbar.warning(
+      FinAppSnackbar.warning(
         SnackbarParams(
           t.assets.form.creation_date_before_acquisition_transaction,
         ),
@@ -541,7 +541,7 @@ class _AssetFormPageState extends State<AssetFormPage> {
     }
 
     if (_currency == null) {
-      MonekinSnackbar.error(
+      FinAppSnackbar.error(
         SnackbarParams.fromError(t.assets.form.select_currency),
       );
       return;
@@ -556,7 +556,7 @@ class _AssetFormPageState extends State<AssetFormPage> {
               .first)
           .where((v) => v.date.isBefore(_creationDate))
           .isNotEmpty) {
-        MonekinSnackbar.warning(
+        FinAppSnackbar.warning(
           SnackbarParams(t.assets.form.valuation_before_creation_date),
         );
         return;
@@ -585,7 +585,7 @@ class _AssetFormPageState extends State<AssetFormPage> {
         ..where((tbl) => tbl.name.isValue(_nameController.text));
 
       if (await query.watchSingleOrNull().first != null) {
-        MonekinSnackbar.error(
+        FinAppSnackbar.error(
           SnackbarParams.fromError(
             t.assets.form.already_exists,
             duration: const Duration(seconds: 6),
@@ -598,10 +598,10 @@ class _AssetFormPageState extends State<AssetFormPage> {
 
     if (_assetToEdit != null) {
       await assetService.updateAsset(assetToSubmit);
-      //MonekinSnackbar.success(SnackbarParams(t.assets.form.edit_success));
+      //FinAppSnackbar.success(SnackbarParams(t.assets.form.edit_success));
     } else {
       await assetService.insertAsset(assetToSubmit);
-      //  MonekinSnackbar.success(SnackbarParams(t.assets.form.create_success));
+      //  FinAppSnackbar.success(SnackbarParams(t.assets.form.create_success));
     }
 
     if (_acquisitionTransaction != null) {

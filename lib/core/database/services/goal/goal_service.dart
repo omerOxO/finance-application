@@ -1,6 +1,6 @@
 import 'package:drift/drift.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/models/goal/goal.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/models/goal/goal.dart';
 
 class GoalService {
   final AppDB db;

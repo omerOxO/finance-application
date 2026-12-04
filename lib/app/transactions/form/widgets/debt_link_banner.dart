@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/app/transactions/form/transaction_form.page.dart';
-import 'package:monekin/core/models/debt/debt.dart';
-import 'package:monekin/core/presentation/widgets/inline_info_card.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/transactions/form/transaction_form.page.dart';
+import 'package:finapp/core/models/debt/debt.dart';
+import 'package:finapp/core/presentation/widgets/inline_info_card.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// A compact banner shown in [TransactionFormPage] when the transaction being
 /// created is pre-linked to a [Debt]. Visible only during creation (not edit).

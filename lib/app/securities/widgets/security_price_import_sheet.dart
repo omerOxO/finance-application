@@ -3,16 +3,16 @@ import 'dart:convert';
 import 'package:file_picker/file_picker.dart' show FileType;
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:monekin/core/database/backup/backup_database_service.dart';
-import 'package:monekin/core/database/services/account/security_service.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/widgets/bottomSheetFooter.dart';
-import 'package:monekin/core/presentation/widgets/csv_file_picker_dropzone.dart';
-import 'package:monekin/core/presentation/widgets/inline_info_card.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/list_tile_action_item.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/database/backup/backup_database_service.dart';
+import 'package:finapp/core/database/services/account/security_service.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/widgets/bottomSheetFooter.dart';
+import 'package:finapp/core/presentation/widgets/csv_file_picker_dropzone.dart';
+import 'package:finapp/core/presentation/widgets/inline_info_card.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/list_tile_action_item.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 /// A parsed price row (date + price), already validated.
 typedef PricePointCsvRow = ({DateTime date, double price});
@@ -134,7 +134,7 @@ class _SecurityPriceImportSheetState extends State<_SecurityPriceImportSheet> {
       _controller.text = await file.readAsString();
       _onChanged(_controller.text);
     } catch (err) {
-      MonekinSnackbar.error(SnackbarParams.fromError(err));
+      FinAppSnackbar.error(SnackbarParams.fromError(err));
     }
   }
 
@@ -164,7 +164,7 @@ class _SecurityPriceImportSheetState extends State<_SecurityPriceImportSheet> {
     );
 
     RouteUtils.popRoute();
-    MonekinSnackbar.success(
+    FinAppSnackbar.success(
       SnackbarParams(t.assets.securities.import.success(n: count.toString())),
     );
   }

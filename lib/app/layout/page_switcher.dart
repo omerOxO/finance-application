@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart' hide BottomNavigationBar;
-import 'package:monekin/app/budgets/budgets_page.dart';
-import 'package:monekin/app/home/widgets/new_transaction_fl_button.dart';
-import 'package:monekin/app/layout/indexed_stacks/fade_indexed_stack.dart';
-import 'package:monekin/app/layout/page_context.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/layout/widgets/app_bottom_bar.dart';
-import 'package:monekin/core/presentation/animations/animate_fab.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/routes/destinations.dart';
-import 'package:monekin/core/utils/app_utils.dart';
-import 'package:monekin/core/utils/unique_app_widgets_keys.dart';
+import 'package:finapp/app/budgets/budgets_page.dart';
+import 'package:finapp/app/home/widgets/new_transaction_fl_button.dart';
+import 'package:finapp/app/layout/indexed_stacks/fade_indexed_stack.dart';
+import 'package:finapp/app/layout/page_context.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/layout/widgets/app_bottom_bar.dart';
+import 'package:finapp/core/presentation/animations/animate_fab.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/routes/destinations.dart';
+import 'package:finapp/core/utils/app_utils.dart';
+import 'package:finapp/core/utils/unique_app_widgets_keys.dart';
 
 /// This page is the entry point of the app once the user has complete onboarding
 ///

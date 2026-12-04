@@ -62,7 +62,7 @@ call flutter drive !DEVICE_ARG! ^
     --target=integration_test/tests/screenshots/screenshots_test.dart ^
     --dart-define=SCREENSHOT_CAPTURES=!CAPTURES! ^
     --dart-define=SCREENSHOT_STYLES=!STYLES_VALUE! ^
-    --dart-define=MONEKIN_DB_NAME=screenshots.db
+    --dart-define=FINAPP_DB_NAME=screenshots.db
 if errorlevel 1 (
     echo Failed generating screenshots
     exit /b 1

@@ -1,17 +1,17 @@
 import 'package:drift/drift.dart' as drift;
 import 'package:flutter/material.dart';
 import 'package:flutter_expandable_fab/flutter_expandable_fab.dart';
-import 'package:monekin/app/debts/components/debt_fab_button.dart';
-import 'package:monekin/app/debts/components/debt_list.dart';
-import 'package:monekin/app/layout/page_context.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/core/database/services/debts/debt_service.dart';
-import 'package:monekin/core/models/debt/debt.dart';
-import 'package:monekin/core/models/debt/debt_direction.enum.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/widgets/expanding_segmented_tabs.dart';
-import 'package:monekin/core/presentation/widgets/no_results.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/debts/components/debt_fab_button.dart';
+import 'package:finapp/app/debts/components/debt_list.dart';
+import 'package:finapp/app/layout/page_context.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/core/database/services/debts/debt_service.dart';
+import 'package:finapp/core/models/debt/debt.dart';
+import 'package:finapp/core/models/debt/debt_direction.enum.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/widgets/expanding_segmented_tabs.dart';
+import 'package:finapp/core/presentation/widgets/no_results.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:rxdart/rxdart.dart';
 
 class DebtsPage extends StatefulWidget {

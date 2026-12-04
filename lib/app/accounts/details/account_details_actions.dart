@@ -1,14 +1,14 @@
 import 'package:drift/drift.dart' as drift;
 import 'package:flutter/material.dart';
-import 'package:monekin/app/accounts/details/account_details.dart';
-import 'package:monekin/app/transactions/form/transaction_form.page.dart';
-import 'package:monekin/core/database/services/account/account_service.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/widgets/confirm_dialog.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/list_tile_action_item.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/accounts/details/account_details.dart';
+import 'package:finapp/app/transactions/form/transaction_form.page.dart';
+import 'package:finapp/core/database/services/account/account_service.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/widgets/confirm_dialog.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/list_tile_action_item.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 import '../../../core/models/transaction/transaction_type.enum.dart';
 
@@ -104,13 +104,13 @@ abstract class AccountDetailsActions {
           .updateAccount(account.copyWith(closingDate: const drift.Value(null)))
           .then((value) {
             if (value) {
-              MonekinSnackbar.success(
+              FinAppSnackbar.success(
                 SnackbarParams(t.account.close.unarchive_succes),
               );
             }
           })
           .catchError((err) {
-            MonekinSnackbar.error(SnackbarParams.fromError(err));
+            FinAppSnackbar.error(SnackbarParams.fromError(err));
           });
     });
   }
@@ -151,10 +151,10 @@ abstract class AccountDetailsActions {
               RouteUtils.popRoute();
             }
 
-            MonekinSnackbar.success(SnackbarParams(t.account.delete.success));
+            FinAppSnackbar.success(SnackbarParams(t.account.delete.success));
           })
           .catchError((err) {
-            MonekinSnackbar.error(SnackbarParams.fromError(err));
+            FinAppSnackbar.error(SnackbarParams.fromError(err));
           });
     });
   }

@@ -2,28 +2,28 @@
 
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:monekin/app/debts/components/add_register_to_debt_modal.dart';
-import 'package:monekin/app/debts/debt_form_page.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/transactions/details/transaction_details.page.dart';
-import 'package:monekin/app/transactions/list/widgets/transaction_list.dart';
-import 'package:monekin/app/transactions/list/widgets/transaction_list_tile.dart';
-import 'package:monekin/core/database/services/debts/debt_service.dart';
-import 'package:monekin/core/extensions/padding.extension.dart';
-import 'package:monekin/core/models/debt/debt.dart';
-import 'package:monekin/core/models/supported-icon/icon_displayer.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/theme.dart';
-import 'package:monekin/core/presentation/widgets/animated_progress_bar.dart';
-import 'package:monekin/core/presentation/widgets/confirm_dialog.dart';
-import 'package:monekin/core/presentation/widgets/no_results.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/services/supported_icon/supported_icon_service.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/debts/components/add_register_to_debt_modal.dart';
+import 'package:finapp/app/debts/debt_form_page.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/transactions/details/transaction_details.page.dart';
+import 'package:finapp/app/transactions/list/widgets/transaction_list.dart';
+import 'package:finapp/app/transactions/list/widgets/transaction_list_tile.dart';
+import 'package:finapp/core/database/services/debts/debt_service.dart';
+import 'package:finapp/core/extensions/padding.extension.dart';
+import 'package:finapp/core/models/debt/debt.dart';
+import 'package:finapp/core/models/supported-icon/icon_displayer.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/theme.dart';
+import 'package:finapp/core/presentation/widgets/animated_progress_bar.dart';
+import 'package:finapp/core/presentation/widgets/confirm_dialog.dart';
+import 'package:finapp/core/presentation/widgets/no_results.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/ui_number_formatter.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/services/supported_icon/supported_icon_service.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:rxdart/rxdart.dart';
 
 Color _labelColorInHeader(BuildContext context) => Theme.of(context)
@@ -77,12 +77,12 @@ class DebtDetailsPage extends StatelessWidget {
                 if (confirmed != true) return;
                 try {
                   await DebtService.instance.deleteDebt(debt.id);
-                  MonekinSnackbar.success(
+                  FinAppSnackbar.success(
                     SnackbarParams(t.general.delete_success),
                   );
                   if (context.mounted) Navigator.of(context).pop();
                 } catch (e) {
-                  MonekinSnackbar.error(SnackbarParams.fromError(e));
+                  FinAppSnackbar.error(SnackbarParams.fromError(e));
                 }
               },
             ),

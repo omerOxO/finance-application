@@ -3,13 +3,14 @@ import 'dart:typed_data';
 
 import 'package:csv/csv.dart';
 import 'package:file_picker/file_picker.dart';
+import 'package:flutter/foundation.dart';
 import 'package:intl/intl.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/app-data/app_data_service.dart';
-import 'package:monekin/core/database/services/taxonomy/taxonomy_service.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/utils/logger.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/app-data/app_data_service.dart';
+import 'package:finapp/core/database/services/taxonomy/taxonomy_service.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/utils/logger.dart';
 import 'package:path/path.dart' as path;
 
 class BackupDatabaseService {
@@ -36,14 +37,18 @@ class BackupDatabaseService {
     final file = createAndReturnFile(
       exportPath: exportPath,
       fileName:
-          "monekin-${DateFormat('yyyyMMdd-Hms').format(DateTime.now())}.db",
+          "finance-app-${DateFormat('yyyyMMdd-Hms').format(DateTime.now())}.db",
     );
 
     return file.writeAsBytes(dbFileInBytes, mode: FileMode.write);
   }
 
-  Future<Uint8List> getDbFileInBytes() async =>
-      File(await db.databasePath).readAsBytes();
+  Future<Uint8List> getDbFileInBytes() async {
+    if (kIsWeb) {
+      throw UnsupportedError('Direct database file access is not supported on web.');
+    }
+    return File(await db.databasePath).readAsBytes();
+  }
 
   String createCsvFromTransactions(
     List<MoneyTransaction> data, {
@@ -134,9 +139,15 @@ class BackupDatabaseService {
   /// Imports a database file selected by the user. Returns true if the import was successful,
   /// false if no file was selected.
   Future<bool> importDatabase() async {
+    if (kIsWeb) {
+      throw UnsupportedError('Database import is not supported on web.');
+    }
+
+    final isWindows =
+        !kIsWeb && defaultTargetPlatform == TargetPlatform.windows;
     final selectedFile = await pickAndReadSingleFile(
-      type: Platform.isWindows ? FileType.custom : FileType.any,
-      allowedExtensions: Platform.isWindows ? ['db'] : null,
+      type: isWindows ? FileType.custom : FileType.any,
+      allowedExtensions: isWindows ? ['db'] : null,
     );
 
     if (selectedFile == null) {
@@ -196,7 +207,7 @@ class BackupDatabaseService {
         rethrow;
       }
 
-      // The file isn't a valid Monekin database at all: fully revert so the
+      // The file isn't a valid Finance App database at all: fully revert so the
       // app keeps working with the user's original data.
       await File(dbPath).writeAsBytes(currentDBContent, mode: FileMode.write);
       db.markTablesUpdated(db.allTables);

@@ -2,48 +2,48 @@ import 'package:drift/drift.dart' as drift;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/intl.dart';
-import 'package:monekin/app/accounts/account_form.dart';
-import 'package:monekin/app/accounts/balance_correction_modal.dart';
-import 'package:monekin/app/accounts/details/account_details_actions.dart';
-import 'package:monekin/app/accounts/details/account_snapshots.dart';
-import 'package:monekin/app/accounts/details/holdings_card.dart';
-import 'package:monekin/app/accounts/details/holdings_snapshot_card.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/stats/widgets/fund_evolution_info.dart';
-import 'package:monekin/app/stats/widgets/movements_distribution/pie_chart_by_categories.dart';
-import 'package:monekin/app/transactions/list/transactions.page.dart';
-import 'package:monekin/app/transactions/list/widgets/transaction_list.dart';
-import 'package:monekin/app/transactions/list/widgets/transaction_list_tile.dart';
-import 'package:monekin/core/database/services/account/account_service.dart';
-import 'package:monekin/core/database/services/account/holding_service.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/extensions/padding.extension.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/currency/currency.dart';
-import 'package:monekin/core/models/date-utils/date_period.dart';
-import 'package:monekin/core/models/date-utils/date_period_state.dart';
-import 'package:monekin/core/models/transaction/transaction_status.enum.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/responsive/breakpoint_container.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/responsive/page_content.dart';
-import 'package:monekin/core/presentation/widgets/bottomSheetFooter.dart';
-import 'package:monekin/core/presentation/widgets/card_with_header.dart';
-import 'package:monekin/core/presentation/widgets/dates/date_range_chips.dart';
-import 'package:monekin/core/presentation/widgets/evolution_charts/evolution_card.dart';
-import 'package:monekin/core/presentation/widgets/expanding_segmented_tabs.dart';
-import 'package:monekin/core/presentation/widgets/form_fields/date_form_field.dart';
-import 'package:monekin/core/presentation/widgets/income_expense_flow_card.dart';
-import 'package:monekin/core/presentation/widgets/inline_info_card.dart';
-import 'package:monekin/core/presentation/widgets/label_value_info_list.dart';
-import 'package:monekin/core/presentation/widgets/modal_container.dart';
-import 'package:monekin/core/presentation/widgets/monekin_popup_menu_button.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
-import 'package:monekin/core/presentation/widgets/trending_value.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/accounts/account_form.dart';
+import 'package:finapp/app/accounts/balance_correction_modal.dart';
+import 'package:finapp/app/accounts/details/account_details_actions.dart';
+import 'package:finapp/app/accounts/details/account_snapshots.dart';
+import 'package:finapp/app/accounts/details/holdings_card.dart';
+import 'package:finapp/app/accounts/details/holdings_snapshot_card.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/stats/widgets/fund_evolution_info.dart';
+import 'package:finapp/app/stats/widgets/movements_distribution/pie_chart_by_categories.dart';
+import 'package:finapp/app/transactions/list/transactions.page.dart';
+import 'package:finapp/app/transactions/list/widgets/transaction_list.dart';
+import 'package:finapp/app/transactions/list/widgets/transaction_list_tile.dart';
+import 'package:finapp/core/database/services/account/account_service.dart';
+import 'package:finapp/core/database/services/account/holding_service.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/extensions/padding.extension.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/currency/currency.dart';
+import 'package:finapp/core/models/date-utils/date_period.dart';
+import 'package:finapp/core/models/date-utils/date_period_state.dart';
+import 'package:finapp/core/models/transaction/transaction_status.enum.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/responsive/breakpoint_container.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/responsive/page_content.dart';
+import 'package:finapp/core/presentation/widgets/bottomSheetFooter.dart';
+import 'package:finapp/core/presentation/widgets/card_with_header.dart';
+import 'package:finapp/core/presentation/widgets/dates/date_range_chips.dart';
+import 'package:finapp/core/presentation/widgets/evolution_charts/evolution_card.dart';
+import 'package:finapp/core/presentation/widgets/expanding_segmented_tabs.dart';
+import 'package:finapp/core/presentation/widgets/form_fields/date_form_field.dart';
+import 'package:finapp/core/presentation/widgets/income_expense_flow_card.dart';
+import 'package:finapp/core/presentation/widgets/inline_info_card.dart';
+import 'package:finapp/core/presentation/widgets/label_value_info_list.dart';
+import 'package:finapp/core/presentation/widgets/modal_container.dart';
+import 'package:finapp/core/presentation/widgets/finapp_popup_menu_button.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/core/presentation/widgets/trending_value.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:rxdart/rxdart.dart';
 
 enum _DetailTab { movements, info, holdings }
@@ -101,12 +101,12 @@ class _AccountDetailsPageState extends State<AccountDetailsPage> {
         onPressed: () {
           Clipboard.setData(ClipboardData(text: value))
               .then((_) {
-                MonekinSnackbar.success(
+                FinAppSnackbar.success(
                   SnackbarParams(t.general.clipboard.success(x: title)),
                 );
               })
               .catchError((_) {
-                MonekinSnackbar.error(
+                FinAppSnackbar.error(
                   SnackbarParams(t.general.clipboard.error),
                 );
               });
@@ -221,7 +221,7 @@ class _AccountDetailsPageState extends State<AccountDetailsPage> {
             RouteUtils.showResponsiveForm(AccountFormPage(account: account)),
       ),
       if (menuActions.isNotEmpty)
-        MonekinPopupMenuButton(actionItems: menuActions),
+        FinAppPopupMenuButton(actionItems: menuActions),
     ];
   }
 
@@ -1139,14 +1139,14 @@ class _ArchiveWarnDialogState extends State<ArchiveWarnDialog> {
                         .then((value) {
                           RouteUtils.popRoute(true);
 
-                          MonekinSnackbar.success(
+                          FinAppSnackbar.success(
                             SnackbarParams(t.account.close.success),
                           );
                         })
                         .catchError((err) {
                           RouteUtils.popRoute();
 
-                          MonekinSnackbar.error(SnackbarParams.fromError(err));
+                          FinAppSnackbar.error(SnackbarParams.fromError(err));
                         });
                   },
           ),

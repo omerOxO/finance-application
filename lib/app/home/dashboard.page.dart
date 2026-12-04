@@ -3,36 +3,36 @@ import 'dart:math';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:monekin/app/home/widgets/dashboard_account_list.dart';
-import 'package:monekin/app/home/widgets/dashboard_balance_chart.dart';
-import 'package:monekin/app/home/widgets/finance_health_donut.dart';
-import 'package:monekin/app/home/widgets/new_transaction_fl_button.dart';
-import 'package:monekin/app/layout/page_context.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/settings/widgets/edit_profile_modal.dart';
-import 'package:monekin/app/stats/stats_page.dart';
-import 'package:monekin/app/stats/widgets/movements_distribution/pie_chart_by_categories.dart';
-import 'package:monekin/core/database/services/account/account_service.dart';
-import 'package:monekin/core/database/services/user-setting/private_mode_service.dart';
-import 'package:monekin/core/models/date-utils/date_period.dart';
-import 'package:monekin/core/models/date-utils/date_period_state.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/app_colors.dart';
-import 'package:monekin/core/presentation/debug_page.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/responsive/page_content.dart';
-import 'package:monekin/core/presentation/widgets/card_with_header.dart';
-import 'package:monekin/core/presentation/widgets/dates/date_period_modal.dart';
-import 'package:monekin/core/presentation/widgets/dates/date_range_chips.dart';
-import 'package:monekin/core/presentation/widgets/evolution_charts/evolution_card.dart';
-import 'package:monekin/core/presentation/widgets/income_expense_flow_card.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
-import 'package:monekin/core/presentation/widgets/tappable.dart';
-import 'package:monekin/core/presentation/widgets/user_avatar.dart';
-import 'package:monekin/core/presentation/widgets/user_profile_builder.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/home/widgets/dashboard_account_list.dart';
+import 'package:finapp/app/home/widgets/dashboard_balance_chart.dart';
+import 'package:finapp/app/home/widgets/finance_health_donut.dart';
+import 'package:finapp/app/home/widgets/new_transaction_fl_button.dart';
+import 'package:finapp/app/layout/page_context.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/settings/widgets/edit_profile_modal.dart';
+import 'package:finapp/app/stats/stats_page.dart';
+import 'package:finapp/app/stats/widgets/movements_distribution/pie_chart_by_categories.dart';
+import 'package:finapp/core/database/services/account/account_service.dart';
+import 'package:finapp/core/database/services/user-setting/private_mode_service.dart';
+import 'package:finapp/core/models/date-utils/date_period.dart';
+import 'package:finapp/core/models/date-utils/date_period_state.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/app_colors.dart';
+import 'package:finapp/core/presentation/debug_page.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/responsive/page_content.dart';
+import 'package:finapp/core/presentation/widgets/card_with_header.dart';
+import 'package:finapp/core/presentation/widgets/dates/date_period_modal.dart';
+import 'package:finapp/core/presentation/widgets/dates/date_range_chips.dart';
+import 'package:finapp/core/presentation/widgets/evolution_charts/evolution_card.dart';
+import 'package:finapp/core/presentation/widgets/income_expense_flow_card.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/presentation/widgets/tappable.dart';
+import 'package:finapp/core/presentation/widgets/user_avatar.dart';
+import 'package:finapp/core/presentation/widgets/user_profile_builder.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:rxdart/rxdart.dart';
 import 'package:skeletonizer/skeletonizer.dart';
 
@@ -167,7 +167,7 @@ class _DashboardPageState extends State<DashboardPage> {
     PrivateModeService.instance.setPrivateMode(!privateMode);
     await HapticFeedback.lightImpact();
 
-    MonekinSnackbar.success(
+    FinAppSnackbar.success(
       SnackbarParams(
         !privateMode
             ? t.settings.security.private_mode_activated

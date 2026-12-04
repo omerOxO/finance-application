@@ -1,14 +1,14 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:monekin/app/transactions/form/state/transaction_form_controller.dart';
-import 'package:monekin/app/transactions/form/transaction_form_scaffold.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/debt/debt.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/routes/route_utils.dart';
+import 'package:finapp/app/transactions/form/state/transaction_form_controller.dart';
+import 'package:finapp/app/transactions/form/transaction_form_scaffold.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/debt/debt.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/routes/route_utils.dart';
 import 'package:provider/provider.dart';
 
 class TransactionFormPage extends StatefulWidget {

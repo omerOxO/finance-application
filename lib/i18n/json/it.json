@@ -57,10 +57,10 @@
     "yesterday": "Ieri",
     "filters": "Filtri",
     "all": "Tutte",
-    "empty-warn": "Ops! È davvero vuoto",
+    "empty-warn": "Ops! � davvero vuoto",
     "search-no-results": "Nessun articolo corrisponde ai tuoi criteri di ricerca",
     "insufficient-data": "Dati insufficienti",
-    "show-more-fields": "Mostra più campi",
+    "show-more-fields": "Mostra pi� campi",
     "show-less-fields": "Mostra meno campi",
     "tap-to-search": "Tocca per cercare",
     "delete_success": "Elemento eliminato con successo",
@@ -161,7 +161,7 @@
     "TRANSACTION-ORDER": {
       "display": "Ordina transazioni",
       "Category": "Per categoria",
-      "Quantity": "Per quantità",
+      "Quantity": "Per quantit�",
       "Date": "Per data"
     },
     "VALIDATIONS": {
@@ -179,17 +179,17 @@
     "select-your-currency": "Seleziona la tua valuta",
     "welcome.subtitle": "Il tuo gestore di finanze personali",
     "welcome.subtitle2": "100% open, 100% privato",
-    "welcome.footer": "Effettuando l'accesso accetti l'<a href='https://github.com/enrique-lozano/Monekin/blob/main/docs/PRIVACY_POLICY.md'>informativa sulla privacy</a> e i <a href='https://github.com/enrique-lozano/Monekin/blob/main/docs/TERMS_OF_USE.md'>Termini di utilizzo</a> dell'applicazione",
+    "welcome.footer": "Effettuando l'accesso accetti l'<a href='https://github.com/enrique-lozano/Finance App/blob/main/docs/PRIVACY_POLICY.md'>informativa sulla privacy</a> e i <a href='https://github.com/enrique-lozano/Finance App/blob/main/docs/TERMS_OF_USE.md'>Termini di utilizzo</a> dell'applicazione",
     "offline.descr.title": "CONTO OFFLINE:",
-    "offline.descr": "I tuoi dati saranno conservati solo sul tuo dispositivo e saranno al sicuro finché non disinstallerai l'app o cambierai telefono. Per prevenire la perdita di dati, si consiglia di effettuare un backup regolarmente dalle impostazioni dell'app.",
+    "offline.descr": "I tuoi dati saranno conservati solo sul tuo dispositivo e saranno al sicuro finch� non disinstallerai l'app o cambierai telefono. Per prevenire la perdita di dati, si consiglia di effettuare un backup regolarmente dalle impostazioni dell'app.",
     "offline.start": "Avvia sessione offline",
     "sl1Title": "Seleziona la tua valuta",
-    "sl1Descr": "La tua valuta predefinita sarà utilizzata nei rapporti e nei grafici generali. Potrai cambiare la valuta e la lingua dell'app in qualsiasi momento nelle impostazioni dell'applicazione",
+    "sl1Descr": "La tua valuta predefinita sar� utilizzata nei rapporti e nei grafici generali. Potrai cambiare la valuta e la lingua dell'app in qualsiasi momento nelle impostazioni dell'applicazione",
     "sl2Title": "Sicura, privata e affidabile",
     "sl2Descr": "I tuoi dati sono solo tuoi. Conserviamo le informazioni direttamente sul tuo dispositivo, senza passare per server esterni. Questo rende possibile usare l'app anche senza internet",
-    "sl2Descr2": "Inoltre, il codice sorgente dell'applicazione è pubblico, chiunque può collaborare e vedere come funziona",
+    "sl2Descr2": "Inoltre, il codice sorgente dell'applicazione � pubblico, chiunque pu� collaborare e vedere come funziona",
     "lastSlideTitle": "Tutto pronto",
-    "lastSlideDescr": "Con Monekin, puoi finalmente raggiungere l'indipendenza finanziaria che tanto desideri. Avrai grafici, budget, consigli, statistiche e molto altro sul tuo denaro.",
+    "lastSlideDescr": "Con Finance App, puoi finalmente raggiungere l'indipendenza finanziaria che tanto desideri. Avrai grafici, budget, consigli, statistiche e molto altro sul tuo denaro.",
     "lastSlideDescr2": "Speriamo che la tua esperienza ti piaccia! Non esitare a contattarci in caso di dubbi, suggerimenti..."
   },
   "HOME": {
@@ -223,7 +223,7 @@
     "my-accounts": "I miei conti",
     "active-accounts": "Conti attivi",
     "no-accounts": "Nessun conto creato ancora",
-    "no-accounts.descr": "Inizia a usare tutta la magia di Monekin. Crea almeno un conto per iniziare ad aggiungere transazioni",
+    "no-accounts.descr": "Inizia a usare tutta la magia di Finance App. Crea almeno un conto per iniziare ad aggiungere transazioni",
     "last-transactions": "Ultime transazioni",
     "should-create-account.header": "Oops!",
     "should-create-account.message": "Devi avere almeno un conto non archiviato prima di poter iniziare a creare transazioni"
@@ -251,11 +251,11 @@
       },
       "descr": {
         "insufficient_data": "Sembra che non abbiamo abbastanza spese per calcolare la tua salute finanziaria. Aggiungi alcune spese/entrate in questo periodo per permetterci di aiutarti!",
-        "very_good": "Congratulazioni! La tua salute finanziaria è eccezionale. Speriamo che continui la tua buona serie e continui a imparare con Monekin",
-        "good": "Ottimo! La tua salute finanziaria è buona. Visita la scheda di analisi per vedere come risparmiare ancora di più!",
-        "normal": "La tua salute finanziaria è più o meno nella media del resto della popolazione per questo periodo",
-        "bad": "Sembra che la tua situazione finanziaria non sia ancora delle migliori. Esplora il resto dei grafici per saperne di più sulle tue finanze",
-        "very_bad": "Mmm, la tua salute finanziaria è ben al di sotto di quanto dovrebbe essere. Esplora il resto dei grafici per saperne di più sulle tue finanze"
+        "very_good": "Congratulazioni! La tua salute finanziaria � eccezionale. Speriamo che continui la tua buona serie e continui a imparare con Finance App",
+        "good": "Ottimo! La tua salute finanziaria � buona. Visita la scheda di analisi per vedere come risparmiare ancora di pi�!",
+        "normal": "La tua salute finanziaria � pi� o meno nella media del resto della popolazione per questo periodo",
+        "bad": "Sembra che la tua situazione finanziaria non sia ancora delle migliori. Esplora il resto dei grafici per saperne di pi� sulle tue finanze",
+        "very_bad": "Mmm, la tua salute finanziaria � ben al di sotto di quanto dovrebbe essere. Esplora il resto dei grafici per saperne di pi� sulle tue finanze"
       }
     },
     "monthsWithoutIncome": {
@@ -265,50 +265,50 @@
       "text.one": "Potresti a malapena sopravvivere circa un mese senza entrate a questo tasso di spese!",
       "text.other": "Potresti sopravvivere circa <b>{{ n }} mesi</b> senza entrate a questo tasso di spesa.",
       "text.infinite": "Potresti sopravvivere circa <b>tutta la vita</b> senza entrate a questo tasso di spesa.",
-      "suggestion": "Ricorda che è consigliabile mantenere questo rapporto al di sopra dei 5 mesi almeno. Se vedi che non hai un cuscinetto di risparmio sufficiente, riduci le spese non necessarie.",
+      "suggestion": "Ricorda che � consigliabile mantenere questo rapporto al di sopra dei 5 mesi almeno. Se vedi che non hai un cuscinetto di risparmio sufficiente, riduci le spese non necessarie.",
       "insufficient_data": "Sembra che non abbiamo abbastanza spese per calcolare quanti mesi potresti sopravvivere senza entrate. Inserisci alcune transazioni e torna qui per controllare la tua salute finanziaria",
       "valueShort": "{{n}} mesi",
-      "formula": "Denaro disponibile sui tuoi conti ÷ le tue spese mensili medie in questo periodo.",
+      "formula": "Denaro disponibile sui tuoi conti � le tue spese mensili medie in questo periodo.",
       "unlock": "Registra almeno 4 transazioni in questo periodo, alcune delle quali spese."
     },
     "savingsPercentage": {
       "title": "Percentuale di risparmio",
       "subtitle": "Quale parte del tuo reddito non viene spesa in questo periodo",
       "text": {
-        "good": "Congratulazioni! Sei riuscito a risparmiare il <b>{{value}}%</b> del tuo reddito durante questo periodo. Sembra che tu sia già un esperto, continua così!",
+        "good": "Congratulazioni! Sei riuscito a risparmiare il <b>{{value}}%</b> del tuo reddito durante questo periodo. Sembra che tu sia gi� un esperto, continua cos�!",
         "normal": "Congratulazioni, sei riuscito a risparmiare il <b>{{value}}%</b> del tuo reddito durante questo periodo.",
-        "bad": "Sei riuscito a risparmiare il <b>{{value}}%</b> del tuo reddito durante questo periodo. Tuttavia, pensiamo che tu possa fare ancora molto di più!",
+        "bad": "Sei riuscito a risparmiare il <b>{{value}}%</b> del tuo reddito durante questo periodo. Tuttavia, pensiamo che tu possa fare ancora molto di pi�!",
         "very_bad": "Wow, non sei riuscito a risparmiare nulla durante questo periodo."
       },
-      "suggestion": "Ricorda che è consigliabile risparmiare almeno il 15-20% di ciò che guadagni.",
-      "formula": "(Entrate − spese) ÷ entrate, tutto all'interno del periodo selezionato.",
-      "insufficient_data": "In questo periodo non c'è abbastanza attività per giudicare quanta parte del tuo denaro trattieni.",
+      "suggestion": "Ricorda che � consigliabile risparmiare almeno il 15-20% di ci� che guadagni.",
+      "formula": "(Entrate - spese) � entrate, tutto all'interno del periodo selezionato.",
+      "insufficient_data": "In questo periodo non c'� abbastanza attivit� per giudicare quanta parte del tuo denaro trattieni.",
       "unlock": "Registra un'entrata in questo periodo, oppure almeno 10 transazioni di qualsiasi tipo."
     },
     "debtToAssetRatio": {
-      "title": "Rapporto debiti-attività",
-      "subtitle": "Quanta parte di ciò che possiedi è compensata dai debiti in corso",
+      "title": "Rapporto debiti-attivit�",
+      "subtitle": "Quanta parte di ci� che possiedi � compensata dai debiti in corso",
       "text": {
-        "value": "I tuoi debiti in corso sono il <b>{{value}}%</b> delle tue attività lorde.",
-        "no_assets": "Hai debiti in corso ma nessuna attività registrata a coprirli."
+        "value": "I tuoi debiti in corso sono il <b>{{value}}%</b> delle tue attivit� lorde.",
+        "no_assets": "Hai debiti in corso ma nessuna attivit� registrata a coprirli."
       },
-      "suggestion": "Un rapporto più basso significa in genere che riesci a coprire meglio i tuoi debiti con ciò che possiedi.",
-      "insufficient_data": "Non stai ancora registrando debiti né attività, quindi non c'è un bilancio da valutare.",
-      "formula": "Debiti in corso ÷ attività lorde, entrambi alla fine del periodo selezionato.",
-      "unlock": "Aggiungi uno dei tuoi debiti o una delle tue attività (una casa, un'auto...)."
+      "suggestion": "Un rapporto pi� basso significa in genere che riesci a coprire meglio i tuoi debiti con ci� che possiedi.",
+      "insufficient_data": "Non stai ancora registrando debiti n� attivit�, quindi non c'� un bilancio da valutare.",
+      "formula": "Debiti in corso � attivit� lorde, entrambi alla fine del periodo selezionato.",
+      "unlock": "Aggiungi uno dei tuoi debiti o una delle tue attivit� (una casa, un'auto...)."
     },
     "cashFlowConsistency": {
       "title": "Costanza del flusso di cassa",
       "subtitle": "In quale parte di questo periodo hai speso entro le tue entrate",
       "text": {
-        "good": "Hai speso entro le tue possibilità nel <b>{{value}}%</b> di questo periodo. Il tuo flusso di cassa è stabile.",
-        "normal": "Hai speso entro le tue possibilità nel <b>{{value}}%</b> di questo periodo.",
-        "bad": "Hai speso entro le tue possibilità solo nel <b>{{value}}%</b> di questo periodo, quindi il tuo flusso di cassa oscilla molto."
+        "good": "Hai speso entro le tue possibilit� nel <b>{{value}}%</b> di questo periodo. Il tuo flusso di cassa � stabile.",
+        "normal": "Hai speso entro le tue possibilit� nel <b>{{value}}%</b> di questo periodo.",
+        "bad": "Hai speso entro le tue possibilit� solo nel <b>{{value}}%</b> di questo periodo, quindi il tuo flusso di cassa oscilla molto."
       },
-      "suggestion": "Distribuire i pagamenti grossi e mantenere un ritmo costante rende le tue finanze molto più prevedibili.",
-      "insufficient_data": "Non c'è abbastanza attività distribuita in questo intervallo per capire quanto sia stabile il tuo flusso di cassa.",
-      "formula": "Dividiamo l'intervallo in più parti e distribuiamo le tue entrate tra di esse. In ogni parte, spendere al massimo quello che ti spetta la conta per intero; spenderne il doppio non conta nulla, e nel mezzo conta in proporzione.",
-      "unlock": "Scegli un intervallo con attività in almeno 3 delle sue parti."
+      "suggestion": "Distribuire i pagamenti grossi e mantenere un ritmo costante rende le tue finanze molto pi� prevedibili.",
+      "insufficient_data": "Non c'� abbastanza attivit� distribuita in questo intervallo per capire quanto sia stabile il tuo flusso di cassa.",
+      "formula": "Dividiamo l'intervallo in pi� parti e distribuiamo le tue entrate tra di esse. In ogni parte, spendere al massimo quello che ti spetta la conta per intero; spenderne il doppio non conta nulla, e nel mezzo conta in proporzione.",
+      "unlock": "Scegli un intervallo con attivit� in almeno 3 delle sue parti."
     },
     "investmentRatio": {
       "title": "Rapporto di investimento",
@@ -317,19 +317,19 @@
         "value": "Hai messo il <b>{{value}}%</b> delle tue entrate in titoli in questo periodo.",
         "none": "In questo periodo non hai messo denaro in titoli."
       },
-      "suggestion": "Investire regolarmente una parte delle tue entrate aiuta il tuo denaro a crescere più dell'inflazione.",
-      "formula": "Importo investito in titoli ÷ entrate, entrambi all'interno del periodo selezionato.",
+      "suggestion": "Investire regolarmente una parte delle tue entrate aiuta il tuo denaro a crescere pi� dell'inflazione.",
+      "formula": "Importo investito in titoli � entrate, entrambi all'interno del periodo selezionato.",
       "insufficient_data": "In questo periodo non avevi nessun conto di investimento aperto, quindi non possiamo misurare questa parte delle tue finanze.",
-      "unlock": "Apri un conto di investimento, oppure scegli un periodo in cui uno di essi era già aperto."
+      "unlock": "Apri un conto di investimento, oppure scegli un periodo in cui uno di essi era gi� aperto."
     },
     "howCalculated": {
       "action": "Come si calcola il tuo voto",
-      "intro": "Il tuo voto combina questi 5 indicatori, ognuno con il proprio peso. Quando per uno di essi non ci sono ancora dati sufficienti, il suo peso viene distribuito proporzionalmente tra gli altri, così il tuo voto può comunque arrivare a 100.",
+      "intro": "Il tuo voto combina questi 5 indicatori, ognuno con il proprio peso. Quando per uno di essi non ci sono ancora dati sufficienti, il suo peso viene distribuito proporzionalmente tra gli altri, cos� il tuo voto pu� comunque arrivare a 100.",
       "notAvailable": "Non ancora conteggiato"
     },
     "composition": {
       "earned": "Ottenuti",
-      "earnedDescr": "Punti che hai già guadagnato con i dati di questo periodo.",
+      "earnedDescr": "Punti che hai gi� guadagnato con i dati di questo periodo.",
       "pending": "A portata",
       "pendingDescr": "Quello che ti manca negli indicatori che oggi possiamo misurare.",
       "paused": "Non misurati",
@@ -337,8 +337,8 @@
       "scoreExplanation": "Il tuo voto ({{score}}) tiene conto solo dei {{measurable}} punti che oggi possiamo misurare, quindi quelli che non possiamo misurare non ti penalizzano.",
       "total": "Totale"
     },
-    "lowReliability": "Questo voto si basa solo su <b>{{measurable}} dei {{total}} indicatori</b>, quindi prendilo come una prima bozza: più ne usi, più si avvicinerà alla tua realtà.",
-    "shortRange": "Un periodo <b>più breve di un mese</b> lascia fuori stipendi e bollette, il che distorce indicatori come la tua percentuale di risparmio. Allargalo per un voto più stabile.",
+    "lowReliability": "Questo voto si basa solo su <b>{{measurable}} dei {{total}} indicatori</b>, quindi prendilo come una prima bozza: pi� ne usi, pi� si avviciner� alla tua realt�.",
+    "shortRange": "Un periodo <b>pi� breve di un mese</b> lascia fuori stipendi e bollette, il che distorce indicatori come la tua percentuale di risparmio. Allargalo per un voto pi� stabile.",
     "unreliableShort": "Poco affidabile",
     "pointsContribution": "Contribuisce con {{earned}} di {{total}} pt",
     "pointsOfTotal": "{{earned}} di {{total}} pt",
@@ -350,7 +350,7 @@
     "howToUnlock": "Come sbloccarlo",
     "indicatorsLabel": "Indicatori",
     "yourOwnPast": "Il tuo passato",
-    "noComparisonNote": "Questa app è tua e solo tua: non ti confrontiamo mai con altri utenti, ti confrontiamo con te stesso.",
+    "noComparisonNote": "Questa app � tua e solo tua: non ti confrontiamo mai con altri utenti, ti confrontiamo con te stesso.",
     "previousPeriodLabel": "Periodo precedente",
     "nowLabel": "Adesso"
   },
@@ -364,7 +364,7 @@
     "balance-by-currency": "Saldo per valuta",
     "balance-by-currency-subtitle": "Quanti soldi ho in valuta estera?",
     "balance-evolution": "Andamento del saldo",
-    "balance-evolution-subtitle": "Ho più soldi di prima?",
+    "balance-evolution-subtitle": "Ho pi� soldi di prima?",
     "net-worth": "Net worth",
     "net-worth-subtitle": "The difference between what you own and what you owe.",
     "net-worth-gross": "Patrimonio lordo",
@@ -375,7 +375,7 @@
     "portfolio-composition": "Composizione del portafoglio",
     "portfolio-composition-subtitle": "Come vengono distribuiti i tuoi investimenti su tutti i tuoi conti.",
     "portfolio-heat-map": "Mappa di calore",
-    "portfolio-heat-map-subtitle": "Più grande è il blocco, maggiore è la posizione. Più è verde, meglio sta andando.",
+    "portfolio-heat-map-subtitle": "Pi� grande � il blocco, maggiore � la posizione. Pi� � verde, meglio sta andando.",
     "daily-performance": "Giornaliero",
     "compared-to-previous-period": "vs periodo precedente",
     "cash-flow": "Flusso di cassa",
@@ -423,13 +423,13 @@
     "edit.multiple.success": "{{ x }} transazioni modificate con successo",
     "duplicate": "Clona transazione",
     "duplicate.short": "Clona",
-    "duplicate.warning-message": "Verrà creata una transazione identica a questa con la stessa data, vuoi continuare?",
+    "duplicate.warning-message": "Verr� creata una transazione identica a questa con la stessa data, vuoi continuare?",
     "duplicate.success": "Transazione clonata con successo",
     "delete": "Elimina transazione",
-    "delete.warning-message": "Questa azione è irreversibile. Il saldo attuale dei tuoi conti e tutte le tue statistiche saranno ricalcolate",
+    "delete.warning-message": "Questa azione � irreversibile. Il saldo attuale dei tuoi conti e tutte le tue statistiche saranno ricalcolate",
     "delete.success": "Transazione eliminata correttamente",
     "delete.multiple": "Elimina transazioni",
-    "delete.multiple.warning-message": "Questa azione è irreversibile ed eliminerà {{ x }} transazioni. Il saldo attuale dei tuoi conti e tutte le tue statistiche saranno ricalcolate",
+    "delete.multiple.warning-message": "Questa azione � irreversibile ed eliminer� {{ x }} transazioni. Il saldo attuale dei tuoi conti e tutte le tue statistiche saranno ricalcolate",
     "delete.multiple.success": "{{x}} transazioni eliminate correttamente",
     "details": "Dettagli movimento",
     "select": "Seleziona una transazione",
@@ -440,18 +440,18 @@
       "skip": "Salta",
       "skip.success": "Transazione saltata con successo",
       "skip-dialog.title": "Salta transazione",
-      "skip-dialog.msg": "Questa azione è irreversibile. Sposteremo la data del prossimo movimento al {{date}}",
+      "skip-dialog.msg": "Questa azione � irreversibile. Sposteremo la data del prossimo movimento al {{date}}",
       "accept-today": "Accetta oggi",
       "accept-in-required-date": "Accetta alla data richiesta ({{date}})",
       "accept-dialog.title": "Accetta transazione",
-      "accept-dialog.msg-single": "Il nuovo stato della transazione sarà nullo. Potrai ri-modificare lo stato di questa transazione quando vuoi",
-      "accept-dialog.msg": "Questa azione creerà una nuova transazione con data {{date}}. Potrai controllare i dettagli di questa transazione sulla pagina delle transazioni",
-      "accept-dialog.trade": "{{quantity}} unità di {{security}} a {{price}} {{currency}}, l'ultimo prezzo. Potrai modificarla in seguito.",
-      "recurrent-rule-finished": "La regola ricorrente è stata completata, non ci sono più pagamenti da effettuare!"
+      "accept-dialog.msg-single": "Il nuovo stato della transazione sar� nullo. Potrai ri-modificare lo stato di questa transazione quando vuoi",
+      "accept-dialog.msg": "Questa azione creer� una nuova transazione con data {{date}}. Potrai controllare i dettagli di questa transazione sulla pagina delle transazioni",
+      "accept-dialog.trade": "{{quantity}} unit� di {{security}} a {{price}} {{currency}}, l'ultimo prezzo. Potrai modificarla in seguito.",
+      "recurrent-rule-finished": "La regola ricorrente � stata completata, non ci sono pi� pagamenti da effettuare!"
     },
     "LIST": {
       "all": "Tutte le transazioni",
-      "empty": "Nessuna transazione trovata da mostrare qui. Aggiungi alcune transazioni nell'app e magari sarai più fortunato la prossima volta.",
+      "empty": "Nessuna transazione trovata da mostrare qui. Aggiungi alcune transazioni nell'app e magari sarai pi� fortunato la prossima volta.",
       "searcher.placeholder": "Cerca per categoria, descrizione...",
       "searcher.no-results": "Nessuna transazione trovata corrispondente ai criteri di ricerca",
       "loading": "Caricamento di altre transazioni...",
@@ -500,19 +500,19 @@
     },
     "FORM": {
       "VALIDATORS": {
-        "zero": "Il valore di una transazione non può essere uguale a zero",
-        "date-max": "La data selezionata è successiva a quella attuale. La transazione verrà aggiunta come in sospeso",
+        "zero": "Il valore di una transazione non pu� essere uguale a zero",
+        "date-max": "La data selezionata � successiva a quella attuale. La transazione verr� aggiunta come in sospeso",
         "date-after-account-creation": "Non puoi creare una transazione la cui data sia precedente alla data di creazione del conto a cui appartiene",
-        "negative-transfer": "Il valore monetario di un trasferimento non può essere negativo",
+        "negative-transfer": "Il valore monetario di un trasferimento non pu� essere negativo",
         "transfer-between-same-accounts": "Il conto di origine e quello di destinazione non possono essere gli stessi"
       },
       "title": "Titolo transazione",
       "title.short": "Titolo",
       "value": "Valore della transazione",
-      "tap-to-see-more": "Tocca per vedere più dettagli",
+      "tap-to-see-more": "Tocca per vedere pi� dettagli",
       "no-tags": "-- Nessuna etichetta --",
       "description": "Descrizione",
-      "description-info": "Tocca qui per inserire una descrizione più dettagliata su questa transazione",
+      "description-info": "Tocca qui per inserire una descrizione pi� dettagliata su questa transazione",
       "exchange-to-preferred-title": "Tasso di cambio per {{ currency }}",
       "exchange-to-preferred-in-date": "Alla data della transazione",
       "extra-info-section": "Informazioni extra",
@@ -534,13 +534,13 @@
       "none": "Senza stato",
       "none.descr": "Transazione senza uno stato specifico",
       "reconciled": "Riconciliata",
-      "reconciled.descr": "Questa transazione è già stata convalidata e corrisponde a una transazione reale della tua banca",
+      "reconciled.descr": "Questa transazione � gi� stata convalidata e corrisponde a una transazione reale della tua banca",
       "unreconciled": "Non riconciliata",
-      "unreconciled.descr": "Questa transazione non è ancora stata convalidata e pertanto non appare ancora nei tuoi conti bancari reali. Tuttavia, conta per il calcolo dei saldi e delle statistiche in Monekin",
+      "unreconciled.descr": "Questa transazione non � ancora stata convalidata e pertanto non appare ancora nei tuoi conti bancari reali. Tuttavia, conta per il calcolo dei saldi e delle statistiche in Finance App",
       "pending": "In sospeso",
-      "pending.descr": "Questa transazione è in sospeso e pertanto non verrà presa in considerazione nel calcolo dei saldi e delle statistiche",
+      "pending.descr": "Questa transazione � in sospeso e pertanto non verr� presa in considerazione nel calcolo dei saldi e delle statistiche",
       "voided": "Annullata",
-      "voided.descr": "Transazione annullata/cancellata a causa di errore di pagamento o qualsiasi altra ragione. Non verrà presa in considerazione nel calcolo dei saldi e delle statistiche"
+      "voided.descr": "Transazione annullata/cancellata a causa di errore di pagamento o qualsiasi altra ragione. Non verr� presa in considerazione nel calcolo dei saldi e delle statistiche"
     },
     "TYPES": {
       "display": {
@@ -588,7 +588,7 @@
   "RECURRENT-TRANSACTIONS": {
     "title": "Transazioni ricorrenti",
     "title.short": "Trans. ric.",
-    "empty": "Sembra che tu non abbia transazioni ricorrenti. Crea una transazione ricorrente mensile, annuale o settimanale e apparirà qui",
+    "empty": "Sembra che tu non abbia transazioni ricorrenti. Crea una transazione ricorrente mensile, annuale o settimanale e apparir� qui",
     "empty-for-type": "Non hai nessuna transazione ricorrente di questo tipo. Cambia il filtro qui sopra per vedere il resto delle tue ricorrenze",
     "total-expense.title": "Spesa totale per periodo",
     "total-income.title": "Entrata totale per periodo",
@@ -598,9 +598,9 @@
       "title": "Transazione ricorrente",
       "descr": "I prossimi movimenti per questa transazione sono mostrati di seguito. Puoi accettare il primo movimento o saltarlo",
       "generated-transaction-status": "Stato all'accettazione: {{status}}",
-      "last-payment-info": "Questo movimento è l'ultimo della regola ricorrente, quindi questa regola verrà automaticamente eliminata confermando questa azione",
+      "last-payment-info": "Questo movimento � l'ultimo della regola ricorrente, quindi questa regola verr� automaticamente eliminata confermando questa azione",
       "delete-header": "Elimina transazione ricorrente",
-      "delete-message": "Questa azione è irreversibile e non influenzerà le transazioni che hai già confermato/pagato"
+      "delete-message": "Questa azione � irreversibile e non influenzer� le transazioni che hai gi� confermato/pagato"
     },
     "STATUS": {
       "delayed_by": "Ritardato di {{x}}g",
@@ -625,7 +625,7 @@
     "investments": "Investimenti",
     "cash": "Contanti",
     "total_cost": "Costo totale",
-    "total_cost_help": "Ciò che hai pagato per i titoli che detieni attualmente (il loro costo di acquisto medio ponderato), non il loro attuale valore di mercato.",
+    "total_cost_help": "Ci� che hai pagato per i titoli che detieni attualmente (il loro costo di acquisto medio ponderato), non il loro attuale valore di mercato.",
     "unrealized_pnl_help": "Guadagno o perdita cartacea sui titoli che detieni ancora: il loro attuale valore di mercato meno il loro costo totale. Si realizza solo quando vendi.",
     "range_income": "Reddito",
     "range_expense": "Spese",
@@ -644,24 +644,24 @@
     },
     "TYPES": {
       "title": "Tipo di conto",
-      "warning": "Una volta scelto il tipo di conto, non potrà essere modificato in futuro",
+      "warning": "Una volta scelto il tipo di conto, non potr� essere modificato in futuro",
       "money": "Conto corrente",
       "money.descr": "Contiene contanti per le finanze quotidiane. Aggiungi spese, entrate e trasferimenti.",
       "saving": "Conto risparmio",
       "saving.descr": "Potrai solo aggiungere e prelevare denaro da esso da altri conti. Perfetto per iniziare a risparmiare denaro",
       "investment": "Conto investimento",
-      "investment.descr": "Un conto broker, exchange di criptovalute o portafoglio che può contenere asset. Tieni traccia del tuo capitale investito e aggiorna il valore di ogni asset manualmente tramite valutazioni",
+      "investment.descr": "Un conto broker, exchange di criptovalute o portafoglio che pu� contenere asset. Tieni traccia del tuo capitale investito e aggiorna il valore di ogni asset manualmente tramite valutazioni",
       "normal": "Conto normale",
-      "normal.descr": "Utile per registrare le tue finanze quotidiane. È il conto più comune, ti permette di aggiungere spese, entrate...",
-      "locked_warn": "Questo conto non può più cambiare tipo, perché ha già partecipazioni, operazioni o istantanee."
+      "normal.descr": "Utile per registrare le tue finanze quotidiane. � il conto pi� comune, ti permette di aggiungere spese, entrate...",
+      "locked_warn": "Questo conto non pu� pi� cambiare tipo, perch� ha gi� partecipazioni, operazioni o istantanee."
     },
     "TRACKING_MODES": {
-      "title": "Modalità di tracciamento",
+      "title": "Modalit� di tracciamento",
       "transactions": "Transazioni",
       "transactions_descr": "Le posizioni vengono calcolate automaticamente dalle tue operazioni di acquisto e vendita. Ideale se hai (o vuoi mantenere) uno storico completo delle operazioni e desideri un costo base accurato.",
       "holdings": "Partecipazioni",
-      "holdings_descr": "Inserisci manualmente le tue posizioni come istantanee datate (quantità e costo medio). Ideale se conosci solo la tua posizione attuale e non vuoi registrare ogni operazione. Le tue entrate, uscite e trasferimenti su questo conto continuano a essere tracciati normalmente in entrambe le modalità.",
-      "switch_warn": "Ogni modalità calcola le tue posizioni da una fonte diversa. Al salvataggio, le tue posizioni attuali verranno convertite nella nuova modalità. Le date precedenti saranno valorizzate con lo storico già presente in quella modalità."
+      "holdings_descr": "Inserisci manualmente le tue posizioni come istantanee datate (quantit� e costo medio). Ideale se conosci solo la tua posizione attuale e non vuoi registrare ogni operazione. Le tue entrate, uscite e trasferimenti su questo conto continuano a essere tracciati normalmente in entrambe le modalit�.",
+      "switch_warn": "Ogni modalit� calcola le tue posizioni da una fonte diversa. Al salvataggio, le tue posizioni attuali verranno convertite nella nuova modalit�. Le date precedenti saranno valorizzate con lo storico gi� presente in quella modalit�."
     },
     "FORM": {
       "name": "Nome conto",
@@ -675,25 +675,25 @@
       "current-balance": "Saldo attuale",
       "create": "Crea conto",
       "edit": "Modifica conto",
-      "currency-not-found-warn": "Non hai informazioni sui tassi di cambio per questa valuta. Verrà utilizzato 1.0 come tasso di cambio predefinito. Puoi modificarlo nelle impostazioni",
-      "already-exists": "Ne esiste già un altro con lo stesso nome, per favore scrivine un altro",
+      "currency-not-found-warn": "Non hai informazioni sui tassi di cambio per questa valuta. Verr� utilizzato 1.0 come tasso di cambio predefinito. Puoi modificarlo nelle impostazioni",
+      "already-exists": "Ne esiste gi� un altro con lo stesso nome, per favore scrivine un altro",
       "tr-before-opening-date": "Ci sono transazioni in questo conto con una data precedente alla data di apertura",
       "iban": "IBAN",
       "swift": "SWIFT",
       "include-in-net-worth": "Includi nel patrimonio netto",
       "include-in-net-worth.descr": "Aggiungi questo conto al calcolo del patrimonio netto totale",
-      "correct_balance_description": "Regolare il saldo modifica il valore iniziale del conto. Questa correzione non sarà riflessa nelle statistiche.",
+      "correct_balance_description": "Regolare il saldo modifica il valore iniziale del conto. Questa correzione non sar� riflessa nelle statistiche.",
       "valuation_before_creation_date": "In questo conto sono presenti valutazioni con una data precedente alla data di creazione"
     },
     "DELETE": {
       "warning-header": "Eliminare conto?",
-      "warning-text": "Questa azione eliminerà questo conto e tutte le sue transazioni",
+      "warning-text": "Questa azione eliminer� questo conto e tutte le sue transazioni",
       "success": "Conto eliminato con successo"
     },
     "CLOSE": {
       "title": "Chiudi conto",
       "title.short": "Chiudi",
-      "warn": "Questo conto non apparirà più in determinati elenchi e non potrai creare transazioni in esso con una data successiva a quella specificata di seguito. Questa azione non influisce su transazioni o saldo, e puoi anche riaprire questo conto in qualsiasi momento.",
+      "warn": "Questo conto non apparir� pi� in determinati elenchi e non potrai creare transazioni in esso con una data successiva a quella specificata di seguito. Questa azione non influisce su transazioni o saldo, e puoi anche riaprire questo conto in qualsiasi momento.",
       "should-have-zero-balance": "Devi avere un saldo attuale di 0 in questo conto per chiuderlo. Per favore modifica il conto prima di continuare",
       "should-have-no-transactions": "Questo conto ha transazioni dopo la data di chiusura specificata. Eliminale o modifica la data di chiusura del conto prima di continuare",
       "success": "Conto chiuso con successo",
@@ -710,15 +710,15 @@
     "currency": "Valuta",
     "currency-settings": "Impostazioni valuta",
     "DETAILS": {
-      "equals-to": "1 {{code}} è uguale a",
+      "equals-to": "1 {{code}} � uguale a",
       "min": "Minimo",
       "max": "Massimo",
       "updated": "Aggiornato",
       "decimals": "{{n}} decimali",
       "used-in": "Utilizzato in",
       "total-exposure": "Esposizione totale",
-      "no-usage": "Questa valuta non è ancora utilizzata in nessun conto o investimento",
-      "code-locked-hint": "Non può essere modificato: identifica la valuta in tutta l'app.",
+      "no-usage": "Questa valuta non � ancora utilizzata in nessun conto o investimento",
+      "code-locked-hint": "Non pu� essere modificato: identifica la valuta in tutta l'app.",
       "type-locked-hint": "Imposta il momento in cui viene creata la valuta. Cambiarlo modificherebbe il modo in cui vengono ottenuti i suoi tassi.",
       "TABS": {
         "rates": "Tariffe",
@@ -733,15 +733,15 @@
     "change-preferred-currency-title": "Cambia valuta preferita",
     "change-preferred-currency-msg": "Tutte le statistiche e i budget saranno visualizzati in questa valuta d'ora in poi. Conti e transazioni manterranno la valuta che avevano. Tutti i tassi di cambio salvati verranno eliminati se esegui questa azione. Desideri continuare?",
     "EXCHANGE-RATE-FORM": {
-      "equal-to-preferred-warn": "La valuta non può essere uguale alla valuta dell'utente",
-      "override-existing-warn": "Esiste già un tasso di cambio per questa valuta in questa data. Se continui, quello precedente verrà sovrascritto",
+      "equal-to-preferred-warn": "La valuta non pu� essere uguale alla valuta dell'utente",
+      "override-existing-warn": "Esiste gi� un tasso di cambio per questa valuta in questa data. Se continui, quello precedente verr� sovrascritto",
       "specify-a-currency": "Per favore specifica una valuta",
       "add": "Aggiungi tasso di cambio",
       "add-success": "Tasso di cambio aggiunto con successo",
       "edit": "Modifica tasso di cambio",
       "edit-success": "Tasso di cambio modificato con successo",
       "remove-all": "Elimina tutti i tassi di cambio",
-      "remove-all-warning": "Questa azione è irreversibile e cancellerà tutti i tassi di cambio per questa valuta"
+      "remove-all-warning": "Questa azione � irreversibile e canceller� tutti i tassi di cambio per questa valuta"
     },
     "TYPES": {
       "display": "Tipo di valuta",
@@ -760,7 +760,7 @@
       "edit-success": "Valuta modificata correttamente",
       "delete": "Elimina valuta",
       "delete-success": "Valuta eliminata correttamente",
-      "already-exists": "Esiste già una valuta con questo codice. Potresti volerlo modificare"
+      "already-exists": "Esiste gi� una valuta con questo codice. Potresti volerlo modificare"
     },
     "delete-all-success": "Tassi di cambio eliminati con successo",
     "historical": "Tassi storici",
@@ -769,7 +769,7 @@
     "exchange-rates": "Tassi di cambio",
     "min-exchange-rate": "Tasso di cambio minimo",
     "max-exchange-rate": "Tasso di cambio massimo",
-    "empty": "Aggiungi tassi di cambio qui in modo che se hai conti in valute diverse dalla tua valuta base i nostri grafici siano più accurati",
+    "empty": "Aggiungi tassi di cambio qui in modo che se hai conti in valute diverse dalla tua valuta base i nostri grafici siano pi� accurati",
     "select-a-currency": "Seleziona una valuta",
     "search": "Cerca per nome o per codice valuta"
   },
@@ -781,7 +781,7 @@
     "FORM": {
       "name": "Nome etichetta",
       "name-hint": "Es.: Cibo",
-      "forbidden-char-error": "Il nome non può contenere ';'",
+      "forbidden-char-error": "Il nome non pu� contenere ';'",
       "description": "Descrizione"
     },
     "SELECT": {
@@ -794,19 +794,19 @@
     "add": "Aggiungi etichetta",
     "create": "Crea etichetta",
     "create.success": "Etichetta creata con successo",
-    "already-exists": "Questo nome di etichetta esiste già. Potresti volerla modificare",
+    "already-exists": "Questo nome di etichetta esiste gi�. Potresti volerla modificare",
     "edit": "Modifica etichetta",
     "edit.success": "Etichetta modificata con successo",
     "delete.success": "Categoria eliminata con successo",
     "delete-warning-header": "Eliminare etichetta?",
-    "delete-warning-message": "Questa azione non eliminerà le transazioni che hanno questa etichetta."
+    "delete-warning-message": "Questa azione non eliminer� le transazioni che hanno questa etichetta."
   },
   "CATEGORIES": {
     "unknown": "Categoria sconosciuta",
     "create": "Crea categoria",
     "create.success": "Categoria creata correttamente",
     "new-category": "Nuova categoria",
-    "already-exists": "Il nome di questa categoria esiste già. Magari vuoi modificarla",
+    "already-exists": "Il nome di questa categoria esiste gi�. Magari vuoi modificarla",
     "edit": "Modifica categoria",
     "edit.success": "Categoria modificata correttamente",
     "name": "Nome categoria",
@@ -821,11 +821,11 @@
     "make-child.success": "Sottocategorie create con successo",
     "merge": "Unisci con un'altra categoria",
     "merge.warning1": "Tutte le transazioni ({{x}}) associate alla categoria <b>{{from}}</b> verranno spostate nella categoria <b>{{destiny}}</b>",
-    "merge.warning2": "La categoria <b>{{from}}</b> verrà eliminata irreversibilmente.",
+    "merge.warning2": "La categoria <b>{{from}}</b> verr� eliminata irreversibilmente.",
     "merge.success": "Categoria unita con successo",
     "delete.success": "Categoria eliminata correttamente",
     "delete-warning-header": "Eliminare categoria?",
-    "delete-warning-message": "Questa azione eliminerà irreversibilmente tutte le transazioni <b>({{x}})</b> relative a questa categoria.",
+    "delete-warning-message": "Questa azione eliminer� irreversibilmente tutte le transazioni <b>({{x}})</b> relative a questa categoria.",
     "SELECT": {
       "title": "Seleziona categorie",
       "select-one": "Seleziona una categoria",
@@ -847,11 +847,11 @@
     "since-expiration": "giorni dalla scadenza",
     "no-budgets": "Sembra che non ci siano budget da visualizzare in questa sezione. Inizia creando un budget cliccando sul pulsante in basso",
     "delete": "Elimina budget",
-    "delete-warning": "Questa azione è irreversibile. Categorie e transazioni relative a questa quotazione non verranno eliminate",
+    "delete-warning": "Questa azione � irreversibile. Categorie e transazioni relative a questa quotazione non verranno eliminate",
     "FORM": {
       "title": "Aggiungi un budget",
       "name": "Nome budget",
-      "value": "Quantità limite",
+      "value": "Quantit� limite",
       "create": "Aggiungi budget",
       "create-success": "Budget creato correttamente",
       "edit": "Modifica budget",
@@ -897,7 +897,7 @@
     "empty_title": "Nessun obiettivo trovato",
     "empty_description": "Crea un nuovo obiettivo per iniziare a monitorare i tuoi risparmi!",
     "delete": "Elimina obiettivo",
-    "delete_warning": "Questa azione è irreversibile. Le categorie e le transazioni riferite a questo obiettivo non verranno eliminate",
+    "delete_warning": "Questa azione � irreversibile. Le categorie e le transazioni riferite a questo obiettivo non verranno eliminate",
     "FORM": {
       "new_title": "Nuovo obiettivo",
       "edit_title": "Modifica obiettivo",
@@ -907,7 +907,7 @@
       "name_hint": "Il mio obiettivo di risparmio",
       "create_success": "Obiettivo creato con successo",
       "edit_success": "Obiettivo modificato con successo",
-      "negative_warn": "L'importo dell'obiettivo non può essere negativo"
+      "negative_warn": "L'importo dell'obiettivo non pu� essere negativo"
     },
     "DETAILS": {
       "title": "Dettagli obiettivo",
@@ -973,7 +973,7 @@
       },
       "from_amount": {
         "title": "Da un importo iniziale",
-        "description": "Questo importo non verrà preso in considerazione per le statistiche come spesa/entrata. Verrà utilizzato per calcolare i saldi e il patrimonio netto"
+        "description": "Questo importo non verr� preso in considerazione per le statistiche come spesa/entrata. Verr� utilizzato per calcolare i saldi e il patrimonio netto"
       }
     },
     "DIRECTION": {
@@ -1006,7 +1006,7 @@
       },
       "delete": {
         "warning_header": "Cancellare questo debito?",
-        "warning_text": "Questa azione non può essere annullata. Le transazioni collegate non verranno eliminate ma non saranno più associate a questo debito."
+        "warning_text": "Questa azione non pu� essere annullata. Le transazioni collegate non verranno eliminate ma non saranno pi� associate a questo debito."
       },
       "add_register": {
         "title": "Aggiungi movimento",
@@ -1023,7 +1023,7 @@
       },
       "unlink_transaction": {
         "title": "Scollegare dal debito",
-        "warning_text": "Questa transazione non sarà più associata a questo debito.",
+        "warning_text": "Questa transazione non sar� pi� associata a questo debito.",
         "success": "Transazione scollegata dal debito"
       },
       "new_transaction": {
@@ -1037,7 +1037,7 @@
     }
   },
   "ASSETS": {
-    "title": "Attività",
+    "title": "Attivit�",
     "empty_description": "Non hai ancora creato alcuna risorsa. Beni come immobili, veicoli o oggetti da collezione possono essere monitorati con le loro valutazioni",
     "create": "Aggiungi risorsa",
     "ADD": {
@@ -1048,10 +1048,10 @@
     "edit_success": "Risorsa modificata correttamente",
     "delete": "Elimina risorsa",
     "delete_success": "Risorsa eliminata correttamente",
-    "delete_confirmation": "Questa azione non può essere annullata. Verranno eliminate anche tutte le valutazioni per questo asset.",
+    "delete_confirmation": "Questa azione non pu� essere annullata. Verranno eliminate anche tutte le valutazioni per questo asset.",
     "profit": "Profitto",
     "profit_percent": "Ritorno %",
-    "total_value": "Valore totale delle attività",
+    "total_value": "Valore totale delle attivit�",
     "group_by_type": "Raggruppa per tipo di risorsa",
     "price": "Prezzo",
     "show_value_variation": "Mostra variazione percentuale",
@@ -1067,7 +1067,7 @@
       "other": "Altro"
     },
     "TYPE_DESCRIPTIONS": {
-      "real_estate": "Proprietà e terreni",
+      "real_estate": "Propriet� e terreni",
       "vehicle": "Auto, barche e altro ancora",
       "precious_metal": "Oro, argento e platino",
       "jewelry_art": "Arte, gioielli e collezionismo",
@@ -1094,23 +1094,23 @@
       "ticker": "Ticker/simbolo (facoltativo)",
       "security_type": "Tipo di titolo",
       "current_price": "Prezzo attuale",
-      "quantity": "Quantità",
-      "price_per_unit": "Prezzo per unità",
+      "quantity": "Quantit�",
+      "price_per_unit": "Prezzo per unit�",
       "total": "Totale",
       "total_in_account_currency": "Totale in {{currency}}",
-      "rate_stored": "Tasso di cambio {{from}} → {{to}}",
+      "rate_stored": "Tasso di cambio {{from}} ? {{to}}",
       "equivalent_in": "Equivalente in {{currency}}",
       "fees_and_exchange": "Commissioni e cambio",
       "custom_total_configure": "Imposta un totale personalizzato",
       "custom_total_reset": "Reimposta totale",
-      "fees_and_exchange_info": "Commissioni e differenza di cambio insieme. Questo importo non viene considerato nel costo medio per unità né in altre statistiche.",
+      "fees_and_exchange_info": "Commissioni e differenza di cambio insieme. Questo importo non viene considerato nel costo medio per unit� n� in altre statistiche.",
       "rate_stored_caption": "Tasso salvato {{rate}}",
       "total_mode_auto": "Auto",
       "total_mode_custom": "Personalizzato",
       "calculated": "Calcolato",
       "rate_effective": "effettivo",
       "units_available": "{{quantity}} disponibili",
-      "not_enough_units": "Non possiedi così tante unità",
+      "not_enough_units": "Non possiedi cos� tante unit�",
       "opening_position": "Posizione iniziale",
       "add_position": "Aggiungi posizione",
       "positions_history": "Cronologia delle posizioni",
@@ -1130,20 +1130,20 @@
         "update_positions": "Aggiorna posizioni",
         "full_portfolio": "portafoglio completo",
         "how_it_works": "Come funzionano le istantanee",
-        "snapshot_contents_description": "Un'istantanea è una registrazione completa di questo conto in data {{date}}. Inserisci la liquidità non investita e tutte le posizioni mostrate dal tuo broker in quella data. Ogni posizione omessa sarà considerata non più detenuta.",
+        "snapshot_contents_description": "Un'istantanea � una registrazione completa di questo conto in data {{date}}. Inserisci la liquidit� non investita e tutte le posizioni mostrate dal tuo broker in quella data. Ogni posizione omessa sar� considerata non pi� detenuta.",
         "date_label": "Data dell'istantanea",
-        "cash_label": "Liquidità",
-        "balance_effect_description": "Questa istantanea viene utilizzata per calcolare saldi e statistiche fino alla successiva. I valori delle posizioni continuano a seguire i prezzi di mercato, mentre le transazioni e i trasferimenti successivi a questa data modificano la liquidità. Se non viene aggiunta un'istantanea successiva, queste regole continuano a valere indefinitamente.",
-        "overwrite_warning": "Esiste già un'istantanea per questa data. Salvando verrà sovrascritta.",
+        "cash_label": "Liquidit�",
+        "balance_effect_description": "Questa istantanea viene utilizzata per calcolare saldi e statistiche fino alla successiva. I valori delle posizioni continuano a seguire i prezzi di mercato, mentre le transazioni e i trasferimenti successivi a questa data modificano la liquidit�. Se non viene aggiunta un'istantanea successiva, queste regole continuano a valere indefinitamente.",
+        "overwrite_warning": "Esiste gi� un'istantanea per questa data. Salvando verr� sovrascritta.",
         "add_position": "Aggiungi un'altra posizione",
         "add_first_position": "Aggiungi la tua prima posizione",
         "col_symbol": "Simbolo",
         "total_cost": "Costo totale del portafoglio",
         "snapshot_total": "Totale al costo",
         "save": "Salva istantanea",
-        "zero_qty_hint": "Una quantità pari a 0 mantiene questa posizione nell'istantanea. Per rimuoverla completamente, elimina invece la riga.",
+        "zero_qty_hint": "Una quantit� pari a 0 mantiene questa posizione nell'istantanea. Per rimuoverla completamente, elimina invece la riga.",
         "delete_title": "Eliminare l'istantanea?",
-        "delete_descr": "Questa istantanea verrà rimossa. Se fosse la più recente, le tue posizioni attuali torneranno all'istantanea precedente."
+        "delete_descr": "Questa istantanea verr� rimossa. Se fosse la pi� recente, le tue posizioni attuali torneranno all'istantanea precedente."
       }
     },
     "SECURITIES": {
@@ -1156,7 +1156,7 @@
       "group_by_type": "Raggruppa per tipo di sicurezza",
       "current_price": "Prezzo attuale",
       "market_value": "Valore di mercato",
-      "units_held": "Unità detenute",
+      "units_held": "Unit� detenute",
       "unrealized_pnl": "Profitti e perdite non realizzati",
       "your_position": "La tua posizione",
       "positions": "Posizioni",
@@ -1177,7 +1177,7 @@
         "add": "Aggiungi prezzo",
         "edit": "Modifica prezzo",
         "price": "Prezzo",
-        "overwrite_warning": "Esiste già un prezzo per questa data. Salvando verrà sovrascritto."
+        "overwrite_warning": "Esiste gi� un prezzo per questa data. Salvando verr� sovrascritto."
       },
       "IMPORT": {
         "title": "Importa prezzi",
@@ -1186,7 +1186,7 @@
         "field_label": "Dati CSV",
         "button": "Importa prezzi",
         "rows_detected": "{{n}} righe valide rilevate",
-        "overwrite_warning": "{{n}} di queste date hanno già un prezzo registrato e verranno sovrascritte.",
+        "overwrite_warning": "{{n}} di queste date hanno gi� un prezzo registrato e verranno sovrascritte.",
         "success": "{{n}} prezzi importati"
       },
       "FORM": {
@@ -1203,10 +1203,10 @@
         "select_category": "Seleziona una categoria",
         "search_categories": "Cerca categorie...",
         "unclassified": "Non classificato",
-        "weight_over_100": "I pesi di \"{{taxonomy}}\" ammontano a più del 100%."
+        "weight_over_100": "I pesi di \"{{taxonomy}}\" ammontano a pi� del 100%."
       },
       "delete": "Elimina titolo",
-      "delete_confirmation": "Il titolo verrà rimosso. Questa azione non può essere annullata.",
+      "delete_confirmation": "Il titolo verr� rimosso. Questa azione non pu� essere annullata.",
       "delete_success": "Titolo eliminato correttamente",
       "in_use_error": "Questo titolo ha ancora posizioni o operazioni collegate. Rimuovile prima di eliminarlo."
     },
@@ -1221,7 +1221,7 @@
     "DETAILS": {
       "about": "Di",
       "gross_value": "Valore lordo",
-      "liability": "Responsabilità",
+      "liability": "Responsabilit�",
       "net_worth": "Patrimonio netto",
       "acquisition_transaction_badge": "Acquisizione",
       "select_account": "Seleziona un conto",
@@ -1229,18 +1229,18 @@
       "notes_optional": "Note (facoltativo)",
       "performance_title": "Performance",
       "performance_return": "Rendimento di periodo",
-      "performance_return_help": "Guadagno o perdita da movimenti di mercato, non da soldi che versi o ritiri. Se il valore è salito solo perché hai depositato di più, resta vicino a zero.",
+      "performance_return_help": "Guadagno o perdita da movimenti di mercato, non da soldi che versi o ritiri. Se il valore � salito solo perch� hai depositato di pi�, resta vicino a zero.",
       "performance_invested_value": "Valore investito",
-      "performance_invested_value_caption": "Denaro totale in questo asset: valore iniziale più acquisti e vendite collegati.",
+      "performance_invested_value_caption": "Denaro totale in questo asset: valore iniziale pi� acquisti e vendite collegati.",
       "performance_value_diff": "Variazione di valorizzazione",
-      "performance_value_diff_caption": "Quanto è cambiato il valore dell'asset dall'inizio del periodo selezionato a oggi."
+      "performance_value_diff_caption": "Quanto � cambiato il valore dell'asset dall'inizio del periodo selezionato a oggi."
     },
     "FORM": {
       "asset_type": "Tipo di risorsa",
       "linked_account": "Account collegato (facoltativo)",
-      "linked_liability": "Responsabilità collegata",
-      "link_existing_liability": "Collegare la responsabilità esistente",
-      "no_liabilities": "Non hai ancora alcuna passività.",
+      "linked_liability": "Responsabilit� collegata",
+      "link_existing_liability": "Collegare la responsabilit� esistente",
+      "no_liabilities": "Non hai ancora alcuna passivit�.",
       "name": "Nome della risorsa",
       "name_required": "Inserisci il nome di una risorsa",
       "NAME_HINTS": {
@@ -1263,15 +1263,15 @@
       "link_acquisition_transaction": "Collegare una transazione di acquisto",
       "link_acquisition_transaction_descr": "Scegli la spesa che rappresenta l'acquisto di questo bene. Il suo importo (convertito nella valuta del bene) e la data verranno utilizzati come valore iniziale e data di acquisizione",
       "acquisition_transaction": "Operazione di acquisizione",
-      "creation_date_before_acquisition_transaction": "La data di acquisizione non può essere anteriore alla data della transazione collegata",
-      "acquisition_date_from_transaction": "La data di acquisizione è impostata dalla transazione collegata e non può essere modificata. Scollega la transazione per cambiarla.",
+      "creation_date_before_acquisition_transaction": "La data di acquisizione non pu� essere anteriore alla data della transazione collegata",
+      "acquisition_date_from_transaction": "La data di acquisizione � impostata dalla transazione collegata e non pu� essere modificata. Scollega la transazione per cambiarla.",
       "currency": "Valuta",
       "select_currency": "Seleziona una valuta",
       "creation_date": "Data di creazione",
       "acquisition_date": "Data di creazione",
       "edit": "Modifica risorsa",
       "create": "Crea risorsa",
-      "already_exists": "Esiste già una risorsa con questo nome. Potresti volerlo modificare",
+      "already_exists": "Esiste gi� una risorsa con questo nome. Potresti volerlo modificare",
       "valuation_before_creation_date": "Sono presenti valutazioni in questo bene con una data antecedente alla data di acquisizione"
     },
     "VALUATION": {
@@ -1281,7 +1281,7 @@
       "edit_valuation": "Modifica valutazione",
       "value": "Valore",
       "net_contribution": "Apporto netto",
-      "net_contribution_help": "Contanti che hai investito in questa risorsa: il suo valore iniziale più eventuali transazioni di acquisto/vendita collegate. È separato dalle variazioni del valore di mercato, che registri manualmente tramite le valutazioni.",
+      "net_contribution_help": "Contanti che hai investito in questa risorsa: il suo valore iniziale pi� eventuali transazioni di acquisto/vendita collegate. � separato dalle variazioni del valore di mercato, che registri manualmente tramite le valutazioni.",
       "value_required": "Inserisci un valore",
       "value_invalid": "Inserisci un numero valido",
       "update_value_success": "Valutazione aggiunta con successo",
@@ -1293,8 +1293,8 @@
     "SORT": {
       "name_asc": "Nome (A-Z)",
       "name_desc": "Nome (Z-A)",
-      "value_asc": "Valore (prima il più basso)",
-      "value_desc": "Valore (prima il più alto)"
+      "value_asc": "Valore (prima il pi� basso)",
+      "value_desc": "Valore (prima il pi� alto)"
     }
   },
   "TARGET_TIMELINE_STATUSES": {
@@ -1313,7 +1313,7 @@
       "all": "Backup completo",
       "all.descr": "Esporta tutti i tuoi dati (conti, transazioni, budget, impostazioni...). Importali di nuovo in qualsiasi momento per non perdere nulla.",
       "transactions": "Backup transazioni",
-      "transactions.descr": "Esporta le tue transazioni in CSV in modo da poterle analizzare più facilmente in altri programmi o applicazioni.",
+      "transactions.descr": "Esporta le tue transazioni in CSV in modo da poterle analizzare pi� facilmente in altri programmi o applicazioni.",
       "transactions-to-export": {
         "one": "1 transazione da esportare",
         "other": "{{ n }} transazioni da esportare"
@@ -1329,8 +1329,8 @@
       "title": "Importa i tuoi dati",
       "title.short": "Importa",
       "restore-backup": "Ripristina backup",
-      "restore-backup-descr": "Importa un database precedentemente salvato da Monekin. Questa azione sostituirà tutti i dati attuali dell'applicazione con i nuovi dati",
-      "restore-backup-warn.description": "Importando un nuovo database, perderai tutti i dati attualmente salvati nell'app. Si consiglia di effettuare un backup prima di continuare. Non caricare qui alcun file la cui origine non conosci, carica solo file che hai precedentemente scaricato da Monekin",
+      "restore-backup-descr": "Importa un database precedentemente salvato da Finance App. Questa azione sostituir� tutti i dati attuali dell'applicazione con i nuovi dati",
+      "restore-backup-warn.description": "Importando un nuovo database, perderai tutti i dati attualmente salvati nell'app. Si consiglia di effettuare un backup prima di continuare. Non caricare qui alcun file la cui origine non conosci, carica solo file che hai precedentemente scaricato da Finance App",
       "restore-backup-warn.title": "Sovrascrivi tutti i dati",
       "select-other-file": "Seleziona un altro file",
       "tap-to-select-file": "Tocca per selezionare un file",
@@ -1348,7 +1348,7 @@
         "tag-separator": "Separatore di tag nel file .csv",
         "steps": [
           "Seleziona il tuo file",
-          "Colonna per la quantità",
+          "Colonna per la quantit�",
           "Colonna per il conto",
           "Colonna per la categoria",
           "Colonna per i tag",
@@ -1357,11 +1357,11 @@
         ],
         "steps-descr": [
           "Seleziona un file .csv dal tuo dispositivo. Assicurati che abbia una prima riga che descriva il nome di ciascuna colonna",
-          "Seleziona la colonna in cui è specificato il valore di ogni transazione. Usa valori negativi per le spese e valori positivi per le entrate.",
-          "Seleziona la colonna in cui è specificato il conto a cui appartiene ogni transazione. Puoi anche selezionare un conto predefinito nel caso in cui non riusciamo a trovare il conto che desideri. Se non viene specificato un conto predefinito, ne creeremo uno con lo stesso nome",
+          "Seleziona la colonna in cui � specificato il valore di ogni transazione. Usa valori negativi per le spese e valori positivi per le entrate.",
+          "Seleziona la colonna in cui � specificato il conto a cui appartiene ogni transazione. Puoi anche selezionare un conto predefinito nel caso in cui non riusciamo a trovare il conto che desideri. Se non viene specificato un conto predefinito, ne creeremo uno con lo stesso nome",
           "Specifica la colonna in cui si trova il nome della categoria della transazione. Devi specificare una categoria predefinita in modo da assegnare questa categoria alle transazioni, nel caso in cui la categoria non possa essere trovata",
           "Specifica la colonna in cui si trovano i tag delle transazioni. Se non specificata, le transazioni verranno create con i tag predefiniti.",
-          "Seleziona la colonna in cui è specificata la data di ogni transazione. Se non specificato, le transazioni verranno create con la data attuale",
+          "Seleziona la colonna in cui � specificata la data di ogni transazione. Se non specificato, le transazioni verranno create con la data attuale",
           "Specifica le colonne per altri attributi opzionali della transazione"
         ],
         "success": "{{x}} transazioni importate con successo"
@@ -1392,13 +1392,13 @@
         "section": "Lingua e testi",
         "title": "Lingua dell'app",
         "descr": "Lingua in cui i testi verranno visualizzati nell'app",
-        "help": "Se vuoi collaborare con le traduzioni di questa app, puoi consultare <a href='https://github.com/enrique-lozano/Monekin/tree/main/lib/i18n'>la nostra guida</a>"
+        "help": "Se vuoi collaborare con le traduzioni di questa app, puoi consultare <a href='https://github.com/enrique-lozano/Finance App/tree/main/lib/i18n'>la nostra guida</a>"
       },
       "LOCALE": {
         "title": "Regione",
         "auto": "Sistema",
         "descr": "Imposta il formato da utilizzare per date, numeri...",
-        "warn": "Quando cambi regione l'app si aggiornerà",
+        "warn": "Quando cambi regione l'app si aggiorner�",
         "first_day_of_week": "Primo giorno della settimana"
       }
     },
@@ -1411,12 +1411,12 @@
     },
     "SECURITY": {
       "title": "Sicurezza",
-      "private_mode_at_launch": "Modalità privata all'avvio",
-      "private_mode_at_launch_descr": "Avvia l'app in modalità privata per impostazione predefinita",
-      "private_mode": "Modalità privata",
+      "private_mode_at_launch": "Modalit� privata all'avvio",
+      "private_mode_at_launch_descr": "Avvia l'app in modalit� privata per impostazione predefinita",
+      "private_mode": "Modalit� privata",
       "private_mode_descr": "Nascondi tutti i valori monetari",
-      "private_mode_activated": "Modalità privata attivata",
-      "private_mode_deactivated": "Modalità privata disattivata"
+      "private_mode_activated": "Modalit� privata attivata",
+      "private_mode_deactivated": "Modalit� privata disattivata"
     },
     "TRANSACTIONS": {
       "menu_title": "Transazioni",
@@ -1430,7 +1430,7 @@
       },
       "SWIPE_ACTIONS": {
         "title": "Azioni di scorrimento",
-        "choose_description": "Scegli quale azione verrà attivata quando fai scorrere un elemento di transazione nell'elenco utilizzando questa direzione di scorrimento",
+        "choose_description": "Scegli quale azione verr� attivata quando fai scorrere un elemento di transazione nell'elenco utilizzando questa direzione di scorrimento",
         "swipe_left": "Scorri verso sinistra",
         "swipe_right": "Scorri verso destra",
         "none": "Nessuna azione",
@@ -1468,12 +1468,12 @@
         "light": "Chiaro",
         "dark": "Scuro"
       },
-      "amoled_mode": "Modalità AMOLED",
-      "amoled_mode_descr": "Usa uno sfondo nero puro quando possibile. Questo aiuterà leggermente la batteria dei dispositivi con schermi AMOLED",
+      "amoled_mode": "Modalit� AMOLED",
+      "amoled_mode_descr": "Usa uno sfondo nero puro quando possibile. Questo aiuter� leggermente la batteria dei dispositivi con schermi AMOLED",
       "dynamic_colors": "Colori dinamici",
       "dynamic_colors_descr": "Usa il colore di accento del tuo sistema quando possibile",
       "accent_color": "Colore di accento",
-      "accent_color_descr": "Scegli il colore che l'app utilizzerà per enfatizzare determinate parti dell'interfaccia",
+      "accent_color_descr": "Scegli il colore che l'app utilizzer� per enfatizzare determinate parti dell'interfaccia",
       "text": "Testo",
       "font": "Font",
       "font_platform": "Piattaforma"
@@ -1486,14 +1486,14 @@
       "display": "Dati",
       "display.descr": "Esporta e importa i tuoi dati per non perdere nulla",
       "delete-all": "Elimina i miei dati",
-      "delete-all-header1": "Fermati subito padawan ⚠️⚠️",
+      "delete-all-header1": "Fermati subito padawan ????",
       "delete-all-message1": "Sei sicuro di voler continuare? Tutti i tuoi dati verranno eliminati in modo permanente e non potranno essere recuperati",
-      "delete-all-header2": "Un ultimo passo ⚠️⚠️",
+      "delete-all-header2": "Un ultimo passo ????",
       "delete-all-message2": "Eliminando un account eliminerai tutti i tuoi dati personali memorizzati. I tuoi conti, transazioni, budget e categorie verranno eliminati e non potranno essere recuperati. Sei d'accordo?"
     },
     "ABOUT_US": {
       "display": "Informazioni sull'app",
-      "description": "Trova i termini di Monekin, informazioni importanti e connettiti segnalando bug o condividendo idee",
+      "description": "Trova i termini di Finance App, informazioni importanti e connettiti segnalando bug o condividendo idee",
       "LEGAL": {
         "display": "Informazioni legali",
         "privacy": "Informativa sulla privacy",
@@ -1503,23 +1503,23 @@
       "PROJECT": {
         "display": "Progetto",
         "contributors": "Collaboratori",
-        "contributors.descr": "Tutti gli sviluppatori che hanno fatto crescere Monekin",
+        "contributors.descr": "Tutti gli sviluppatori che hanno fatto crescere Finance App",
         "contact": "Contattaci"
       }
     },
     "HELP_US": {
       "display": "Aiutaci",
-      "description": "Scopri come puoi aiutare Monekin a migliorare sempre di più",
+      "description": "Scopri come puoi aiutare Finance App a migliorare sempre di pi�",
       "rate-us": "Valutaci",
-      "rate-us.descr": "Ogni valutazione è benvenuta!",
-      "share": "Condividi Monekin",
+      "rate-us.descr": "Ogni valutazione � benvenuta!",
+      "share": "Condividi Finance App",
       "share.descr": "Condividi la nostra app con amici e famiglia",
-      "share.text": "Monekin! La migliore app di finanza personale. Scaricala qui",
+      "share.text": "Finance App! La migliore app di finanza personale. Scaricala qui",
       "thanks": "Grazie!",
-      "thanks_long": "I tuoi contributi a Monekin e ad altri progetti open source, grandi e piccoli, rendono possibili grandi progetti come questo. Grazie per aver dedicato tempo a contribuire.",
+      "thanks_long": "I tuoi contributi a Finance App e ad altri progetti open source, grandi e piccoli, rendono possibili grandi progetti come questo. Grazie per aver dedicato tempo a contribuire.",
       "donate": "Fai una donazione",
-      "donate.descr": "Con la tua donazione aiuterai l'app a continuare a ricevere miglioramenti. Quale modo migliore per ringraziare il lavoro svolto se non invitandomi per un caffè?",
-      "donate.success": "Donazione effettuata. Grazie mille per il tuo contributo! ❤️",
+      "donate.descr": "Con la tua donazione aiuterai l'app a continuare a ricevere miglioramenti. Quale modo migliore per ringraziare il lavoro svolto se non invitandomi per un caff�?",
+      "donate.success": "Donazione effettuata. Grazie mille per il tuo contributo! ??",
       "donate.err": "Oops! Sembra che ci sia stato un errore nel ricevere il tuo pagamento",
       "report": "Segnala bug, lascia suggerimenti..."
     }

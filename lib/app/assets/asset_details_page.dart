@@ -2,47 +2,47 @@ import 'dart:math' as math;
 
 import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
-import 'package:monekin/app/assets/asset_form.dart';
-import 'package:monekin/app/assets/widgets/asset_valuation_contribution_chart.dart';
-import 'package:monekin/app/assets/widgets/valuation_form_dialog.dart';
-import 'package:monekin/app/debts/components/transaction_selector.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/transactions/details/transaction_details.page.dart';
-import 'package:monekin/app/transactions/list/widgets/transaction_list_tile.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/account/asset_service.dart';
-import 'package:monekin/core/database/services/account/asset_valuation_service.dart';
-import 'package:monekin/core/database/services/debts/debt_service.dart';
-import 'package:monekin/core/database/services/exchange-rate/exchange_rate_service.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/extensions/date.extensions.dart';
-import 'package:monekin/core/models/asset/asset.dart';
-import 'package:monekin/core/models/date-utils/date_period.dart';
-import 'package:monekin/core/models/date-utils/date_period_state.dart';
-import 'package:monekin/core/models/debt/debt.dart';
-import 'package:monekin/core/models/transaction/transaction.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/responsive/breakpoint_container.dart';
-import 'package:monekin/core/presentation/responsive/breakpoints.dart';
-import 'package:monekin/core/presentation/responsive/page_content.dart';
-import 'package:monekin/core/presentation/styles/button_styles.dart';
-import 'package:monekin/core/presentation/widgets/card_with_header.dart';
-import 'package:monekin/core/presentation/widgets/confirm_dialog.dart';
-import 'package:monekin/core/presentation/widgets/dates/date_range_chips.dart';
-import 'package:monekin/core/presentation/widgets/editable_time_series_list.dart';
-import 'package:monekin/core/presentation/widgets/evolution_charts/evolution_card.dart';
-import 'package:monekin/core/presentation/widgets/expanding_segmented_tabs.dart';
-import 'package:monekin/core/presentation/widgets/label_value_info_list.dart';
-import 'package:monekin/core/presentation/widgets/monekin_popup_menu_button.dart';
-import 'package:monekin/core/presentation/widgets/no_results.dart';
-import 'package:monekin/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
-import 'package:monekin/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
-import 'package:monekin/core/presentation/widgets/trending_value.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/utils/date_utils.dart';
-import 'package:monekin/core/utils/list_tile_action_item.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/assets/asset_form.dart';
+import 'package:finapp/app/assets/widgets/asset_valuation_contribution_chart.dart';
+import 'package:finapp/app/assets/widgets/valuation_form_dialog.dart';
+import 'package:finapp/app/debts/components/transaction_selector.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/transactions/details/transaction_details.page.dart';
+import 'package:finapp/app/transactions/list/widgets/transaction_list_tile.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/account/asset_service.dart';
+import 'package:finapp/core/database/services/account/asset_valuation_service.dart';
+import 'package:finapp/core/database/services/debts/debt_service.dart';
+import 'package:finapp/core/database/services/exchange-rate/exchange_rate_service.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/extensions/date.extensions.dart';
+import 'package:finapp/core/models/asset/asset.dart';
+import 'package:finapp/core/models/date-utils/date_period.dart';
+import 'package:finapp/core/models/date-utils/date_period_state.dart';
+import 'package:finapp/core/models/debt/debt.dart';
+import 'package:finapp/core/models/transaction/transaction.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/responsive/breakpoint_container.dart';
+import 'package:finapp/core/presentation/responsive/breakpoints.dart';
+import 'package:finapp/core/presentation/responsive/page_content.dart';
+import 'package:finapp/core/presentation/styles/button_styles.dart';
+import 'package:finapp/core/presentation/widgets/card_with_header.dart';
+import 'package:finapp/core/presentation/widgets/confirm_dialog.dart';
+import 'package:finapp/core/presentation/widgets/dates/date_range_chips.dart';
+import 'package:finapp/core/presentation/widgets/editable_time_series_list.dart';
+import 'package:finapp/core/presentation/widgets/evolution_charts/evolution_card.dart';
+import 'package:finapp/core/presentation/widgets/expanding_segmented_tabs.dart';
+import 'package:finapp/core/presentation/widgets/label_value_info_list.dart';
+import 'package:finapp/core/presentation/widgets/finapp_popup_menu_button.dart';
+import 'package:finapp/core/presentation/widgets/no_results.dart';
+import 'package:finapp/core/presentation/widgets/number_ui_formatters/currency_displayer.dart';
+import 'package:finapp/core/presentation/widgets/transaction_filter/transaction_filter_set.dart';
+import 'package:finapp/core/presentation/widgets/trending_value.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/utils/date_utils.dart';
+import 'package:finapp/core/utils/list_tile_action_item.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 import 'package:rxdart/rxdart.dart';
 
 /// Clamps extreme fractions so [TrendingValue] stays readable in the UI.
@@ -366,7 +366,7 @@ class _AssetDetailsPageState extends State<AssetDetailsPage> {
       await AssetValuationService.instance.insertOrUpdateValuation(
         newValuation,
       );
-      MonekinSnackbar.success(
+      FinAppSnackbar.success(
         SnackbarParams(t.assets.valuation.update_value_success),
       );
     }
@@ -388,7 +388,7 @@ class _AssetDetailsPageState extends State<AssetDetailsPage> {
       await AssetValuationService.instance.insertOrUpdateValuation(
         updatedValuation,
       );
-      MonekinSnackbar.success(
+      FinAppSnackbar.success(
         SnackbarParams(t.assets.valuation.edit_valuation_success),
       );
     }
@@ -397,7 +397,7 @@ class _AssetDetailsPageState extends State<AssetDetailsPage> {
   Future<void> _deleteValuation(AssetValuationInDB valuation) async {
     final t = Translations.of(context);
     await AssetValuationService.instance.deleteValuation(valuation.id);
-    MonekinSnackbar.success(
+    FinAppSnackbar.success(
       SnackbarParams(t.assets.valuation.delete_valuation_success),
     );
   }
@@ -416,7 +416,7 @@ class _AssetDetailsPageState extends State<AssetDetailsPage> {
           (v) => AssetValuationService.instance.deleteValuation(v.id),
         ),
       );
-      MonekinSnackbar.success(
+      FinAppSnackbar.success(
         SnackbarParams(t.assets.valuation.delete_all_valuations_success),
       );
     }
@@ -434,7 +434,7 @@ class _AssetDetailsPageState extends State<AssetDetailsPage> {
       await AssetService.instance
           .deleteAsset(widget.asset.id)
           .then((_) {
-            MonekinSnackbar.success(SnackbarParams(t.assets.delete_success));
+            FinAppSnackbar.success(SnackbarParams(t.assets.delete_success));
 
             RouteUtils.popRoute();
           })
@@ -449,7 +449,7 @@ class _AssetDetailsPageState extends State<AssetDetailsPage> {
                 .first;
 
             if (linkedTxs > 0) {
-              MonekinSnackbar.error(
+              FinAppSnackbar.error(
                 SnackbarParams.fromError(
                   'There are investment transactions linked to this asset. Please delete or unlink them before deleting the asset.',
                 ),
@@ -458,7 +458,7 @@ class _AssetDetailsPageState extends State<AssetDetailsPage> {
               return;
             }
 
-            MonekinSnackbar.error(SnackbarParams.fromError(error));
+            FinAppSnackbar.error(SnackbarParams.fromError(error));
           });
     }
   }
@@ -500,7 +500,7 @@ class _AssetDetailsPageState extends State<AssetDetailsPage> {
             ),
           ),
           appBarActions: [
-            MonekinPopupMenuButton(
+            FinAppPopupMenuButton(
               actionItems: [
                 ListTileActionItem(
                   label: t.ui_actions.edit,
@@ -859,14 +859,14 @@ class _AssetDetailsPageState extends State<AssetDetailsPage> {
             transactionId: transaction.id,
             assetId: asset.id,
           );
-          MonekinSnackbar.success(
+          FinAppSnackbar.success(
             SnackbarParams(
               t.assets.actions.link_transaction.success,
               showAtTop: true,
             ),
           );
         } catch (e) {
-          MonekinSnackbar.error(SnackbarParams.fromError(e, showAtTop: true));
+          FinAppSnackbar.error(SnackbarParams.fromError(e, showAtTop: true));
         }
       },
     );

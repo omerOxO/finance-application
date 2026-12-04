@@ -1,7 +1,7 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
 
 class DisplayAppIcon extends StatelessWidget {
   const DisplayAppIcon({

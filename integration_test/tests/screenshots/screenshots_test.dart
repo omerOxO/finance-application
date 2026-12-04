@@ -8,33 +8,33 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
-import 'package:monekin/app/assets/asset_details_page.dart';
-import 'package:monekin/app/assets/assets_list_page.dart';
-import 'package:monekin/app/budgets/budget_details_page.dart';
-import 'package:monekin/app/budgets/budgets_page.dart';
-import 'package:monekin/app/categories/selectors/category_button_selector.dart';
-import 'package:monekin/app/categories/selectors/category_picker.dart';
-import 'package:monekin/app/currencies/exchange_rate_details.dart';
-import 'package:monekin/app/goals/goals_page.dart';
-import 'package:monekin/app/home/dashboard.page.dart';
-import 'package:monekin/app/stats/stats_page.dart';
-import 'package:monekin/app/transactions/form/dialogs/amount_selector.dart';
-import 'package:monekin/app/transactions/form/transaction_form.page.dart';
-import 'package:monekin/app/transactions/form/widgets/transaction_form_amount_block.dart';
-import 'package:monekin/app/transactions/list/recurrent_transactions_page.dart';
-import 'package:monekin/app/transactions/list/transactions.page.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/services/account/account_service.dart';
-import 'package:monekin/core/database/services/category/category_service.dart';
-import 'package:monekin/core/database/services/user-setting/user_setting_service.dart';
-import 'package:monekin/core/database/utils/demo_app_seeders.dart';
-import 'package:monekin/core/models/supported-icon/icon_displayer.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/widgets/card_with_header.dart';
-import 'package:monekin/core/presentation/widgets/targets/financial_target_card.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
-import 'package:monekin/main.dart';
+import 'package:finapp/app/assets/asset_details_page.dart';
+import 'package:finapp/app/assets/assets_list_page.dart';
+import 'package:finapp/app/budgets/budget_details_page.dart';
+import 'package:finapp/app/budgets/budgets_page.dart';
+import 'package:finapp/app/categories/selectors/category_button_selector.dart';
+import 'package:finapp/app/categories/selectors/category_picker.dart';
+import 'package:finapp/app/currencies/exchange_rate_details.dart';
+import 'package:finapp/app/goals/goals_page.dart';
+import 'package:finapp/app/home/dashboard.page.dart';
+import 'package:finapp/app/stats/stats_page.dart';
+import 'package:finapp/app/transactions/form/dialogs/amount_selector.dart';
+import 'package:finapp/app/transactions/form/transaction_form.page.dart';
+import 'package:finapp/app/transactions/form/widgets/transaction_form_amount_block.dart';
+import 'package:finapp/app/transactions/list/recurrent_transactions_page.dart';
+import 'package:finapp/app/transactions/list/transactions.page.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/services/account/account_service.dart';
+import 'package:finapp/core/database/services/category/category_service.dart';
+import 'package:finapp/core/database/services/user-setting/user_setting_service.dart';
+import 'package:finapp/core/database/utils/demo_app_seeders.dart';
+import 'package:finapp/core/models/supported-icon/icon_displayer.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/widgets/card_with_header.dart';
+import 'package:finapp/core/presentation/widgets/targets/financial_target_card.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
+import 'package:finapp/main.dart';
 
 import '../helpers.dart';
 import 'screenshots_config.dart';
@@ -45,7 +45,7 @@ void main() {
   final captures = _parseCaptures();
 
   // The test wipes and seeds its DB, so it only runs on the dedicated one
-  // (`--dart-define=MONEKIN_DB_NAME=screenshots.db`), never on any other.
+  // (`--dart-define=FINAPP_DB_NAME=screenshots.db`), never on any other.
   final usesOtherDb = AppDB.instance.dbName != ScreenshotConfig.dbName;
 
   setUpAll(() async {
@@ -58,7 +58,7 @@ void main() {
       if (file.existsSync()) await file.delete();
     }
 
-    await setupMonekin();
+    await setupFinApp();
   });
 
   final styles = _selectStyles();
@@ -78,7 +78,7 @@ void main() {
     try {
       await _timed('Start and onboarding', () async {
         await _setAppLocale(captures.first.locale);
-        await startMonekin(tester);
+        await startFinApp(tester);
       });
 
       // Android can only capture the app once its surface is an image.
@@ -123,7 +123,7 @@ void main() {
             // language and style everywhere and brings every screen back to
             // its initial state.
             await tester.pumpWidget(const SizedBox.shrink());
-            await tester.pumpWidget(const MonekinAppEntryPoint());
+            await tester.pumpWidget(const FinAppEntryPoint());
             await tester.pumpAndSettle();
             expect(find.byType(DashboardPage), findsOneWidget);
 

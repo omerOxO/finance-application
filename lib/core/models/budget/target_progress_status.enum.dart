@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:monekin/core/models/budget/target_timeline_status.enum.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/core/models/budget/target_timeline_status.enum.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 ///  The progress status of a target (budget or goal) based on its current progress.
 enum TargetProgressStatus {

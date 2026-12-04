@@ -1,4 +1,4 @@
-import 'package:monekin/core/database/app_db.dart';
+import 'package:finapp/core/database/app_db.dart';
 
 class Asset extends AssetInDB {
   final CurrencyInDB currency;

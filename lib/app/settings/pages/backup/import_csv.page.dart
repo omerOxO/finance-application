@@ -3,36 +3,36 @@ import 'package:drift/drift.dart' as drift;
 import 'package:file_picker/file_picker.dart' show FileType;
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:monekin/app/accounts/account_selector.dart';
-import 'package:monekin/app/categories/selectors/category_picker.dart';
-import 'package:monekin/app/layout/page_framework.dart';
-import 'package:monekin/app/tags/tags_selector.modal.dart';
-import 'package:monekin/core/database/app_db.dart';
-import 'package:monekin/core/database/backup/backup_database_service.dart';
-import 'package:monekin/core/database/services/account/account_service.dart';
-import 'package:monekin/core/database/services/category/category_service.dart';
-import 'package:monekin/core/database/services/currency/currency_service.dart';
-import 'package:monekin/core/database/services/tags/tags_service.dart';
-import 'package:monekin/core/database/services/transaction/transaction_service.dart';
-import 'package:monekin/core/extensions/color.extensions.dart';
-import 'package:monekin/core/models/account/account.dart';
-import 'package:monekin/core/models/category/category.dart';
-import 'package:monekin/core/models/supported-icon/icon_displayer.dart';
-import 'package:monekin/core/models/supported-icon/supported_icon.dart';
-import 'package:monekin/core/models/tags/tag.dart';
-import 'package:monekin/core/models/transaction/transaction_type.enum.dart';
-import 'package:monekin/core/presentation/helpers/snackbar.dart';
-import 'package:monekin/core/presentation/widgets/csv_file_picker_dropzone.dart';
-import 'package:monekin/core/presentation/widgets/form_fields/read_only_form_field.dart';
-import 'package:monekin/core/presentation/widgets/loading_overlay.dart';
-import 'package:monekin/core/routes/destinations.dart';
-import 'package:monekin/core/routes/route_utils.dart';
-import 'package:monekin/core/services/supported_icon/supported_icon_service.dart';
-import 'package:monekin/core/utils/logger.dart';
-import 'package:monekin/core/utils/text_field_utils.dart';
-import 'package:monekin/core/utils/unique_app_widgets_keys.dart';
-import 'package:monekin/core/utils/uuid.dart';
-import 'package:monekin/i18n/generated/translations.g.dart';
+import 'package:finapp/app/accounts/account_selector.dart';
+import 'package:finapp/app/categories/selectors/category_picker.dart';
+import 'package:finapp/app/layout/page_framework.dart';
+import 'package:finapp/app/tags/tags_selector.modal.dart';
+import 'package:finapp/core/database/app_db.dart';
+import 'package:finapp/core/database/backup/backup_database_service.dart';
+import 'package:finapp/core/database/services/account/account_service.dart';
+import 'package:finapp/core/database/services/category/category_service.dart';
+import 'package:finapp/core/database/services/currency/currency_service.dart';
+import 'package:finapp/core/database/services/tags/tags_service.dart';
+import 'package:finapp/core/database/services/transaction/transaction_service.dart';
+import 'package:finapp/core/extensions/color.extensions.dart';
+import 'package:finapp/core/models/account/account.dart';
+import 'package:finapp/core/models/category/category.dart';
+import 'package:finapp/core/models/supported-icon/icon_displayer.dart';
+import 'package:finapp/core/models/supported-icon/supported_icon.dart';
+import 'package:finapp/core/models/tags/tag.dart';
+import 'package:finapp/core/models/transaction/transaction_type.enum.dart';
+import 'package:finapp/core/presentation/helpers/snackbar.dart';
+import 'package:finapp/core/presentation/widgets/csv_file_picker_dropzone.dart';
+import 'package:finapp/core/presentation/widgets/form_fields/read_only_form_field.dart';
+import 'package:finapp/core/presentation/widgets/loading_overlay.dart';
+import 'package:finapp/core/routes/destinations.dart';
+import 'package:finapp/core/routes/route_utils.dart';
+import 'package:finapp/core/services/supported_icon/supported_icon_service.dart';
+import 'package:finapp/core/utils/logger.dart';
+import 'package:finapp/core/utils/text_field_utils.dart';
+import 'package:finapp/core/utils/unique_app_widgets_keys.dart';
+import 'package:finapp/core/utils/uuid.dart';
+import 'package:finapp/i18n/generated/translations.g.dart';
 
 class ImportCSVPage extends StatefulWidget {
   const ImportCSVPage({super.key});
@@ -97,7 +97,7 @@ class _ImportCSVPageState extends State<ImportCSVPage> {
       );
 
       if (csvFile == null) {
-        MonekinSnackbar.info(SnackbarParams(t.backup.no_file_selected));
+        FinAppSnackbar.info(SnackbarParams(t.backup.no_file_selected));
         return;
       }
 
@@ -125,7 +125,7 @@ class _ImportCSVPageState extends State<ImportCSVPage> {
         csvData = parsedCSV;
       });
     } catch (err) {
-      MonekinSnackbar.error(SnackbarParams.fromError(err));
+      FinAppSnackbar.error(SnackbarParams.fromError(err));
     }
   }
 
@@ -206,7 +206,7 @@ class _ImportCSVPageState extends State<ImportCSVPage> {
       RouteUtils.popAllRoutesExceptFirst();
       tabsPageKey.currentState!.changePage(AppMenuDestinationsID.dashboard);
 
-      MonekinSnackbar.success(
+      FinAppSnackbar.success(
         SnackbarParams(
           t.backup.import.manual_import.success(x: csvData!.slice(1).length),
         ),
@@ -214,7 +214,7 @@ class _ImportCSVPageState extends State<ImportCSVPage> {
     }
 
     if (amountColumn == null) {
-      MonekinSnackbar.warning(SnackbarParams('Amount column can not be null'));
+      FinAppSnackbar.warning(SnackbarParams('Amount column can not be null'));
       return;
     }
 
@@ -389,7 +389,7 @@ class _ImportCSVPageState extends State<ImportCSVPage> {
       Logger.printDebug(e);
       loadingOverlay.hide();
 
-      MonekinSnackbar.error(SnackbarParams.fromError(e));
+      FinAppSnackbar.error(SnackbarParams.fromError(e));
     }
   }
 
