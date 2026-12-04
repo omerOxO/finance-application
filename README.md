@@ -124,3 +124,4 @@ If you love Monekin and want to support its development, consider making a donat
 ---
 
 A huge **THANK YOU** to all the amazing users of Monekin! Your support means the world to us and drives us to continue making personal finances simpler for everyone.
+"# finance-application" 
