@@ -1,0 +1,12 @@
+{
+  "name": "FinApp",
+  "short_name": "FinApp",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060501",
+  "theme_color": "#FFE733",
+  "icons": [
+    { "src": "/logo-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/logo-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

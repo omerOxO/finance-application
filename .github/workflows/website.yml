@@ -1,0 +1,35 @@
+name: Website CI
+
+on:
+  push:
+    branches: [main, feat/pern-website]
+    paths: ['website/**']
+  pull_request:
+    branches: [main]
+    paths: ['website/**']
+
+jobs:
+  website:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: finapp
+          POSTGRES_PASSWORD: finapp_dev_password
+          POSTGRES_DB: finapp
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - working-directory: website/server
+        run: npm ci && npx prisma generate && npm test
+      - working-directory: website/client
+        run: npm ci && npm run build

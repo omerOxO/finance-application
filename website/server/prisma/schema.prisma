@@ -1,0 +1,263 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum AccountType {
+  NORMAL
+  SAVING
+  INVESTMENT
+  CREDIT_CARD
+}
+
+enum CategoryType {
+  INCOME
+  EXPENSE
+  BOTH
+}
+
+enum TransactionType {
+  INCOME
+  EXPENSE
+  TRANSFER
+}
+
+enum TransactionStatus {
+  COMPLETED
+  PENDING
+  VOIDED
+}
+
+enum DebtDirection {
+  LENT
+  BORROWED
+}
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String   @map("password_hash")
+  name         String
+  baseCurrency String   @default("USD") @map("base_currency")
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  accounts      Account[]
+  categories    Category[]
+  transactions  Transaction[]
+  tags          Tag[]
+  budgets       Budget[]
+  goals         Goal[]
+  debts         Debt[]
+  savedFilters  SavedFilter[]
+  settings      UserSetting?
+  exchangeRates ExchangeRate[]
+
+  @@map("users")
+}
+
+model Currency {
+  code   String @id
+  name   String
+  symbol String
+
+  accounts      Account[]
+  budgets       Budget[]
+  goals         Goal[]
+  debts         Debt[]
+  ratesFrom     ExchangeRate[] @relation("FromCurrency")
+  ratesTo       ExchangeRate[] @relation("ToCurrency")
+
+  @@map("currencies")
+}
+
+model ExchangeRate {
+  id           String   @id @default(uuid())
+  userId       String   @map("user_id")
+  fromCode     String   @map("from_code")
+  toCode       String   @map("to_code")
+  rate         Decimal  @db.Decimal(20, 6)
+  date         DateTime @default(now())
+
+  user     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  fromCurr Currency @relation("FromCurrency", fields: [fromCode], references: [code])
+  toCurr   Currency @relation("ToCurrency", fields: [toCode], references: [code])
+
+  @@index([userId])
+  @@map("exchange_rates")
+}
+
+model Account {
+  id           String      @id @default(uuid())
+  userId       String      @map("user_id")
+  name         String
+  type         AccountType @default(NORMAL)
+  currencyCode String      @default("USD") @map("currency_code")
+  balance      Decimal     @default(0) @db.Decimal(20, 6)
+  color        String?
+  icon         String?
+  isArchived   Boolean     @default(false) @map("is_archived")
+  createdAt    DateTime    @default(now()) @map("created_at")
+  updatedAt    DateTime    @updatedAt @map("updated_at")
+
+  user                 User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  currency             Currency      @relation(fields: [currencyCode], references: [code])
+  transactions         Transaction[] @relation("SourceAccount")
+  incomingTransfers    Transaction[] @relation("ReceivingAccount")
+
+  @@index([userId])
+  @@map("accounts")
+}
+
+model Category {
+  id        String       @id @default(uuid())
+  userId    String       @map("user_id")
+  parentId  String?      @map("parent_id")
+  name      String
+  type      CategoryType @default(EXPENSE)
+  color     String?
+  icon      String?
+  createdAt DateTime     @default(now()) @map("created_at")
+
+  user         User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  parent       Category?     @relation("SubCategories", fields: [parentId], references: [id])
+  children     Category[]    @relation("SubCategories")
+  transactions Transaction[]
+  budgets      Budget[]
+
+  @@index([userId])
+  @@map("categories")
+}
+
+model Transaction {
+  id                 String            @id @default(uuid())
+  userId             String            @map("user_id")
+  accountId          String            @map("account_id")
+  receivingAccountId String?           @map("receiving_account_id")
+  categoryId         String?           @map("category_id")
+  type               TransactionType
+  status             TransactionStatus @default(COMPLETED)
+  amount             Decimal           @db.Decimal(20, 6)
+  receivingAmount    Decimal?          @map("receiving_amount") @db.Decimal(20, 6)
+  title              String
+  notes              String?
+  date               DateTime          @default(now())
+  createdAt          DateTime          @default(now()) @map("created_at")
+  updatedAt          DateTime          @updatedAt @map("updated_at")
+
+  user             User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  account          Account          @relation("SourceAccount", fields: [accountId], references: [id], onDelete: Cascade)
+  receivingAccount Account?         @relation("ReceivingAccount", fields: [receivingAccountId], references: [id])
+  category         Category?        @relation(fields: [categoryId], references: [id])
+  tags             TransactionTag[]
+
+  @@index([userId])
+  @@index([userId, date])
+  @@map("transactions")
+}
+
+model Tag {
+  id     String @id @default(uuid())
+  userId String @map("user_id")
+  name   String
+  color  String?
+
+  user         User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  transactions TransactionTag[]
+
+  @@index([userId])
+  @@map("tags")
+}
+
+model TransactionTag {
+  transactionId String @map("transaction_id")
+  tagId         String @map("tag_id")
+
+  transaction Transaction @relation(fields: [transactionId], references: [id], onDelete: Cascade)
+  tag         Tag         @relation(fields: [tagId], references: [id], onDelete: Cascade)
+
+  @@id([transactionId, tagId])
+  @@map("transaction_tags")
+}
+
+model Budget {
+  id           String   @id @default(uuid())
+  userId       String   @map("user_id")
+  categoryId   String?  @map("category_id")
+  currencyCode String   @default("USD") @map("currency_code")
+  name         String
+  limitAmount  Decimal  @map("limit_amount") @db.Decimal(20, 6)
+  period       String   @default("MONTHLY")
+  startDate    DateTime @default(now()) @map("start_date")
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  user     User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  category Category? @relation(fields: [categoryId], references: [id])
+  currency Currency  @relation(fields: [currencyCode], references: [code])
+
+  @@index([userId])
+  @@map("budgets")
+}
+
+model Goal {
+  id            String    @id @default(uuid())
+  userId        String    @map("user_id")
+  currencyCode  String    @default("USD") @map("currency_code")
+  name          String
+  targetAmount  Decimal   @map("target_amount") @db.Decimal(20, 6)
+  currentAmount Decimal   @default(0) @map("current_amount") @db.Decimal(20, 6)
+  deadline      DateTime?
+  createdAt     DateTime  @default(now()) @map("created_at")
+
+  user     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  currency Currency @relation(fields: [currencyCode], references: [code])
+
+  @@index([userId])
+  @@map("goals")
+}
+
+model Debt {
+  id           String        @id @default(uuid())
+  userId       String        @map("user_id")
+  currencyCode String        @default("USD") @map("currency_code")
+  personName   String        @map("person_name")
+  direction    DebtDirection
+  amount       Decimal       @db.Decimal(20, 6)
+  paidAmount   Decimal       @default(0) @map("paid_amount") @db.Decimal(20, 6)
+  dueDate      DateTime?     @map("due_date")
+  notes        String?
+  createdAt    DateTime      @default(now()) @map("created_at")
+
+  user     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  currency Currency @relation(fields: [currencyCode], references: [code])
+
+  @@index([userId])
+  @@map("debts")
+}
+
+model SavedFilter {
+  id        String   @id @default(uuid())
+  userId    String   @map("user_id")
+  name      String
+  filter    Json
+  createdAt DateTime @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("saved_filters")
+}
+
+model UserSetting {
+  userId   String @id @map("user_id")
+  theme    String @default("dark")
+  language String @default("en")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("user_settings")
+}

@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/resources/appIcon.png" alt="App Icon" width="100" height="100">
+  <img src="docs/brand/logo.jpg" alt="FinApp Logo" width="100" height="100">
 
   <h1 align="center">FinApp</h1>
 
