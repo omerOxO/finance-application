@@ -1,13 +1,12 @@
 import { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { apiFetch } from '../lib/api';
-import { useAuth } from '../context/AuthContext';
-import { BrandLogo, BrandLoader } from '../components/BrandMark';
+import { AppShell } from '../components/AppShell';
+import { BrandLoader } from '../components/BrandMark';
 import { OutlineCards } from '../components/ui/OutlineCards';
 import { SlideTabs } from '../components/ui/SlideTabs';
 
 export function DashboardPage() {
-  const { user, logout } = useAuth();
   const [period, setPeriod] = useState('Month');
 
   const { data: summary, isLoading } = useQuery({
@@ -26,35 +25,17 @@ export function DashboardPage() {
   });
 
   return (
-    <div className="min-h-screen bg-neutral-950 text-neutral-100">
-      <header className="border-b border-neutral-900 px-6 py-4">
-        <div className="mx-auto flex max-w-6xl items-center justify-between">
-          <div className="flex items-center gap-3">
-            <BrandLogo className="h-8 w-8" />
-            <span className="font-bold">FinApp</span>
-          </div>
-          <div className="flex items-center gap-4 text-sm">
-            <span className="text-neutral-400">{user?.name}</span>
-            <button
-              onClick={logout}
-              className="rounded-lg border border-neutral-800 px-3 py-1.5 text-xs hover:border-neutral-600"
-            >
-              Sign out
-            </button>
-          </div>
-        </div>
-      </header>
-
-      <main className="mx-auto max-w-6xl space-y-8 px-6 py-8">
-        <div className="flex flex-wrap items-center justify-between gap-4">
-          <h1 className="text-2xl font-bold">Dashboard</h1>
-          <SlideTabs
-            items={['Week', 'Month', 'Year']}
-            selected={period}
-            onChange={setPeriod}
-          />
-        </div>
-
+    <AppShell
+      title="Dashboard"
+      actions={
+        <SlideTabs
+          items={['Week', 'Month', 'Year']}
+          selected={period}
+          onChange={setPeriod}
+        />
+      }
+    >
+      <div className="space-y-8">
         {isLoading ? (
           <div className="flex justify-center py-12">
             <BrandLoader />
@@ -115,7 +96,7 @@ export function DashboardPage() {
             </ul>
           )}
         </section>
-      </main>
-    </div>
+      </div>
+    </AppShell>
   );
 }

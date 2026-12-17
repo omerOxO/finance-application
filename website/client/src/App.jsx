@@ -4,6 +4,14 @@ import { AuthProvider, useAuth } from './context/AuthContext';
 import { LandingPage } from './pages/LandingPage';
 import { AuthPage } from './pages/AuthPage';
 import { DashboardPage } from './pages/DashboardPage';
+import { AccountsPage } from './pages/AccountsPage';
+import { TransactionsPage } from './pages/TransactionsPage';
+import { CategoriesTagsPage } from './pages/CategoriesTagsPage';
+import { BudgetsPage } from './pages/BudgetsPage';
+import { GoalsDebtsPage } from './pages/GoalsDebtsPage';
+import { StatsPage } from './pages/StatsPage';
+import { InsightsPage } from './pages/InsightsPage';
+import { SettingsPage } from './pages/SettingsPage';
 import { BrandLoader, BrandLogo } from './components/BrandMark';
 
 const queryClient = new QueryClient();
@@ -38,14 +46,15 @@ export default function App() {
             <Route path="/" element={<LandingPage />} />
             <Route path="/login" element={<AuthPage mode="login" />} />
             <Route path="/register" element={<AuthPage mode="register" />} />
-            <Route
-              path="/dashboard"
-              element={
-                <ProtectedRoute>
-                  <DashboardPage />
-                </ProtectedRoute>
-              }
-            />
+            <Route path="/dashboard" element={<ProtectedRoute><DashboardPage /></ProtectedRoute>} />
+            <Route path="/accounts" element={<ProtectedRoute><AccountsPage /></ProtectedRoute>} />
+            <Route path="/transactions" element={<ProtectedRoute><TransactionsPage /></ProtectedRoute>} />
+            <Route path="/categories" element={<ProtectedRoute><CategoriesTagsPage /></ProtectedRoute>} />
+            <Route path="/budgets" element={<ProtectedRoute><BudgetsPage /></ProtectedRoute>} />
+            <Route path="/goals" element={<ProtectedRoute><GoalsDebtsPage /></ProtectedRoute>} />
+            <Route path="/stats" element={<ProtectedRoute><StatsPage /></ProtectedRoute>} />
+            <Route path="/insights" element={<ProtectedRoute><InsightsPage /></ProtectedRoute>} />
+            <Route path="/settings" element={<ProtectedRoute><SettingsPage /></ProtectedRoute>} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </BrowserRouter>

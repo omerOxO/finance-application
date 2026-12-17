@@ -17,5 +17,14 @@ services:
       timeout: 5s
       retries: 5
 
+  ml-service:
+    build:
+      context: ./website/ml-service
+      dockerfile: Dockerfile
+    container_name: finapp-ml-service
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+
 volumes:
   finapp_pgdata:

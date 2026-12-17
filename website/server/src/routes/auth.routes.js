@@ -22,6 +22,11 @@ const loginSchema = z.object({
   password: z.string().min(1),
 });
 
+const changePasswordSchema = z.object({
+  currentPassword: z.string().min(1),
+  newPassword: z.string().min(8),
+});
+
 function signTokens(userId) {
   const accessToken = jwt.sign({ sub: userId }, env.jwtSecret, {
     expiresIn: env.jwtExpiresIn,
@@ -130,6 +135,29 @@ router.get(
     });
     if (!user) throw new AppError('User not found', 404, 'NOT_FOUND');
     res.json({ user });
+  }),
+);
+
+router.post(
+  '/change-password',
+  requireAuth,
+  asyncHandler(async (req, res) => {
+    const data = changePasswordSchema.parse(req.body);
+    const user = await prisma.user.findUnique({ where: { id: req.userId } });
+    if (!user) throw new AppError('User not found', 404, 'NOT_FOUND');
+
+    const valid = await bcrypt.compare(data.currentPassword, user.passwordHash);
+    if (!valid) {
+      throw new AppError('Current password is incorrect', 401, 'INVALID_PASSWORD');
+    }
+
+    const passwordHash = await bcrypt.hash(data.newPassword, 10);
+    await prisma.user.update({
+      where: { id: req.userId },
+      data: { passwordHash },
+    });
+
+    res.json({ ok: true });
   }),
 );
 

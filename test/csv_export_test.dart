@@ -43,6 +43,8 @@ List<List<dynamic>> _export(List<MoneyTransaction> transactions) => Csv()
     .decode(BackupDatabaseService().createCsvFromTransactions(transactions));
 
 void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+
   test('exports one aligned row per account of a transfer', () {
     final transfer = MoneyTransaction(
       id: 'transfer',

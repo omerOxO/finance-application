@@ -111,4 +111,59 @@ router.get(
   }),
 );
 
+router.post(
+  '/import/csv',
+  asyncHandler(async (req, res) => {
+    const { accountId, csv } = req.body || {};
+    if (!accountId || typeof csv !== 'string') {
+      return res.status(400).json({
+        error: { code: 'INVALID_IMPORT', message: 'accountId and csv string are required' },
+      });
+    }
+
+    const account = await prisma.account.findFirst({
+      where: { id: accountId, userId: req.userId },
+    });
+    if (!account) {
+      return res.status(404).json({
+        error: { code: 'NOT_FOUND', message: 'Account not found' },
+      });
+    }
+
+    const lines = csv.split(/\r?\n/).filter((l) => l.trim().length > 0);
+    const dataLines = lines[0]?.toLowerCase().startsWith('title,')
+      ? lines.slice(1)
+      : lines;
+
+    let imported = 0;
+    await prisma.$transaction(async (db) => {
+      for (const line of dataLines) {
+        const [title, typeRaw, amountRaw] = line.split(',').map((s) => s.trim());
+        const amount = Number(amountRaw);
+        const type = typeRaw === 'INCOME' ? 'INCOME' : 'EXPENSE';
+        if (!title || !Number.isFinite(amount) || amount <= 0) continue;
+
+        await db.transaction.create({
+          data: {
+            userId: req.userId,
+            accountId: account.id,
+            type,
+            amount,
+            title,
+          },
+        });
+        await db.account.update({
+          where: { id: account.id },
+          data: {
+            balance: type === 'INCOME' ? { increment: amount } : { decrement: amount },
+          },
+        });
+        imported++;
+      }
+    });
+
+    res.status(201).json({ imported });
+  }),
+);
+
 export default router;
